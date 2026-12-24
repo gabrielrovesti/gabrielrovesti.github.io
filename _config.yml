@@ -1,0 +1,12 @@
+# GitHub Pages builds the articles with Jekyll. Every other page is plain HTML.
+title: Gabriel Rovesti
+description: Articles on software, simple (for real).
+url: https://gabrielrovesti.github.io
+timezone: Europe/Rome
+permalink: /articles/:title/
+plugins: [jekyll-feed]
+feed: {excerpt_only: false}
+exclude: [README.md]
+defaults:
+  - scope: {path: "", type: posts}
+    values: {layout: article, author: Gabriel Rovesti}

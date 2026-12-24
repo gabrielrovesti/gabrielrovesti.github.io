@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="{{ page.lang | default: 'en' }}">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ page.title | escape }}, Gabriel Rovesti</title>
+<meta name="description" content="{{ page.description | escape }}">
+<link rel="canonical" href="{{ page.url | absolute_url }}">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0b1020" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="{% if page.date %}article{% else %}website{% endif %}">
+<meta property="og:url" content="{{ page.url | absolute_url }}">
+<meta property="og:title" content="{{ page.title | escape }}">
+<meta property="og:description" content="{{ page.description | escape }}">
+<meta property="og:image" content="https://gabrielrovesti.github.io/img/gabriel.jpg">
+<link rel="alternate" type="application/atom+xml" title="Articles by Gabriel Rovesti" href="/feed.xml">
+<link rel="icon" href="/img/favicon.ico">
+<link rel="preload" href="/fonts/atkinson-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/css/styles.css">
+<script>document.documentElement.classList.add('js')</script>
+<script src="/js/main.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+<div class="wrap">
+<a class="name" href="/index.html">Gabriel Rovesti</a>
+<nav aria-label="Main">
+<button type="button" class="burger" aria-expanded="false" aria-controls="menu">Menu</button>
+<ul id="menu"><li><a href="/index.html#work">Work</a></li><li><a href="/index.html#projects">Projects</a></li><li><a href="/index.html#accessibility">Accessibility</a></li><li><a href="/index.html#background">Background</a></li><li><a href="/notes.html">Notes</a></li><li><a href="/articles.html"{% if page.url == '/articles.html' %} aria-current="page"{% endif %}>Articles</a></li></ul>
+</nav>
+</div>
+</header>
+<main id="main" class="wrap" tabindex="-1">
+{{ content }}
+</main>
+<footer class="wrap">
+<p><a href="mailto:rovestigabriel@gmail.com">rovestigabriel@gmail.com</a></p>
+<p class="muted">© <span id="year">2026</span> Gabriel Rovesti, Padua, Italy</p>
+</footer>
+</body>
+</html>

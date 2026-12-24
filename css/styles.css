@@ -1,4 +1,4 @@
-/* One typeface, one accent, light and dark. Shared by index.html and notes.html. */
+/* One typeface, one accent, light and dark. Shared by every page. */
 @font-face{font-family:"Atkinson Hyperlegible";font-weight:400;font-display:swap;src:url(../fonts/atkinson-400.woff2) format("woff2")}
 @font-face{font-family:"Atkinson Hyperlegible";font-weight:700;font-display:swap;src:url(../fonts/atkinson-700.woff2) format("woff2")}
 
@@ -109,6 +109,26 @@ main>.part[id]{display:block;padding:2.5rem 0}
 .course ul{display:flex;flex-wrap:wrap;gap:.1rem 1.5rem}
 .course span{color:var(--muted);font-size:.9375rem}
 
+/* Articles */
+.post{max-width:42rem;padding:2rem 0 3.5rem}
+.post>*+*{margin-top:1.1rem}
+.post>h2{margin-top:2.75rem}
+.post>h3{margin-top:2rem}
+.post ul:not(.posts),.post ol{padding-left:1.4rem}
+.post ul:not(.posts){list-style:disc}
+.post li+li{margin-top:.4rem}
+.post img{max-width:100%;height:auto}
+.post blockquote{padding-left:1rem;border-left:3px solid var(--mid)}
+.post table{width:100%;border-collapse:collapse}
+.post th,.post td{padding:.5rem 1rem .5rem 0;border-bottom:1px solid var(--rule);text-align:left;vertical-align:top}
+.post :not(pre)>code{padding:.1em .3em;background:var(--code);font:.9em ui-monospace,"Cascadia Mono",Consolas,Menlo,monospace}
+.post pre .c1,.post pre .c,.post pre .cm{color:var(--muted)}
+.post pre .k,.post pre .kn,.post pre .kd,.post pre .ow{font-weight:700}
+.post pre .s,.post pre .s1,.post pre .s2{color:var(--link)}
+.back{padding-top:1.5rem}
+.posts li{display:grid;grid-template-columns:7rem minmax(0,1fr);gap:.25rem 1.5rem;padding:1.25rem 0;border-top:1px solid var(--rule)}
+.posts h2{font-size:1.25rem}
+
 @media (max-width:48rem){
  .js .burger{display:block;min-height:2.75rem;padding:0 .9rem;background:none;border:1px solid var(--muted);color:inherit;font:inherit;cursor:pointer}
  nav{display:contents}
@@ -128,7 +148,7 @@ main>.part[id]{display:block;padding:2.5rem 0}
  .course{grid-template-columns:minmax(0,1fr);padding:.8rem 0}
  .course h4{font-weight:700}
  .course a{display:inline-block;padding:.2rem 0}
- main>section[id],.row,.pair{grid-template-columns:minmax(0,1fr)}
+ main>section[id],.row,.pair,.posts li{grid-template-columns:minmax(0,1fr)}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.up circle{animation:none}}
 @media print{.top nav,#media,.skip{display:none}}

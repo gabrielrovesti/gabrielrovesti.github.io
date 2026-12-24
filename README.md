@@ -2,13 +2,23 @@
 
 Source of my personal site: <https://gabrielrovesti.github.io>
 
-Plain HTML and CSS, plus a little JavaScript for the mobile menu and the notes search. There is no build step: open `index.html` to view it locally.
+Plain HTML and CSS, plus a little JavaScript for the mobile menu and the notes search. GitHub Pages turns the articles from Markdown into HTML when I push. Everything else has no build step.
 
 | Path | Contents |
 | :--- | :--- |
 | `index.html` | Work, projects, background |
 | `notes.html`, `notes/` | University notes, by year and course |
+| `_posts/` | Articles, one Markdown file each |
+| `articles.html`, `_layouts/` | List of articles and the page templates |
 | `js/notes.js` | Bookshelf and course search, both built from the list in `notes.html` |
 | `css/styles.css` | All styles, for light and dark |
 | `docs/` | CV in Italian and English, study plans |
 | `fonts/` | Atkinson Hyperlegible, under the SIL Open Font License |
+
+## Add an article
+
+1. Copy `_drafts/template.md` to `_posts/` and name it `YYYY-MM-DD-short-title.md`.
+2. Change the title and description, then write. Images go in `img/`.
+3. Commit and push. It appears on the articles page and in the RSS feed a few minutes later.
+
+Files in `_drafts/` are never published on the site, but they are public in this repository. A post dated in the future stays hidden until the site is built on or after that day.
