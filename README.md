@@ -22,3 +22,10 @@ Plain HTML and CSS, plus a little JavaScript for the mobile menu and the notes s
 3. Commit and push. It appears on the articles page and in the RSS feed a few minutes later.
 
 Files in `_drafts/` are never published on the site, but they are public in this repository. A post dated in the future stays hidden until the site is built on or after that day.
+
+## Use this repo as a template
+
+1. Name your copy `<your-username>.github.io`, then turn on GitHub Pages for the `main` branch in Settings.
+2. Replace the text in `index.html`, and the name, email and menu in `notes.html` and `_layouts/default.html`.
+3. Set your own title and address in `_config.yml`, and replace the site address in `index.html`, `notes.html` and `_layouts/default.html`.
+4. Replace my files in `_posts/`, `notes/`, `docs/`, `img/`, `audio/` and `video/` with yours.
