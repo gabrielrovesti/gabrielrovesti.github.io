@@ -42,6 +42,8 @@ main>section[id]{display:grid;grid-template-columns:10rem minmax(0,1fr);gap:1.25
 .hero p{max-width:34rem;font-size:1.1875rem}
 .hero h1+p{margin-top:1.25rem}
 .hero .links{margin-top:1.5rem}
+.hero .deeper{max-width:34rem;margin-top:1rem}
+.hero .deeper p{font-size:1.0625rem}
 .hero img{width:11rem;height:11rem;object-fit:cover}
 .body{max-width:44rem}
 .body>*+article{margin-top:2rem}
@@ -56,7 +58,8 @@ dl{margin-top:2rem}
 dl .row{padding:.75rem 0;border-top:1px solid var(--rule)}
 
 /* The name in braille: raised dots, lit from the top left */
-.braille{grid-column:1/-1;display:block;width:100%;height:auto;margin-bottom:.5rem;overflow:visible}
+.braille{grid-column:1/-1;margin:0 0 .5rem}
+.braille svg{display:block;width:100%;height:auto;overflow:visible}
 .lit{stop-color:var(--lit)}.mid{stop-color:var(--mid)}.low{stop-color:var(--low)}
 .up{filter:drop-shadow(3px 5px 3px var(--shade))}
 .up circle{fill:url(#dot);transform-box:fill-box;transform-origin:center;animation:rise .5s calc(var(--n)*70ms) ease-out backwards}
@@ -142,7 +145,8 @@ main>.part[id]{display:block;padding:2.5rem 0}
  .hero{grid-template-columns:minmax(0,1fr);gap:1.5rem;padding:1.5rem 0 2.5rem}
  .hero img{order:-1;width:7rem;height:7rem}
  .braille{order:-2}
- .key{display:none}
+ .key{font-size:46px;transform:translateY(20px)}
+ .braille figcaption{margin-top:1.25rem}
  .shelf{display:block}
  .shelf a{display:block}
  .shelf a+a{margin-top:1.5rem}
