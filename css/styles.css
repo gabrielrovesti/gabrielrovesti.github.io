@@ -38,6 +38,7 @@ footer.wrap{border-top:1px solid var(--rule);padding-top:2rem;padding-bottom:3re
 section{padding:3rem 0;border-top:1px solid var(--rule)}
 main>section[id]{display:grid;grid-template-columns:10rem minmax(0,1fr);gap:1.25rem 2rem}
 .hero{display:grid;grid-template-columns:1fr auto;gap:3rem;padding:2.5rem 0 4rem;border:0}
+.real{color:var(--link);white-space:nowrap}
 .hero p{max-width:34rem;font-size:1.1875rem}
 .hero h1+p{margin-top:1.25rem}
 .hero .links{margin-top:1.5rem}
