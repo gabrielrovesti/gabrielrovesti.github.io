@@ -3,21 +3,21 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Gabriel Rovesti, backend developer and CS teacher</title>
-<meta name="description" content="Backend developer at Technology Reply, computer science teacher and accessibility advocate in Padua.">
-<meta name="color-scheme" content="dark">
-<meta name="theme-color" content="#0b1020">
+<title>Gabriel Rovesti, backend engineer in Padua</title>
+<meta name="description" content="Backend engineer at Technology Reply in Padua, working on Java and Spring Boot services for the Generali group. Previously a networking teacher and university tutor.">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0b1020" media="(prefers-color-scheme: dark)">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Gabriel Rovesti, backend developer and CS teacher">
-<meta property="og:description" content="Backend developer at Technology Reply, computer science teacher and accessibility advocate in Padua.">
+<meta property="og:url" content="https://gabrielrovesti.github.io/">
+<meta property="og:title" content="Gabriel Rovesti, backend engineer in Padua">
+<meta property="og:description" content="Java and Spring Boot services for the Generali group, at Technology Reply. Also formal methods, mobile accessibility and teaching.">
 <meta property="og:image" content="https://gabrielrovesti.github.io/img/gabriel.jpg">
 <link rel="icon" href="./img/favicon.ico">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Bricolage+Grotesque:wght@700&display=swap" rel="stylesheet">
+<link rel="preload" href="./fonts/atkinson-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="./css/styles.css">
-<script src="./js/main.js" defer></script>
 <script>document.documentElement.classList.add('js')</script>
+<script src="./js/main.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -25,100 +25,131 @@
 <div class="wrap">
 <a class="name" href="./index.html">Gabriel Rovesti</a>
 <nav aria-label="Main">
-<button type="button" class="burger" aria-expanded="false" aria-controls="menu"><span class="bars" aria-hidden="true"></span>Menu</button>
-<ul id="menu"><li><a href="#about">About</a></li><li><a href="#work">Work</a></li><li><a href="#projects">Projects</a></li><li><a href="#accessibility">Accessibility</a></li><li><a href="#credentials">Credentials</a></li><li><a href="#media">Media</a></li><li><a href="./notes.html">Notes</a></li></ul>
+<button type="button" class="burger" aria-expanded="false" aria-controls="menu">Menu</button>
+<ul id="menu"><li><a href="#work">Work</a></li><li><a href="#projects">Projects</a></li><li><a href="#accessibility">Accessibility</a></li><li><a href="#background">Background</a></li><li><a href="./notes.html">Notes</a></li></ul>
 </nav>
 </div>
 </header>
 <main id="main" class="wrap" tabindex="-1">
 <section class="hero" aria-labelledby="h">
 <div>
-<h1 id="h">I build backend software and teach how it works.</h1>
-<p class="motto"><mark>Simple (for real).</mark></p>
-<p>I write code, teach computer science, and care a lot about making software accessible to everyone. I'm Gabriel, an IT Consultant at Technology Reply in Padua.</p>
-<p class="actions"><a class="button" href="./docs/CV Gabriel Rovesti_English.pdf">Download CV (PDF)</a> <a href="mailto:rovestigabriel@gmail.com">Email me</a></p>
+<h1 id="h">I maintain and modernise Java services for an insurance group.</h1>
+<p>I'm Gabriel, an IT consultant at Technology Reply in Padua, working for Generali. I'm the application lead for three of their core systems. That means Spring Boot microservices, a move from Docker Swarm to Kubernetes, and being on call when something breaks.</p>
+<p>Before this I taught networking at a technical high school and tutored theory of computation at the University of Padua.</p>
+<p class="links"><a href="./docs/CV Gabriel Rovesti_English.pdf">CV (PDF)</a> <a href="mailto:rovestigabriel@gmail.com">Email</a> <a href="https://github.com/gabrielrovesti">GitHub</a> <a href="https://www.linkedin.com/in/gabriel-rovesti-601404220/">LinkedIn</a></p>
 </div>
 <img src="./img/gabriel.jpg" alt="Portrait of Gabriel Rovesti" width="200" height="200">
 </section>
 
-<section id="about" aria-labelledby="ab"><h2 id="ab">About</h2>
-<p>Backend developer, CS educator and accessibility specialist. I'm currently at Technology Reply, working on insurance solutions with Java, Spring Boot and AWS. I hold an M.Sc. (104/110) from the University of Padua, with a thesis on mobile accessibility, and a B.Sc. (98/110) from the same.</p>
-<p>Teaching has always been part of my work, not just something I do on the side. I've taught Systems and Networks at a technical high school, tutored university courses at UniPD, supported students with special needs, and given private lessons since 2016. Accessibility sits at the intersection of both: good software should work for everyone.</p>
-<h3 class="group">What I work with</h3>
-<ul class="dots"><li>Java, Spring Boot, TypeScript, Python</li><li>React Native, Flutter, Android</li><li>AWS, Docker, PostgreSQL, MongoDB</li><li>WCAG 2.2, mobile accessibility</li></ul></section>
+<section id="work" aria-labelledby="w"><h2 id="w">Work</h2>
+<div class="body">
+<article class="row"><p class="when">Sep 2025 to now</p><div><h3>IT Consultant, Technology Reply</h3><p class="muted">Client: Generali</p>
+<ul class="dots">
+<li>Application lead for three core systems: employee management (backend and frontend), a policy portal for insurance groups, and commission rates for call-centre sales. I follow their Java and Spring Boot services from impact analysis to production.</li>
+<li>Leading the move from Docker Swarm to Kubernetes, including the Jenkins pipelines, and tuning the heavier Oracle queries.</li>
+<li>Raising test coverage, fixing CVEs and bringing the platforms in line with DORA, the EU regulation on digital resilience in finance.</li>
+<li>Second- and third-level on-call for Genertel monitoring, using Grafana, Splunk and IBM Instana.</li>
+<li>Generative AI proofs of concept for claims assessment, and agents that fill in Jira epics and stories.</li>
+</ul></div></article>
+<article class="row"><p class="when">2024 to 2025</p><div><h3>Networking teacher, ITI Galileo Ferraris</h3>
+<p>Network architecture, configuration and security for a third-year and a fourth-year class, with practical exercises. I also wrote the individual learning plans for students with learning disorders. <a href="https://github.com/gabrielrovesti/sistemi-e-reti-2024-2025">Course material</a>, in Italian.</p></div></article>
+<article class="row"><p class="when">2023 to 2025</p><div><h3>Tutor, University of Padua</h3>
+<p>I ran classroom sessions for <a href="https://github.com/gabrielrovesti/Tutorato-Programmazione-ad-Oggetti-2023-2024">Object-Oriented Programming</a>, <a href="https://github.com/gabrielrovesti/Tutorato-Automi-e-Linguaggi-Formali-2024-2025">Automata and Formal Languages</a> (two years) and, in English for the master's degree, <a href="https://github.com/gabrielrovesti/Computability-Tutoring-2024-2025">Computability</a>. In 2025 I also coordinated the computer science tutors.</p>
+<p>In parallel, over 350 hours in the inclusion office, supporting students with disabilities and learning disorders and running their adapted exams.</p></div></article>
+<article class="row"><p class="when">2023</p><div><h3>Blockchain intern, Sync Lab</h3>
+<p>A film booking app on Ethereum that checks a viewer's age without revealing their personal data, built on W3C identity standards and zero-knowledge proofs. It became <a href="https://github.com/gabrielrovesti/VerifiedMovies">VerifiedMovies</a>, my bachelor's thesis.</p></div></article>
+<article class="row"><p class="when">2020 to 2021</p><div><h3>Customer service lead, Clesp</h3>
+<p>Seasonal work at a schoolbook distributor: I coordinated the support team, and used MySQL to check and correct order data.</p></div></article>
+<article class="row"><p class="when">2016 to 2026</p><div><h3>Private tutor and freelance consultant</h3>
+<p>Programming, maths, physics and languages for 10 to 15 students a week, from middle school to university. Also technical planning for two startups.</p></div></article>
+</div></section>
 
-<section id="work" aria-labelledby="w"><h2 id="w">Work</h2><ul class="rows">
-<li class="row"><p class="when">Sep 2025 to now</p><div><h3>IT Consultant</h3><p class="where">Technology Reply, for the Generali group</p><ul class="dots"><li>Own Java and Spring Boot services for core insurance and HR platforms.</li><li>Move workloads from Docker Swarm to Kubernetes.</li><li>Build cloud-native insurance platforms on AWS, with DORA-compliant quality coverage.</li><li>Work with Angular on the frontend, and monitor services in production.</li></ul></div></li>
-<li class="row"><p class="when">Sep 2024 to Jun 2025</p><div><h3>Teacher of Systems and Networks</h3><p class="where">ITI Galileo Ferraris, Padua</p><p>Network architectures, protocols and security for 3rd and 4th year students, with theory and hands-on labs.</p></div></li>
-<li class="row"><p class="when">Sep 2023 to Sep 2025</p><div><h3>Didactic and Coordination Tutor</h3><p class="where">University of Padua</p><p>Formal Languages and Automata, Object-Oriented Programming, and Computability.</p><ul class="dots"><li>Coordination tutor, Formal Languages and Automata (Jan to Jul 2025): led the tutoring team and ran lectures, exercises and mentoring for the B.Sc.</li><li>Didactic tutor, Computability (Sep 2024 to Jan 2025): lectures and project guidance for M.Sc. students, entirely in English.</li></ul></div></li>
-<li class="row"><p class="when">Jul 2023 to Sep 2025</p><div><h3>Tutor for Inclusion</h3><p class="where">University of Padua</p><p>One-to-one support and exam arrangements for students with special needs, including disabilities and learning disorders.</p></div></li>
-<li class="row"><p class="when">Feb 2016 to Feb 2026</p><div><h3>Private Teacher and IT Consultant</h3><p class="where">Freelance</p><p>Private lessons in programming, maths, CS and languages across school levels. IT support, WordPress sites for small clients, and technical advice to students and startups.</p></div></li>
-</ul></section>
+<section id="projects" aria-labelledby="p"><h2 id="p">Projects</h2>
+<div class="body">
+<p class="muted">Personal and university work. Client code stays with the client.</p>
+<article><h3><a href="https://github.com/gabrielrovesti/AccessibleHub">AccessibleHub</a></h3>
+<p>A React Native app that teaches developers mobile accessibility through components they can run and copy. I built it for my <a href="https://thesis.unipd.it/handle/20.500.12608/89971">master's thesis</a>, which compares React Native with Flutter using VoiceOver and TalkBack. By its measure, only 38% of components in React Native and 32% in Flutter were accessible without extra work.</p>
+<p class="muted">TypeScript, React Native, WCAG 2.2</p></article>
+<article><h3><a href="https://github.com/gabrielrovesti/fixpoint">fixpoint</a></h3>
+<p>An abstract interpreter for a small imperative language. It works out which values each variable can hold at every point of a program, without running it. Written for a software verification course, along with the proofs behind it.</p>
+<figure><div class="pair">
+<pre role="group" tabindex="0" aria-label="Input program"><code>x := 10;
+while x &gt; 0 do
+    x := x - 1
+done</code></pre>
+<pre role="group" tabindex="0" aria-label="Inferred values"><code>{x ∈ 10}
+{x ∈ [0, 10]}   loop head
+{x ∈ [1, 10]}
+{x ∈ [0, 9]}
+{x ∈ 0}         exit</code></pre>
+</div><figcaption>A program, and what the interpreter infers about it.</figcaption></figure>
+<p class="muted">Python</p></article>
+<article><h3><a href="https://github.com/gabrielrovesti/ctrl-verify">ctrl-verify</a></h3>
+<p>Two formal methods assignments. One is a pair of symbolic model checkers; the invariant checker returns the shortest counterexample when a property fails. The other synthesises a controller for two factory rovers, so they never collide or run flat away from a charger.</p>
+<p class="muted">Python, NuSMV, CIF</p></article>
+<article><h3><a href="https://github.com/gabrielrovesti/spring-boot-migration-guide">spring-boot-migration-guide</a></h3>
+<p>What breaks when you move from Spring Boot 2.7 to 3.x and then 4.x, separating build failures from silent runtime changes. One small service is migrated across three git tags, so you can read each step as a diff.</p>
+<p class="muted">Java, Spring Boot</p></article>
+<article><h3><a href="https://github.com/gabrielrovesti/web-sentinel">web-sentinel</a></h3>
+<p>A Chrome extension that runs 24 security and accessibility checks on the current page and highlights the elements at fault. Everything stays in the browser.</p>
+<p class="muted">JavaScript</p></article>
+<h3 class="more">Smaller projects</h3>
+<ul class="small">
+<li><a href="https://github.com/gabrielrovesti/TinyML-Interpreter">TinyML-Interpreter</a>: an ML interpreter in F# with Hindley-Milner type inference</li>
+<li><a href="https://github.com/gabrielrovesti/mltt-padova">mltt-padova</a>: Martin-Löf type theory, formalised in Agda</li>
+<li><a href="https://github.com/gabrielrovesti/mini-compiler">mini-compiler</a>: a compiler and interpreter for a small language, in C</li>
+<li><a href="https://github.com/gabrielrovesti/weepingcan">weepingcan</a>: a bus-off attack on a simulated car network, and a detector for it</li>
+<li><a href="https://github.com/gabrielrovesti/modpwn">modpwn</a>: six attacks on a simulated Modbus industrial controller</li>
+<li><a href="https://github.com/gabrielrovesti/mini_astarte">mini_astarte</a>: a local IoT platform in Elixir, with MQTT and SQLite</li>
+<li><a href="https://github.com/gabrielrovesti/spotify-to-ytmusic-transfer">spotify-to-ytmusic-transfer</a>: moves playlists between the two services; it matched 2,151 of 2,205 tracks</li>
+</ul>
+<p><a href="https://github.com/gabrielrovesti?tab=repositories">All repositories</a></p>
+</div></section>
 
-<section id="projects" aria-labelledby="p"><h2 id="p">Projects</h2><ul class="list">
-<li><h3><a href="https://github.com/gabrielrovesti/AccessibleHub">AccessibleHub</a></h3><p>My M.Sc. thesis project: a toolkit for learning mobile accessibility, covering WCAG 2.2, MCAG and WCAG2Mobile with runnable examples. It turns dry guidelines into something developers can learn from.</p><p class="muted">React Native, TypeScript, WCAG 2.2. July 2025</p></li>
-<li><h3><a href="https://github.com/gabrielrovesti/spring-boot-migration-guide">spring-boot-migration-guide</a></h3><p>A practical guide to migrating from Spring Boot 2.7 to 3.x and 4.x, checked against official sources, with a working demo at every stage. It grew out of migration work at Generali.</p><p class="muted">Java, Spring Boot</p></li>
-<li><h3><a href="https://github.com/gabrielrovesti/web-sentinel">web-sentinel</a></h3><p>A Chrome extension that audits any page for security and WCAG issues, with no network requests.</p><p class="muted">JavaScript, Manifest V3</p></li>
-<li><h3><a href="https://github.com/gabrielrovesti/ctrl-verify">ctrl-verify</a></h3><p>BDD-based supervisor synthesis for discrete event control, and symbolic model checking of safety and response properties for reactive systems.</p><p class="muted">CIF/ESCET, PyNuSMV, NuSMV. May 2026</p></li>
+<section id="accessibility" aria-labelledby="a"><h2 id="a">Accessibility</h2>
+<div class="body">
+<p>As an inclusion tutor I set up screen readers and braille displays for blind students, adapted their exams, and advised the university's admission test committees. Alongside the thesis, I published what I learned:</p>
+<ul class="dots">
+<li><a href="https://github.com/gabrielrovesti/Prove-di-Ammissione-Accessibili-UniPD">Accessible admission tests</a>: guides, checklists and templates for university exam committees, in Italian</li>
+<li><a href="https://github.com/gabrielrovesti/dhs-trusted-tester-v5.1.3-exam-prep-kit">Trusted Tester study kit</a>: notes and practice tests for the US DHS accessibility testing exam</li>
+<li><a href="https://github.com/gabrielrovesti/Master-Thesis-UniPD">Thesis sources</a>: the full React Native and Flutter comparison</li>
 </ul>
-<details><summary>More projects</summary>
-<h3 class="group">Teaching</h3><ul class="list">
-<li><h3><a href="https://github.com/gabrielrovesti/Tutorato-Automi-e-Linguaggi-Formali-2023-2024">CS tutoring materials</a></h3><p>Notes, exercises and slides for Formal Languages and Automata and OOP, built over two years as a tutor. My most starred repositories, still used by students every year.</p><p class="muted">LaTeX. 2023 to 2025</p></li>
-</ul>
-<h3 class="group">Formal methods and languages</h3><ul class="list">
-<li><h3><a href="https://github.com/gabrielrovesti/fixpoint">fixpoint</a></h3><p>Semantics proofs and a full abstract interpreter for a While language.</p><p class="muted">Software verification</p></li>
-<li><h3><a href="https://github.com/gabrielrovesti/mltt-padova">mltt-padova</a></h3><p>A formalisation of Martin-Löf type theory.</p><p class="muted">Agda</p></li>
-<li><h3><a href="https://github.com/gabrielrovesti/TinyML-Interpreter">TinyML-Interpreter</a></h3><p>A university project for Functional Languages: an ML interpreter with Hindley-Milner type inference, and a way into type theory.</p><p class="muted">F#. June 2025</p></li>
-<li><h3><a href="https://github.com/gabrielrovesti/mini-compiler">mini-compiler</a></h3><p>A compiler and interpreter built from scratch.</p><p class="muted">C</p></li>
-</ul>
-<h3 class="group">Security</h3><ul class="list">
-<li><h3><a href="https://github.com/gabrielrovesti/weepingcan">weepingcan</a></h3><p>Research on the WeepingCAN attack, with intrusion detection and recovery.</p><p class="muted">Python</p></li>
-<li><h3><a href="https://github.com/gabrielrovesti/modpwn">modpwn</a></h3><p>Modbus/TCP attack simulation against a live PLC server, no hardware needed.</p><p class="muted">Python</p></li>
-<li><h3><a href="https://github.com/gabrielrovesti/VerifiedMovies">VerifiedMovies</a></h3><p>My B.Sc. thesis, built during an internship at Sync Lab: a DApp on Ethereum using self-sovereign identity and zero-knowledge proofs to authenticate movie metadata.</p><p class="muted">Solidity, TypeScript. June 2023</p></li>
-</ul>
-<h3 class="group">Backend and tools</h3><ul class="list">
-<li><h3><a href="https://github.com/gabrielrovesti/event-analyzer">event-analyzer</a></h3><p>Real-time event analysis as a reactive system.</p><p class="muted">Spring Boot, MongoDB, Redis</p></li>
-<li><h3><a href="https://github.com/gabrielrovesti/mini_astarte">mini_astarte</a></h3><p>A small, local IoT platform inspired by Astarte.</p><p class="muted">Elixir, MQTT, SQLite</p></li>
-<li><h3><a href="https://github.com/gabrielrovesti/PredictSense">PredictSense</a></h3><p>A personal experiment in ML and microservices: anomaly detection with async messaging and a dashboard, built to learn how the pieces fit.</p><p class="muted">TensorFlow, FastAPI, RabbitMQ, Streamlit, Docker. April 2025</p></li>
-<li><h3><a href="https://github.com/gabrielrovesti/clipclean">clipclean</a></h3><p>A system-wide clipboard cleaner.</p><p class="muted">Python</p></li>
-<li><h3><a href="https://github.com/gabrielrovesti/typst-dev-cv-template">typst-dev-cv-template</a></h3><p>A minimal CV template for developers.</p><p class="muted">Typst</p></li>
-<li><h3><a href="https://github.com/gabrielrovesti/FlutterRustImageFX">FlutterRustImageFX</a></h3><p>Can Flutter and Rust compiled to WebAssembly talk without too much pain? Image filters as a test. Spoiler: mostly yes.</p><p class="muted">Flutter, Rust, WebAssembly. February 2025</p></li>
-</ul></details>
-<p><a href="https://github.com/gabrielrovesti?tab=repositories">All repositories on GitHub</a></p></section>
+</div></section>
 
-<section id="accessibility" aria-labelledby="a"><h2 id="a">Accessibility</h2><ul class="list">
-<li><h3><a href="https://github.com/gabrielrovesti/Master-Thesis-UniPD">From guidelines to code</a></h3><p>My M.Sc. thesis compares how React Native and Flutter support accessible mobile interfaces.</p></li>
-<li><h3><a href="https://github.com/gabrielrovesti/Prove-di-Ammissione-Accessibili-UniPD">Accessible admission tests</a></h3><p>Guides, checklists and templates for University of Padua exam committees.</p></li>
-<li><h3><a href="https://github.com/gabrielrovesti/dhs-trusted-tester-v5.1.3-exam-prep-kit">Trusted Tester study kit</a></h3><p>A study guide, Section 508 and WCAG 2.1 criteria matrix and practice tests for DHS Trusted Tester v5.1.3.</p></li>
-<li><h3>Working with students</h3><p>Screen readers, braille displays and adapted exams, as a tutor for inclusion.</p></li>
-</ul></section>
+<section id="background" aria-labelledby="b"><h2 id="b">Background</h2>
+<div class="body">
+<article class="row"><p class="when">2023 to 2025</p><div><h3>M.Sc. in Computer Science, 104/110</h3><p class="muted">University of Padua</p></div></article>
+<article class="row"><p class="when">2020 to 2023</p><div><h3>B.Sc. in Computer Science, 98/110</h3><p class="muted">University of Padua</p></div></article>
+<article class="row"><p class="when">2015 to 2020</p><div><h3>Technical diploma in IT, 100/100</h3><p class="muted">Polo Tecnico di Adria</p></div></article>
+<dl>
+<div class="row"><dt>Used at work</dt><dd>Java, Spring Boot, Angular, Oracle SQL, Docker, Kubernetes, Jenkins, AWS, Grafana, Splunk, Instana</dd></div>
+<div class="row"><dt>Used in projects</dt><dd>Python, TypeScript, React Native, Flutter, F#, Elixir, Agda, C, MongoDB, Redis</dd></div>
+<div class="row"><dt>Courses and certificates</dt><dd>Neo4j Certified Professional, MongoDB Java Developer Path, Reactive Architecture (Lightbend), Kubernetes and Cilium introductions (Linux Foundation), Apache Flink introduction (Ververica), Claude Code partner badge (Anthropic), Section 508 and Trusted Tester training (US DHS), Accessible Technology Design (AccessibleEU)</dd></div>
+<div class="row"><dt>Awards</dt><dd>Second place in Accattivante Accessibile 2023, the University of Padua's accessible website contest; Top 50 STEM students 2024/25</dd></div>
+<div class="row"><dt>Languages</dt><dd>Italian (native), English (C1, IELTS 7.5), French (B1), basic Spanish and German</dd></div>
+</dl>
+</div></section>
 
-<section id="credentials" aria-labelledby="c"><h2 id="c">Education and certifications</h2><ul class="rows">
-<li class="row"><p class="when">2023 to 2025</p><div><h3>M.Sc. in Computer Science, 104/110</h3><p class="where">University of Padua</p></div></li>
-<li class="row"><p class="when">2020 to 2023</p><div><h3>B.Sc. in Computer Science, 98/110</h3><p class="where">University of Padua</p></div></li>
-</ul>
-<ul class="certs">
-<li>IELTS General Training 7.5 (C1)</li><li>Neo4j Certified Professional</li><li>MongoDB Java Developer Path</li><li>Introduction to Kubernetes (LFS158), Linux Foundation</li><li>Reactive Architecture, Lightbend</li><li>Claude Code Partner Badge, Anthropic</li><li>NSE 1 and 2, Fortinet</li><li>Accessible Technology Design, AccessibleEU</li>
-</ul>
-<p><a href="https://www.linkedin.com/in/gabriel-rovesti-601404220/">All certifications on LinkedIn</a></p></section>
-
-<section id="media" aria-labelledby="m"><h2 id="m">Interviews and talks</h2>
-<h3 id="radio">Storytime, radio interview (December 2024, in Italian)</h3>
-<p>Talking about CS education, peer tutoring and working with students with specific learning disabilities.</p>
+<section id="media" aria-labelledby="m"><h2 id="m">Talks</h2>
+<div class="body">
+<h3 id="radio">Storytime, radio interview, 2024 (in Italian)</h3>
+<p>On computer science education, peer tutoring and students with learning disorders.</p>
 <audio controls preload="none" aria-labelledby="radio" src="./audio/interview.mp3"></audio>
-<h3 id="scegli">Scegli con Noi, orientation event (2024, in Italian)</h3>
-<p>Invited as a veteran student to share thoughts on university life and academic choices with incoming students.</p>
+<h3 id="scegli">Scegli con Noi, orientation event, 2024 (in Italian)</h3>
+<p>Talking to incoming students about university life and choosing a degree.</p>
 <video controls preload="metadata" aria-labelledby="scegli" src="./video/Scegli con Noi.mp4"></video>
 <h3>Thesis defences</h3>
-<p class="links"><a href="https://www.youtube.com/watch?v=lEy9ETcGCQw">Master's thesis (video)</a> <a href="https://www.youtube.com/watch?v=vG54pskaWoc">Bachelor's thesis (video)</a></p></section>
+<p class="links"><a href="https://www.youtube.com/watch?v=lEy9ETcGCQw">Master's (video)</a> <a href="https://www.youtube.com/watch?v=vG54pskaWoc">Bachelor's (video)</a></p>
+</div></section>
 
-<section id="notes" aria-labelledby="n"><h2 id="n">University notes</h2>
-<p>Notes from the courses I attended at university, organised by year and subject, plus tutoring materials.</p>
-<p><a class="button secondary" href="./notes.html">Browse the notes</a></p></section>
+<section id="notes" aria-labelledby="n"><h2 id="n">Notes</h2>
+<div class="body">
+<p>I wrote up the courses I took at university, and many of the files are called some version of "Simple (for real)". They are free, and cover both degrees along with my tutoring material.</p>
+<p><a href="./notes.html">Browse the notes by year and course</a></p>
+</div></section>
 </main>
 <footer class="wrap">
 <p><a href="mailto:rovestigabriel@gmail.com">rovestigabriel@gmail.com</a></p>
-<p><a href="https://www.linkedin.com/in/gabriel-rovesti-601404220/">LinkedIn</a> <a href="https://github.com/gabrielrovesti">GitHub</a></p>
 <p class="muted">© <span id="year">2026</span> Gabriel Rovesti, Padua, Italy</p>
 </footer>
 </body>

@@ -1,120 +1,90 @@
-/* Gabriel Rovesti. Simple (for real): black-blue, one accent. */
-:root{color-scheme:dark;--bg:#0b1020;--surface:#131a2e;--ink:#e9ecf4;--muted:#a9b2c7;--rule:#28324d;--mark:#7cc4ff}
+/* One typeface, one accent, light and dark. Shared by index.html and notes.html. */
+@font-face{font-family:"Atkinson Hyperlegible";font-weight:400;font-display:swap;src:url(../fonts/atkinson-400.woff2) format("woff2")}
+@font-face{font-family:"Atkinson Hyperlegible";font-weight:700;font-display:swap;src:url(../fonts/atkinson-700.woff2) format("woff2")}
+
+:root{color-scheme:light dark;--bg:#fff;--ink:#141a2a;--muted:#525c73;--rule:#d5dae5;--code:#f2f4f9;--link:#0b57a4}
+@media (prefers-color-scheme:dark){
+ :root{--bg:#0b1020;--ink:#e9ecf4;--muted:#a9b2c7;--rule:#28324d;--code:#131a2e;--link:#7cc4ff}
+}
+
 *{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
 body{background:var(--bg);color:var(--ink);font:1.0625rem/1.6 "Atkinson Hyperlegible",system-ui,sans-serif;overflow-wrap:break-word}
-.wrap{max-width:52rem;margin:0 auto;padding:0 1.25rem}
-a{color:inherit;text-underline-offset:.2em;text-decoration-thickness:1px}
-a:hover{background:var(--mark);color:#000}
-:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
-main:focus{outline:none}
-h1{font-size:clamp(2.1rem,6.5vw,3.5rem);line-height:1.1;letter-spacing:-.02em}
-h2{font-size:1.75rem;line-height:1.2;margin-bottom:1.5rem}
-h3{font-size:1.125rem;line-height:1.35}
-p+p,p+.actions{margin-top:.75rem}
+.wrap{max-width:60rem;margin:0 auto;padding:0 1.25rem}
 ul{list-style:none}
-.muted,.when,.where{color:var(--muted)}
+h1{font-size:clamp(1.9rem,5vw,2.75rem);line-height:1.15;letter-spacing:-.015em;text-wrap:balance}
+h2{font-size:1.25rem;line-height:1.4}
+h3{font-size:1.0625rem;line-height:1.5}
+p+p{margin-top:.75rem}
+a{color:var(--link);text-decoration-thickness:1px;text-underline-offset:.2em}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:3px solid var(--link);outline-offset:3px}
+main:focus{outline:none}
+.muted,.when,dt,figcaption{color:var(--muted)}
+.links{display:flex;flex-wrap:wrap;gap:.25rem 1.5rem}
 .skip{position:absolute;left:-999rem}
-.skip:focus{left:.5rem;top:.5rem;background:var(--bg);padding:.75rem;z-index:10}
-.top{border-bottom:1px solid var(--rule)}
-.top .wrap{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;min-height:4rem}
-.name{font-weight:700;text-decoration:none}
-#menu{display:flex;flex-wrap:wrap;gap:0 1.25rem}
-#menu a{display:inline-block;padding:.6rem 0;text-decoration:none}
+.skip:focus{left:.5rem;top:.5rem;background:var(--bg);padding:.75rem;z-index:1}
+
+/* Header and footer */
+.top .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;min-height:4.5rem}
+.name{color:inherit;font-weight:700;text-decoration:none}
+#menu{display:flex;flex-wrap:wrap;gap:0 1.5rem}
+#menu a{display:inline-block;padding:.6rem 0;color:inherit;text-decoration:none}
 #menu a:hover,#menu a[aria-current]{text-decoration:underline}
 .burger{display:none}
-section{padding:3.5rem 0;border-bottom:1px solid var(--rule)}
-section:last-child{border-bottom:0}
-section[id]{scroll-margin-top:1rem}
-.hero{display:grid;grid-template-columns:1fr auto;gap:2.5rem;align-items:center;padding:4.5rem 0}
-.hero img{width:12.5rem;height:12.5rem;object-fit:cover;border-radius:50%}
-.motto{font-size:1.5rem;font-weight:700;margin:1rem 0}
-mark{background:var(--mark);color:#000;padding:0 .25em}
-.actions{display:flex;flex-wrap:wrap;gap:1.25rem;align-items:center;margin-top:1.75rem}
-.button{display:inline-block;background:var(--ink);color:var(--bg);border:2px solid var(--ink);padding:.6rem 1.1rem;font-weight:700;text-decoration:none}
-.button.secondary{background:transparent;color:var(--ink)}
-.button:hover{background:var(--mark);border-color:var(--mark);color:#000}
-.rows{display:grid;gap:2rem}
-.row{display:grid;grid-template-columns:12rem 1fr;gap:1rem}
+footer.wrap{border-top:1px solid var(--rule);padding-top:2rem;padding-bottom:3rem}
+
+/* Sections: heading on the left, content on the right */
+section{padding:3rem 0;border-top:1px solid var(--rule)}
+main>section[id]{display:grid;grid-template-columns:10rem minmax(0,1fr);gap:1.25rem 2rem}
+.hero{display:grid;grid-template-columns:1fr auto;gap:3rem;padding:3.5rem 0 4rem;border:0}
+.hero p{max-width:38rem}
+.hero h1+p{margin-top:1.25rem}
+.hero .links{margin-top:1.5rem}
+.hero img{width:11rem;height:11rem;object-fit:cover}
+.body{max-width:44rem}
+.body>*+article{margin-top:2rem}
+.row{display:grid;grid-template-columns:9rem minmax(0,1fr);gap:.25rem 1.5rem}
 .dots{list-style:disc;padding-left:1.2rem;margin-top:.5rem}
-.list{display:grid;gap:1.75rem}
-details{margin-top:1.5rem}
-summary{cursor:pointer;font-weight:700;padding:.6rem 0}
-details>ul,details>.course{margin-top:1rem}
-.certs{columns:2;column-gap:2rem;margin:2rem 0 1rem}
-.certs li{break-inside:avoid;padding:.3rem 0}
-#media h3{margin-top:2rem}
-#media h2+h3{margin-top:0}
+.dots li+li{margin-top:.4rem}
+.body>article>p.muted{margin-top:.35rem}
+.more{margin-top:2.5rem}
+.small{margin:.5rem 0 1.25rem}
+.small li{padding:.2rem 0}
+dl{margin-top:2rem}
+dl .row{padding:.75rem 0;border-top:1px solid var(--rule)}
+
+figure{margin:1rem 0 .75rem}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:.75rem}
+pre{background:var(--code);padding:.9rem 1rem;overflow-x:auto;font:.9rem/1.55 ui-monospace,"Cascadia Mono",Consolas,Menlo,monospace}
+code{font:inherit}
+figcaption{margin-top:.5rem;font-size:.95rem}
+
+#media h3:not(:first-child){margin-top:2rem}
 audio,video{display:block;width:100%;margin-top:.75rem}
-.links,footer p:nth-child(2){display:flex;flex-wrap:wrap;gap:1.25rem}
-details{border-bottom:1px solid var(--rule);margin-top:0;padding:.25rem 0}
-.course{padding:.75rem 0 .75rem 1rem}
+
+/* Notes page */
+main>h1{margin-top:2rem}
+.motto{margin:.25rem 0 1rem;font-size:1.25rem;color:var(--muted)}
+.motto+p{margin-bottom:2.5rem}
+main>section:not([class]):not([id])>h2{margin-bottom:.75rem}
+details{border-top:1px solid var(--rule)}
+summary{cursor:pointer;font-weight:700;padding:.75rem 0}
+.course{padding:.5rem 0 1rem 1.1rem}
 .course li{padding:.2rem 0}
-h1+.motto+p{margin-top:0}
-footer{padding-top:2.5rem;padding-bottom:3rem;border-top:1px solid var(--rule)}
+
 @media (max-width:48rem){
- .js .burger{display:flex;align-items:center;gap:.6rem;min-height:2.75rem;padding:0 .5rem;background:none;border:0;color:inherit;font:inherit;cursor:pointer}
- .bars,.bars::before,.bars::after{display:block;width:1.4rem;height:2px;background:currentColor}
- .bars{position:relative}.bars::before,.bars::after{content:"";position:absolute}.bars::before{top:-7px}.bars::after{top:7px}
- [aria-expanded=true] .bars{background:transparent}
- [aria-expanded=true] .bars::before{top:0;transform:rotate(45deg)}
- [aria-expanded=true] .bars::after{top:0;transform:rotate(-45deg)}
+ .js .burger{display:block;min-height:2.75rem;padding:0 .9rem;background:none;border:1px solid var(--muted);color:inherit;font:inherit;cursor:pointer}
  nav{display:contents}
  #menu{width:100%}
  .js #menu{display:none}
  .js #menu.open{display:block;padding-bottom:.75rem}
  #menu.open a{display:block;border-top:1px solid var(--rule);padding:.8rem 0}
- .hero{grid-template-columns:1fr;gap:1.5rem;padding:2.5rem 0}
+ section{padding:2.25rem 0}
+ .hero{grid-template-columns:minmax(0,1fr);gap:1.5rem;padding:1.5rem 0 2.5rem}
  .hero img{order:-1;width:7rem;height:7rem}
- section{padding:2.5rem 0}
- .row{grid-template-columns:1fr;gap:.25rem}
- .certs{columns:1}
+ main>section[id],.row,.pair{grid-template-columns:minmax(0,1fr)}
+ h2{font-size:1.5rem}
 }
-@media print{.top,audio,video{display:none}}
-.group{margin:1.5rem 0 1rem;color:var(--muted)}
-
-/* Finish */
-h1,h2,.name,.motto{font-family:"Bricolage Grotesque","Atkinson Hyperlegible",system-ui,sans-serif}
-h1,h2,h3{text-wrap:balance}
-::selection{background:var(--mark);color:#000}
-.wrap{max-width:62rem}
-html{scroll-behavior:smooth}
-.name{font-size:1.2rem}
-#menu a{text-decoration:underline transparent 2px;transition:text-decoration-color .15s}
-#menu a:hover{background:none;color:inherit;text-decoration-color:var(--mark)}
-.hero{padding:5.5rem 0}
-.hero img{width:15rem;height:15rem;border-radius:1.5rem;box-shadow:.9rem .9rem 0 var(--mark)}
-.motto mark{background:linear-gradient(var(--mark),var(--mark)) 0 92%/100% .22em no-repeat;color:inherit;padding:0}
-.button{border-radius:.6rem;background:var(--mark);border-color:var(--mark);color:#000;transition:transform .12s,box-shadow .12s}
-.button:hover{transform:translateY(-2px);box-shadow:0 4px 0 #3f6f99}
-.button:active{transform:none;box-shadow:none}
-.button.secondary{color:var(--ink);background:transparent;border-color:var(--rule)}
-.button.secondary:hover{color:#000;background:var(--mark)}
-#main>section[id]:not(.hero){display:grid;grid-template-columns:14rem minmax(0,1fr);column-gap:2rem;align-content:start}
-#main>section[id]>h2{grid-column:1;grid-row:1/span 12;align-self:start;position:sticky;top:1.5rem}
-#main>section[id]>:not(h2){grid-column:2}
-.row{grid-template-columns:11rem 1fr}
-.when{white-space:nowrap}
-.when{font-size:.95rem;font-variant-numeric:tabular-nums}
-#projects>.list{grid-template-columns:1fr 1fr;gap:1rem}
-#projects>.list li{position:relative;background:var(--surface);border-radius:1rem;padding:1.25rem;display:flex;flex-direction:column;border:2px solid transparent;transition:border-color .15s,transform .15s}
-#projects>.list li:hover{border-color:var(--mark);transform:translateY(-3px)}
-#projects>.list h3 a::after{content:"";position:absolute;inset:0;border-radius:1rem}
-#projects>.list h3 a:hover{background:none;color:inherit}
-#projects>.list p{margin-top:.5rem}
-#projects>.list p.muted{margin-top:auto;padding-top:1rem;font-size:.9rem}
-.certs li{border-top:1px solid var(--rule);padding:.6rem 0}
-audio,video{border-radius:.75rem}
-@media (max-width:48rem){
- .hero{padding:2.5rem 0}
- .hero img{width:8rem;height:8rem}
- #main>section[id]:not(.hero){display:block}
- #main>section[id]>h2{position:static}
- .row{grid-template-columns:1fr}
- #projects>.list{grid-template-columns:1fr}
-}
-@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
-.hero img{box-shadow:none;border:1px solid var(--rule)}
-.motto mark{background:none;color:var(--mark)}
-#projects>.list li{border:1px solid var(--rule)}
-#projects>.list li:hover{border-color:var(--mark);transform:none}
-.group{color:var(--ink)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{.top nav,#media,.skip{display:none}}
