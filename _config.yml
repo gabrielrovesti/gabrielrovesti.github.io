@@ -5,7 +5,7 @@ url: https://gabrielrovesti.github.io
 timezone: Europe/Rome
 plugins: [jekyll-feed]
 feed: {excerpt_only: false}
-exclude: [README.md]
+exclude: [README.md, tools, notes-md]
 defaults:
   - scope: {path: "", type: posts}
     values: {layout: article, author: Gabriel Rovesti, permalink: "/articles/:title/"}

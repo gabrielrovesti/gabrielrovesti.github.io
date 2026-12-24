@@ -23,6 +23,21 @@ Plain HTML and CSS, plus a little JavaScript for the mobile menu and the notes s
 
 Files in `_drafts/` are never published on the site, but they are public in this repository. A post dated in the future stays hidden until the site is built on or after that day.
 
+## Turn the notes into accessible Markdown
+
+[`notes-md/`](notes-md/README.md) holds a text version of every PDF, made by `tools/pdf2md.py`, with images and formulas in place:
+
+```
+pip install pymupdf pillow
+python tools/pdf2md.py notes -o notes-md
+```
+
+1. Open `report.tsv` first. It lists the files with the most pages without text, which need the most work.
+2. In a file's `images.tsv`, describe each image in the last column.
+3. Run the script again. Your descriptions become the images' alternative text.
+
+Edit `images.tsv` rather than the converted text, because each run rewrites it. Check formulas and code against the PDF: they are the parts most likely to be wrong.
+
 ## Use this repo as a template
 
 1. Name your copy `<your-username>.github.io`, then turn on GitHub Pages for the `main` branch in Settings.
