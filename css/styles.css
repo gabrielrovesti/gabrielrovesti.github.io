@@ -51,6 +51,8 @@ main>section[id]{display:grid;grid-template-columns:10rem minmax(0,1fr);gap:1.25
 .small{margin-bottom:1rem}
 .small li{padding:.2rem 0}
 dl{margin-top:2rem}
+#fun dl{margin-top:0}
+#fun .row:first-child{padding-top:0;border:0}
 dl .row{padding:.75rem 0;border-top:1px solid var(--rule)}
 
 /* The name in braille: raised dots, lit from the top left */
