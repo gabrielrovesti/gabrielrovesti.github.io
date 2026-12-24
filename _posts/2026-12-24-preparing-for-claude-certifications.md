@@ -11,7 +11,7 @@ Certification is open to [organisations in the Claude Partner Network](https://w
 
 If you can register, the two exams share a format:
 
-| | Both exams |
+| Detail | Both exams |
 | :--- | :--- |
 | **Questions** | 70 scenarios, of which 60 count |
 | **Time** | 120 minutes, so about 1 minute 40 each |
