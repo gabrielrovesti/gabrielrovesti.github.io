@@ -185,6 +185,7 @@ main>section#work,main>section#accessibility,main>section#background,main>sectio
 .fact svg{display:block;width:2.75rem;height:2.75rem;margin-bottom:.9rem;overflow:visible;fill:none;stroke:var(--link);stroke-width:3;stroke-linecap:round;stroke-linejoin:round;transition:transform .5s cubic-bezier(.2,2,.4,1)}
 .fact:hover svg{transform:rotate(-10deg) scale(1.15)}
 .fact a{color:inherit;font-weight:700}
+.fact .btn{color:var(--bg)}
 a.fact{color:inherit;text-decoration:none}
 a.fact b{display:block;margin-bottom:.35rem;font-size:1.1875rem;line-height:1.25}
 a.fact:hover{outline:4px solid var(--ring);outline-offset:4px}
@@ -423,6 +424,64 @@ rect.bologna{fill:#a81e2d}
 .glasses div .rim{stroke:var(--flat)}
 .say{position:absolute;left:-999rem}
 
+/* The retro corner */
+.telly{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);grid-template-rows:1fr auto auto 1fr;gap:0 3rem;margin-top:1.75rem;padding:2.25rem 3rem;background:var(--card);border-radius:2rem;box-shadow:var(--lift)}
+.telly>*+*{grid-column:2}
+.telly [role=status]{grid-row:2}
+.telly .engine,.deck .engine{color:var(--ink);font-size:1.75rem;font-weight:700;line-height:1.15}
+.telly .tools{grid-row:3}
+.crt{position:relative;grid-row:1/-1;display:flex;align-items:center;justify-content:center;overflow:hidden;aspect-ratio:4/3;border:14px solid #2b2b31;border-radius:2.25rem;background:#1b1b1f;color:#d5d7de;font-weight:700}
+.crt::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(#0000 0 3px,#0000002e 3px 5px)}
+.crt .pix{height:100%}
+.on .pix{animation:tune .45s steps(6)}
+@keyframes tune{from{transform:scaleY(.03);filter:brightness(4)}}
+.on.broken .pix{animation:roll .5s 3 steps(5)}
+@keyframes roll{50%{transform:translate(-8%,30%) skewX(14deg)}}
+.pix{display:block;shape-rendering:crispEdges}
+.carts{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:1rem;margin:1.75rem 0}
+.carts li{min-width:0}
+.carts button{display:flex;flex-direction:column;width:100%;height:100%;padding:.6rem .6rem .9rem;border:0;border-radius:.6rem .6rem 1.25rem 1.25rem;background:#d3d5dd;box-shadow:inset 0 -5px 0 #0002,var(--lift);color:#1b1b1f;font:inherit;font-size:.9375rem;line-height:1.25;text-align:center;cursor:pointer;overflow-wrap:anywhere;transition:transform .3s cubic-bezier(.2,1.8,.4,1)}
+.carts .disc{border-radius:.6rem;background:#fff}
+.carts button:hover{transform:translateY(-5px)}
+.carts [aria-pressed=true]{outline:4px solid var(--ring);outline-offset:3px}
+.label{display:block;width:100%;margin-bottom:.6rem;border-radius:.4rem}
+.label .pix{width:min(6.5rem,100%);margin:auto}
+.carts b,.yr{display:block;width:100%}
+.yr{margin-top:auto;padding-top:.15rem;color:#4a4d55}
+
+/* The record player */
+.red{--a:#ff9aa2;--b:#d3303f;--d:#8f1522}
+.brown{--a:#dcb48a;--b:#a8703f;--d:#6b4120}
+@media (prefers-color-scheme:dark){.red{--a:#8f1f2c;--b:#380f16;--d:#e0505f}.brown{--a:#6e4524;--b:#2e1c0f;--d:#b98050}}
+.deck{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);align-items:center;gap:3rem;margin-top:2.5rem;padding:2.5rem 3rem;background:var(--card);border-radius:2rem;box-shadow:var(--lift)}
+.deck .btn{margin:0}
+.turntable{display:block;width:100%}
+.plinth{fill:#e9dccb;stroke:#1b1b1f;stroke-width:4}
+.plate{fill:#c9cbd3;stroke:#1b1b1f;stroke-width:4}
+.vinyl{fill:#1b1b1f;transform-origin:140px 130px}
+.vinyl path{fill:none;stroke:#ffffff38;stroke-width:3;stroke-linecap:round}
+.vinyl .sticker{fill:var(--d,#8d909b)}
+.vinyl .mark{stroke:#fff;stroke-width:5}
+.hole{fill:#fff}
+.arm{transform-origin:290px 54px;transform:rotate(-14deg);transition:transform .6s;fill:#f4f4f6;stroke:#1b1b1f;stroke-width:4}
+.arm path{fill:none;stroke-width:8;stroke-linecap:round;stroke-linejoin:round}
+.arm .needle{stroke-width:14}
+.playing .arm{transform:rotate(11deg)}
+.playing .vinyl{animation:turn 1.8s 8 linear}
+@keyframes turn{to{transform:rotate(1turn)}}
+.album.crate{grid-template-columns:repeat(4,minmax(0,1fr))}
+.crate .face{height:auto;aspect-ratio:1}
+.album.crate .ico{width:48%;height:48%}
+.crate b button{min-height:0;padding:0;background:none;border:0;color:inherit;font:inherit;cursor:pointer}
+.crate b button::after{content:"";position:absolute;inset:0;border-radius:.6rem}
+.crate b button[aria-pressed=true]::after,.crate b button:focus-visible::after{outline:4px solid var(--ring);outline-offset:3px}
+.crate b button:focus-visible{outline:none}
+.album.crate .who{display:block;color:#54575f}
+.crate .about{padding:.4rem .35rem 0}
+.crate .about a{color:#0a58b0}
+.js .crate .about{display:none}
+.solid{fill:#1b1b1f}
+
 @media (max-width:48rem){
  .js .burger{display:block;min-height:2.75rem;padding:0 .9rem;background:none;border:1px solid var(--muted);border-radius:2rem;color:inherit;font:inherit;cursor:pointer}
  nav{display:contents}
@@ -474,6 +533,15 @@ rect.bologna{fill:#a81e2d}
  .twenty .tools button{padding:.5rem 1.05rem}
  .glasses{grid-template-columns:repeat(auto-fit,minmax(min(100%,max(3.5rem,21%)),1fr));gap:.5rem}
  .glasses li{font-size:.8125rem}
+ .telly{display:block;padding:1.25rem}
+ .telly [role=status]{min-height:9.5rem;margin-top:1.25rem}
+ .telly .tools{margin-top:.5rem}
+ .crt{border-width:9px;border-radius:1.5rem}
+ .carts{grid-template-columns:repeat(auto-fit,minmax(min(100%,max(5.75rem,28%)),1fr));gap:.7rem}
+ .carts button{padding:.4rem .4rem .75rem;font-size:.8125rem}
+ .deck{grid-template-columns:minmax(0,1fr);gap:1.25rem;margin-top:1.5rem;padding:1.25rem}
+ .deck [role=status]{min-height:9rem}
+ .album.crate{grid-template-columns:repeat(auto-fit,minmax(min(100%,max(8rem,40%)),1fr))}
  section{padding:2.5rem 0}
  .hero{grid-template-columns:minmax(0,1fr);gap:1.5rem;padding:1.5rem 0 2.5rem}
  .hero img{order:-1;width:7rem;height:7rem}

@@ -1,4 +1,4 @@
-// Every sound on the Play page, made from noise and simple tones. No recordings.
+// Every sound on the Play and Records pages, made from noise and simple tones. No recordings.
 // Each one takes an audio context and a start time.
 const Sounds = {
   tone(ctx, t, hz, length, level, { to = hz, type = 'sine' } = {}) {
@@ -70,6 +70,9 @@ const Sounds = {
     Sounds.tone(ctx, t, 120, 0.12, 0.4, { to: 60 });
     Sounds.noise(ctx, t + 0.05, 0.9, 0.3, 750, { to: 320, q: 2, attack: 0.15 });
   },
+  chip(ctx, t, list) { list.forEach((hz, i) => Sounds.tone(ctx, t + i * 0.09, hz, i === list.length - 1 ? 0.4 : 0.11, 0.06, { type: 'square' })); },
+  buzz(ctx, t) { [98, 104, 92].forEach((hz, i) => Sounds.tone(ctx, t + i * 0.14, hz, 0.15, 0.08, { type: 'sawtooth' })); },
+  blow(ctx, t) { Sounds.noise(ctx, t, 0.5, 0.7, 900, { to: 1800, q: 0.8, attack: 0.12 }); },
   notes(ctx, t, list, length = 0.7) { list.forEach((hz, i) => Sounds.tone(ctx, t + i * 0.16, hz, length, 0.13, { type: 'triangle' })); },
 };
 

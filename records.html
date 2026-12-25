@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Twelve records, Gabriel Rovesti</title>
+<meta name="description" content="The twelve artists who influenced me most, one record each. Put one on.">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#f4f4f6" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#17171a" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://gabrielrovesti.github.io/records.html">
+<meta property="og:title" content="Twelve records">
+<meta property="og:description" content="The twelve artists who influenced me most, one record each. Put one on.">
+<meta property="og:image" content="https://gabrielrovesti.github.io/img/card.png">
+<meta property="og:image:alt" content="Gabriel written in braille dots. I make complex software simple (for real).">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="./img/favicon.ico">
+<link rel="preload" href="./fonts/atkinson-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="./css/styles.css?v=10">
+<script>document.documentElement.classList.add('js')</script>
+<script src="./js/main.js?v=10" defer></script>
+<script src="./js/sounds.js?v=10" defer></script>
+<script src="./js/records.js?v=10" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+<div class="wrap">
+<a class="name" href="./index.html">Gabriel Rovesti</a>
+<nav aria-label="Main">
+<button type="button" class="burger" aria-expanded="false" aria-controls="menu">Menu</button>
+<ul id="menu"><li><a href="./index.html#work">Work</a></li><li><a href="./index.html#projects">Projects</a></li><li><a href="./index.html#accessibility">Accessibility</a></li><li><a href="./index.html#background">Background</a></li><li><a href="./notes.html">Notes</a></li><li><a href="./articles.html">Articles</a></li><li><a href="./play.html">Play</a></li></ul>
+</nav>
+</div>
+</header>
+<main id="main" class="wrap play" tabindex="-1">
+<h1>Twelve records.</h1>
+<p class="lead">Music is a deep passion of mine. These are the artists who influenced me most, with one record each to start from. Put one on.</p>
+<div class="deck" id="deck">
+<svg class="turntable" viewBox="0 0 340 260" aria-hidden="true">
+<rect class="plinth" x="6" y="6" width="328" height="248" rx="26"/>
+<circle class="plate" cx="140" cy="130" r="108"/>
+<g class="vinyl"><circle cx="140" cy="130" r="102"/><path d="M140 44a86 86 0 0 1 86 86M140 62a68 68 0 0 1 68 68M140 216a86 86 0 0 1-86-86M140 198a68 68 0 0 1-68-68"/><circle class="sticker" cx="140" cy="130" r="38"/><path class="mark" d="M118 130h12M140 108v12"/><circle class="hole" cx="140" cy="130" r="5"/></g>
+<g class="arm"><path d="M290 54v104l-24 44"/><circle cx="290" cy="54" r="19"/><path class="needle" d="M272 192l-14 22"/></g>
+</svg>
+<div>
+<div role="status"><p id="r-title" class="engine">Nothing on yet</p><p id="r-artist" class="muted"></p><p id="r-about" class="line">Choose a record from the crate.</p></div>
+<p class="tools"><button type="button" id="stop" hidden>Stop</button> <a class="btn" id="listen" href="https://www.youtube.com/" hidden>Hear the real one on YouTube</a></p>
+</div>
+</div>
+<section class="octave" aria-labelledby="c">
+<h2 id="c">The crate</h2>
+<p>The short grooves are made up, played with noise and simple tones. They're a wink at each artist, not the songs. The covers are drawings too.</p>
+<ul class="album crate">
+<li class="red" data-record="mj"><span class="face"><svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><path d="M6 10h36v30H6z"/><path d="M6 10h36M6 20h36M6 30h36M6 40h36M16 10v10M32 10v10M10 20v10M26 20v10M40 20v10M18 30v10M34 30v10"/></svg></span><b>Off the Wall</b><span class="who">Michael Jackson, 1979</span><p class="about"><span>His first album with Quincy Jones. They had met on the set of The Wiz.</span> <a href="https://www.youtube.com/results?search_query=Michael+Jackson+Off+the+Wall+album">Listen on YouTube</a></p></li>
+<li class="blue" data-record="sade"><span class="face"><svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><path d="M14 8h20l9 12-19 21L5 20zM5 20h38M17 20l7 21 7-21-7-12z"/></svg></span><b>Diamond Life</b><span class="who">Sade, 1984</span><p class="about"><span>A debut album. And Sade is the whole band, not only the singer.</span> <a href="https://www.youtube.com/results?search_query=Sade+Diamond+Life+album">Listen on YouTube</a></p></li>
+<li class="orange" data-record="brown"><span class="face"><svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><rect x="17" y="4" width="14" height="22" rx="7"/><path d="M10 20c0 18 28 18 28 0M24 34v10M15 44h18M17 13h14"/></svg></span><b>Live at the Apollo</b><span class="who">James Brown, 1963</span><p class="about"><span>His label didn't believe in it, so he paid for the recording himself.</span> <a href="https://www.youtube.com/results?search_query=James+Brown+Live+at+the+Apollo+album">Listen on YouTube</a></p></li>
+<li class="yellow" data-record="zucchero"><span class="face"><svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><path d="M9 16h24v26H9zM33 22h5q5 0 5 6t-5 6h-5M16 23v12M21 23v12M26 23v12M9 16q-3-8 5-8 3-5 9-2 8-3 10 10"/></svg></span><b>Oro, incenso &amp; birra</b><span class="who">Zucchero, 1989</span><p class="about"><span>Gold, incense and beer. The Three Kings had it almost right. Eric Clapton plays on it too.</span> <a href="https://www.youtube.com/results?search_query=Zucchero+Oro%2C+incenso+%26+birra+album">Listen on YouTube</a></p></li>
+<li class="green" data-record="doom"><span class="face"><svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><path d="M8 8q16-6 32 0l-2 20q-4 13-14 15Q14 41 10 28zM14 19l8 3-1 4h-6zM34 19l-8 3 1 4h6zM24 26v7M19 37h10"/></svg></span><b>Mm..Food</b><span class="who">MF DOOM, 2004</span><p class="about"><span>The title is an anagram of MF DOOM, and the songs are about food. An Emilian could have written it.</span> <a href="https://www.youtube.com/results?search_query=MF+DOOM+Mm..Food+album">Listen on YouTube</a></p></li>
+<li class="violet" data-record="mac"><span class="face"><svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 42C2 28 5 9 16 9q6 0 8 7 2-7 8-7c11 0 14 19-8 33zM24 16l-5 8 9 5-5 12"/></svg></span><b>Rumours</b><span class="who">Fleetwood Mac, 1977</span><p class="about"><span>Everyone in the band was breaking up with someone. They went to work anyway.</span> <a href="https://www.youtube.com/results?search_query=Fleetwood+Mac+Rumours+album">Listen on YouTube</a></p></li>
+<li class="pink" data-record="nicks"><span class="face"><svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><path d="M25 5q17 2 17 19T25 43q9-7 9-19T25 5zM12 10l2 5 5 2-5 2-2 5-2-5-5-2 5-2zM14 31l1 3 3 1-3 1-1 3-1-3-3-1 3-1z"/></svg></span><b>Bella Donna</b><span class="who">Stevie Nicks, 1981</span><p class="about"><span>Her first record on her own, and it went straight up to number one in America.</span> <a href="https://www.youtube.com/results?search_query=Stevie+Nicks+Bella+Donna+album">Listen on YouTube</a></p></li>
+<li class="brown" data-record="withers"><span class="face"><svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><path d="M6 22h36v19H6zM6 22q0-12 18-12t18 12M18 10q0-5 6-5t6 5M6 30h14M28 30h14"/><rect x="20" y="26" width="8" height="8"/></svg></span><b>Just As I Am</b><span class="who">Bill Withers, 1971</span><p class="about"><span>That's his real lunch box on the cover. He still worked in a factory making airplane parts.</span> <a href="https://www.youtube.com/results?search_query=Bill+Withers+Just+As+I+Am+album">Listen on YouTube</a></p></li>
+<li class="blue" data-record="gaye"><span class="face"><svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><path d="M7 24a17 17 0 0 1 34 0zM24 7V4M24 24v14q0 5-5 5t-5-5M7 24q5-5 8.500 0 4-5 8.500 0 4-5 8.500 0 4-5 8.500 0"/></svg></span><b>What's Going On</b><span class="who">Marvin Gaye, 1971</span><p class="about"><span>The story goes that Motown didn't want the song, and that he refused to record another until it came out.</span> <a href="https://www.youtube.com/results?search_query=Marvin+Gaye+What%27s+Going+On+album">Listen on YouTube</a></p></li>
+<li class="orange" data-record="wonder"><span class="face"><svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><path d="M5 10h38v28H5zM14 24v14M24 10v28M33 24v14"/><path class="solid" d="M11 10h6v15h-6zM30 10h6v15h-6z"/></svg></span><b>Songs in the Key of Life</b><span class="who">Stevie Wonder, 1976</span><p class="about"><span>Two records weren't enough, so he added a small third one. Twenty-one songs.</span> <a href="https://www.youtube.com/results?search_query=Stevie+Wonder+Songs+in+the+Key+of+Life+album">Listen on YouTube</a></p></li>
+<li class="pink" data-record="drake"><span class="face"><svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="21" r="14"/><path d="M4 41q5-5 10 0t10 0 10 0 10 0M18 15v.1M29 19v.1M21 27v.1"/></svg></span><b>Pink Moon</b><span class="who">Nick Drake, 1972</span><p class="about"><span>Two nights, one voice, one guitar. Only the title song has a little piano.</span> <a href="https://www.youtube.com/results?search_query=Nick+Drake+Pink+Moon+album">Listen on YouTube</a></p></li>
+<li class="green" data-record="tenco"><span class="face"><svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><path d="M34 5l5 5-5 4-3 18q-1 12-12 12T8 34q1-6 6-6 4 0 4 4t4 2l6-24zM30 17l5 1M29 23l5 1"/></svg></span><b>Luigi Tenco</b><span class="who">Luigi Tenco, 1962</span><p class="about"><span>The one with "Mi sono innamorato di te". I fell in love with you, because I had nothing else to do.</span> <a href="https://www.youtube.com/results?search_query=Luigi+Tenco+Luigi+Tenco+album">Listen on YouTube</a></p></li>
+</ul>
+<p class="end">More fun this way: <a href="./play.html">the Play page</a>.</p>
+</section>
+</main>
+<footer class="wrap">
+<p><a href="mailto:rovestigabriel@gmail.com">rovestigabriel@gmail.com</a></p>
+<p><a href="https://www.linkedin.com/in/gabriel-rovesti/">LinkedIn</a> <a href="https://github.com/gabrielrovesti">GitHub</a></p>
+<p class="muted">© <span id="year">2026</span> Gabriel Rovesti, Padua, Italy</p>
+</footer>
+</body>
+</html>

@@ -17,11 +17,12 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="./img/favicon.ico">
 <link rel="preload" href="./fonts/atkinson-400.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="./css/styles.css?v=9">
+<link rel="stylesheet" href="./css/styles.css?v=10">
 <script>document.documentElement.classList.add('js')</script>
-<script src="./js/main.js?v=9" defer></script>
-<script src="./js/sounds.js?v=9" defer></script>
-<script src="./js/play.js?v=9" defer></script>
+<script src="./js/main.js?v=10" defer></script>
+<script src="./js/sounds.js?v=10" defer></script>
+<script src="./js/play.js?v=10" defer></script>
+<script src="./js/games.js?v=10" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -95,6 +96,17 @@
 <p class="tools"><button type="button" data-side="left">Left</button> <button type="button" data-side="centre">Centre</button> <button type="button" data-side="right">Right</button></p>
 </div>
 </div>
+</section>
+<section class="octave" aria-labelledby="games">
+<h2 id="games">The retro corner</h2>
+<p>My favourite games of all time. Pick one and switch it on.</p>
+<div class="telly">
+<div class="crt" id="crt" aria-hidden="true"><span>No signal</span></div>
+<div role="status"><p id="g-name" class="engine">Nothing plugged in</p><p id="g-year" class="muted"></p><p id="g-line" class="line">Old cartridges need a little love.</p></div>
+<p class="tools"><button type="button" id="blow" hidden>Blow on it</button></p>
+</div>
+<ul class="carts" id="carts"></ul>
+<p>Prefer music? <a href="./records.html">Put a record on</a>.</p>
 </section>
 <p class="tools reset"><button type="button" id="again">Start everything over</button></p>
 <p class="say" role="status" id="say"></p>

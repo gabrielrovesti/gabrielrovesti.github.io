@@ -11,6 +11,7 @@ Plain HTML and CSS, plus a little JavaScript for the mobile menu and the notes s
 | `_posts/` | Articles, one Markdown file each |
 | `articles.html`, `_layouts/` | List of articles and the page templates |
 | `js/notes.js` | Bookshelf and course search, both built from the list in `notes.html` |
+| `play.html`, `records.html` | Small games, and a record player |
 | `css/styles.css` | All styles, for light and dark |
 | `docs/` | CV in Italian and English, study plans |
 | `fonts/` | Atkinson Hyperlegible, under the SIL Open Font License |
@@ -53,6 +54,10 @@ Each project is an `<article class="card">` in `index.html`: a colour, a drawing
 
 Each channel in "Watch and listen" is a link in `index.html`, with its title, one sentence and length. Copy one, change those, and draw a cover. `js/watch.js` puts it on the screen.
 
+## Adding a game or a record
+
+A game is one line in `js/games.js`: name, year, console, colour, a sentence and a small pixel drawing. A record is one `<li>` in `records.html`, plus a groove with the same name in `js/records.js`.
+
 ## After changing the styles or a script
 
-Raise the number after `?v=` in `index.html`, `notes.html`, `play.html` and `_layouts/default.html`. Otherwise returning visitors may see the new page with the old styles for a few minutes.
+Raise the number after `?v=` in `index.html`, `notes.html`, `play.html`, `records.html` and `_layouts/default.html`. Otherwise returning visitors may see the new page with the old styles for a few minutes.
