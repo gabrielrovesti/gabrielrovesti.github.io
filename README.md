@@ -7,6 +7,7 @@ Plain HTML and CSS, plus a little JavaScript for the mobile menu and the notes s
 | Path | Contents |
 | :--- | :--- |
 | `index.html` | Work, projects, background |
+| `it.html` | The home page in Italian. Built by `python -X utf8 tools/italian.py` from `index.html`: run it after every change there, never edit `it.html` by hand |
 | `notes.html`, `notes/` | University notes, by year and course |
 | `_posts/` | Articles, one Markdown file each |
 | `articles.html`, `_layouts/` | List of articles and the page templates |

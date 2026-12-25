@@ -38,7 +38,7 @@ function show(i) {
   }
   const keys = document.createElement('div');
   keys.className = 'keys';
-  keys.innerHTML = '<button type="button" data-step="-1" aria-label="Previous project">←</button><button type="button" data-step="1" aria-label="Next project">→</button><button type="button" class="close">Close</button>';
+  keys.innerHTML = `<button type="button" data-step="-1" aria-label="${tr('Previous project', 'Progetto precedente')}">←</button><button type="button" data-step="1" aria-label="${tr('Next project', 'Progetto successivo')}">→</button><button type="button" class="close">${tr('Close', 'Chiudi')}</button>`;
   if (links[now]) {
     const link = links[now].cloneNode();
     link.textContent = 'GitHub';

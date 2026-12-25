@@ -31,6 +31,10 @@ main:focus{outline:none}
 .top{position:sticky;top:0;z-index:2;background:var(--bg);background:color-mix(in srgb,var(--bg) 84%,transparent);-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px)}
 .top .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;min-height:4.5rem}
 .name{color:inherit;font-weight:700;text-decoration:none}
+.lang{display:flex;margin:0 auto 0 1rem;padding:.2rem;background:var(--code);border-radius:2rem}
+.lang a{min-width:2.4rem;padding:.25rem .5rem;border-radius:2rem;color:inherit;font-size:.9375rem;line-height:1.5;text-align:center;text-decoration:none}
+.lang a:hover{text-decoration:underline}
+.lang [aria-current]{background:var(--card);box-shadow:var(--lift);font-weight:700}
 #menu{display:flex;flex-wrap:wrap;gap:0 .15rem;margin-right:-.9rem}
 #menu a{display:inline-block;padding:.45rem .9rem;border-radius:2rem;color:inherit;text-decoration:none}
 #menu a:hover{background:var(--code)}
@@ -38,13 +42,21 @@ main:focus{outline:none}
 #menu li:last-child a{background:var(--ink);color:var(--bg);font-weight:400}
 #menu li:last-child a:hover{outline:3px solid var(--ring);outline-offset:3px}
 .burger{display:none}
-footer.wrap{border-top:1px solid var(--rule);padding-top:2rem;padding-bottom:3rem}
+footer{margin-top:4rem;padding-top:3.5rem;background:var(--card)}
+.foot{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr) minmax(0,1fr);gap:2.5rem}
+.foot h2+p{max-width:24rem;margin:.6rem 0 1.4rem}
+.foot nav{display:block}
+.foot nav p{font-weight:700}
+.foot li a{display:inline-block;padding:.3rem 0;color:inherit}
+.foot .btn{margin:0;overflow-wrap:anywhere}
+.skyline{aspect-ratio:1000/170;margin-top:2.5rem;background:linear-gradient(90deg,#f58a2c 32.2%,#4fa9e0 32.2% 68%,#c22a3b 68%);-webkit-mask:url(../img/skyline.svg) bottom/100% no-repeat;mask:url(../img/skyline.svg) bottom/100% no-repeat}
+.small-print{padding-top:1rem;padding-bottom:2rem;font-size:.9375rem}
 
 /* Sections: heading on the left, content on the right */
 section{padding:4rem 0}
 main>section[id]{display:grid;grid-template-columns:11.5rem minmax(0,1fr);gap:1.25rem 1.5rem}
 .hero{display:grid;grid-template-columns:1fr auto;gap:3.5rem 3rem;align-items:center;padding:2.5rem 0 4rem}
-.real{color:var(--link);white-space:nowrap}
+.real{color:var(--link);display:inline-block}
 .hero p{max-width:34rem;font-size:1.1875rem}
 .hero h1+p{margin-top:1.25rem}
 .hero .links{gap:.6rem;margin-top:1.75rem;font-size:1.0625rem}
@@ -133,7 +145,7 @@ dl .row{padding:.75rem 0;border-top:1px solid var(--rule)}
 .go.album li{animation:stick .4s calc(var(--n,0)*50ms) cubic-bezier(.2,1.7,.4,1) backwards}
 @keyframes stick{from{transform:rotate(9deg) scale(1.12) translateY(-14px)}}
 
-.tools-row{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem 3rem;margin-bottom:2.5rem}
+.tools-row{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem 3rem;margin-top:2.5rem}
 .chips{display:flex;flex-wrap:wrap;gap:.45rem;margin-top:.75rem}
 .chips li{padding:.25rem .85rem;background:var(--card);border-radius:2rem;box-shadow:var(--lift)}
 .bubbles{display:flex;flex-wrap:wrap;align-items:flex-end;gap:1.25rem;margin-top:1rem}
@@ -450,6 +462,10 @@ rect.bologna{fill:#a81e2d}
 .shortcuts svg{flex:none;width:2.25rem;height:2.25rem;overflow:visible;fill:none;stroke:currentColor;stroke-width:3.500;stroke-linecap:round;stroke-linejoin:round;transition:transform .5s cubic-bezier(.2,2,.4,1)}
 .shortcuts a:hover svg{transform:rotate(-12deg) scale(1.12)}
 .play .shortcuts{margin-top:2rem}
+#fun .shortcuts{margin:1.5rem 0 2.5rem}
+.can a{flex-direction:column;align-items:flex-start;padding:1rem}
+.can b,.can span span{display:block}
+.can span span{margin-top:.3rem;font-size:.9375rem;font-weight:400;line-height:1.4}
 
 /* The sections of the Play page, always at hand */
 html:has(.sections){scroll-padding-top:10rem}
@@ -571,6 +587,12 @@ html:has(.sections){scroll-padding-top:10rem}
  .face .ico{width:2.75rem;height:2.75rem}
  .face strong{right:.2rem;bottom:.2rem;padding:0 .3rem;font-size:.8125rem}
  .tools-row{grid-template-columns:minmax(0,1fr)}
+ .foot{grid-template-columns:repeat(auto-fit,minmax(min(100%,max(8rem,40%)),1fr));gap:2rem 1.5rem}
+ .foot>div{grid-column:1/-1}
+ .skyline{margin-top:2rem}
+ .lang{margin-left:.6rem}
+ .can a{overflow-wrap:anywhere;hyphens:auto}
+ .lang a{padding:.6rem .3rem}
  .screen{border-width:5px;border-radius:1.25rem}
  .channels{grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem .75rem}
  .channels a,.channels button{font-size:.875rem}
@@ -623,3 +645,5 @@ html:has(.sections){scroll-padding-top:10rem}
 @media (max-width:22rem){.card h3{padding-right:.5rem;font-size:.9375rem}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}@view-transition{navigation:none}*,::before,::after{animation:none!important;transition:none!important}}
 @media print{.frame{clip-path:none!important;margin:0!important;background:none;border:2px solid}.frame::before,.frame::after{display:none}.top nav,#media,.skip,.art{display:none}.top{position:static}.js .card .full{display:block}}
+@media (max-width:22rem){.lang a{min-width:2rem}.top .wrap{padding:0 1rem}.js .burger{padding:0 .7rem}}
+@media (max-width:16rem){.top{position:static}}

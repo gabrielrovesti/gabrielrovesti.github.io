@@ -13,7 +13,7 @@ const tv = document.createElement('div');
 tv.className = 'tv';
 tv.innerHTML = `<div class="screen"></div>
 <div class="now"><div role="status"><h3></h3><p class="text"></p><p class="muted"></p></div>
-<div class="keys"><button type="button" aria-label="Previous channel">\u2190</button><button type="button" aria-label="Next channel">\u2192</button><a hidden>YouTube</a></div></div>`;
+<div class="keys"><button type="button" aria-label="${tr('Previous channel', 'Canale precedente')}">\u2190</button><button type="button" aria-label="${tr('Next channel', 'Canale successivo')}">\u2192</button><a hidden>YouTube</a></div></div>`;
 document.querySelector('.channels').before(tv);
 const screen = tv.querySelector('.screen');
 const [back, forward] = tv.querySelectorAll('.keys button');
@@ -25,7 +25,7 @@ function tune(i) {
   const start = document.createElement('button');
   start.type = 'button';
   start.className = 'start';
-  start.innerHTML = '<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 2l14 8-14 8z"/></svg>Play';
+  start.innerHTML = '<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 2l14 8-14 8z"/></svg>' + tr('Play', 'Riproduci');
   start.addEventListener('click', play);
   screen.className = 'screen';
   screen.style.setProperty('--c', channel.colour);

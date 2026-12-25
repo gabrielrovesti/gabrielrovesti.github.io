@@ -1,4 +1,14 @@
-// Mobile menu and footer year. Everything else is plain HTML.
+// Language, mobile menu and footer year. Everything else is plain HTML.
+// tr() picks the text for the page's language: it.html is Italian, everything else is English.
+const tr = (en, it) => (document.documentElement.lang === 'it' ? it : en);
+try {
+  // Whoever chose Italian goes back to the Italian home page from everywhere.
+  if (document.querySelector('.lang')) localStorage.setItem('lang', document.documentElement.lang);
+  else if (localStorage.getItem('lang') === 'it') {
+    for (const a of document.querySelectorAll('.top a[href*="index.html"]')) a.href = a.getAttribute('href').replace('index.html', 'it.html');
+  }
+} catch { /* Not remembered: the links go to the English page. */ }
+
 const button = document.querySelector('.burger');
 const menu = document.getElementById('menu');
 
