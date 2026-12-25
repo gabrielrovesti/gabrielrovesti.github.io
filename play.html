@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Three cities, one spritz, Gabriel Rovesti</title>
+<meta name="description" content="Mix Bologna, Ferrara and Padua in one glass, and see if you can find me.">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0b1020" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://gabrielrovesti.github.io/play.html">
+<meta property="og:title" content="Three cities, one spritz">
+<meta property="og:description" content="Mix Bologna, Ferrara and Padua in one glass, and see if you can find me.">
+<meta property="og:image" content="https://gabrielrovesti.github.io/img/gabriel.jpg">
+<link rel="icon" href="./img/favicon.ico">
+<link rel="preload" href="./fonts/atkinson-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="./css/styles.css">
+<script>document.documentElement.classList.add('js')</script>
+<script src="./js/main.js" defer></script>
+<script src="./js/play.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+<div class="wrap">
+<a class="name" href="./index.html">Gabriel Rovesti</a>
+<nav aria-label="Main">
+<button type="button" class="burger" aria-expanded="false" aria-controls="menu">Menu</button>
+<ul id="menu"><li><a href="./index.html#work">Work</a></li><li><a href="./index.html#projects">Projects</a></li><li><a href="./index.html#accessibility">Accessibility</a></li><li><a href="./index.html#background">Background</a></li><li><a href="./notes.html">Notes</a></li><li><a href="./articles.html">Articles</a></li><li><a href="./play.html" aria-current="page">Play</a></li></ul>
+</nav>
+</div>
+</header>
+<main id="main" class="wrap play" tabindex="-1">
+<h1>Three cities, one spritz.</h1>
+<p class="lead">I'm a bit of Bologna, a bit of Ferrara and a bit of Padua, and people who know me can hear all three. Pour them together and see what comes out. One of the mixes is me.</p>
+<noscript><p class="lead">This page is a small game, so it needs JavaScript.</p></noscript>
+<div class="bar">
+<div class="road" role="group" aria-label="Pour a city">
+<button type="button" class="padova" data-city="padova"><span>Padua</span> <span class="n"></span></button>
+<svg class="po" viewBox="0 0 320 34" aria-hidden="true"><path d="M0 17q20-14 40 0t40 0 40 0 40 0 40 0 40 0 40 0 40 0"/><text x="160" y="22">the river Po</text></svg>
+<button type="button" class="ferrara" data-city="ferrara"><span>Ferrara</span> <span class="n"></span></button>
+<button type="button" class="bologna" data-city="bologna"><span>Bologna</span> <span class="n"></span></button>
+</div>
+<svg id="glass" class="cup" viewBox="0 0 240 350" aria-hidden="true">
+<defs><clipPath id="bowl"><path d="M46 30C28 130 48 212 120 212S212 130 194 30z"/></clipPath></defs>
+<path class="straw extra" d="M128 190L176 4"/>
+<g clip-path="url(#bowl)"><g id="drink"></g><g class="ice extra"><rect x="66" y="58" width="40" height="40" rx="7" transform="rotate(-14 86 78)"/><rect x="118" y="78" width="38" height="38" rx="7" transform="rotate(18 137 97)"/></g></g>
+<path class="rim" d="M46 30C28 130 48 212 120 212S212 130 194 30M120 212V334M74 336h92"/>
+<g class="slice extra"><circle cx="48" cy="40" r="27"/><path d="M48 18v44M26 40h44M33 25l30 30M63 25L33 55"/></g>
+</svg>
+<div class="talk">
+<div role="status"><p id="engine" class="engine">Empty glass</p><p id="line" class="line">Six pours fill it. Start anywhere.</p>
+<div id="me" hidden><p>Born in Bologna, at home by the Po near Ferrara, then Padua for university and work. So that's what I call myself.</p>
+<p>They say I have a good voice, with a bit of each city in it. Here each city is a note, and together they make a chord.</p></div></div>
+<p class="tools"><button type="button" id="empty" hidden>Empty the glass</button> <label><input type="checkbox" id="sound" checked> Sound</label></p>
+<p id="found" class="muted"></p>
+</div>
+</div>
+</main>
+<footer class="wrap">
+<p><a href="mailto:rovestigabriel@gmail.com">rovestigabriel@gmail.com</a></p>
+<p><a href="https://www.linkedin.com/in/gabriel-rovesti/">LinkedIn</a> <a href="https://github.com/gabrielrovesti">GitHub</a></p>
+<p class="muted">© <span id="year">2026</span> Gabriel Rovesti, Padua, Italy</p>
+</footer>
+</body>
+</html>
