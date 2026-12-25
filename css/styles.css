@@ -438,15 +438,19 @@ rect.bologna{fill:#a81e2d}
 
 /* The sections of the Play page, always at hand */
 html:has(.sections){scroll-padding-top:10rem}
-.sections{display:block;z-index:1;margin-top:1.25rem;padding:.75rem 0;background:var(--bg);box-shadow:0 0 0 100vmax var(--bg);clip-path:inset(0 -100vmax)}
-@media (min-height:34rem){.sections{position:sticky;top:4.5rem}}
+.sections{display:none}
+@media (min-height:34rem){.sections{display:block;position:fixed;z-index:1;top:4.5rem;left:0;right:0;padding:.35rem max(1.25rem,50vw - 28.75rem) .6rem;background:var(--bg);animation:slide .3s}}
+@keyframes slide{from{transform:translateY(-100%)}}
 .sections ul{position:relative;display:flex;gap:.6rem;overflow-x:auto;margin:0 -1.25rem;padding:.3rem 1.25rem;scrollbar-width:none}
 .sections li{flex:1 0 auto}
 .sections a{display:flex;align-items:center;justify-content:center;gap:.5rem;min-height:2.75rem;padding:.3rem 1rem;border-radius:2rem;background:linear-gradient(200deg,var(--a),var(--b));color:var(--ink);font-weight:700;text-decoration:none;white-space:nowrap}
 .sections svg{flex:none;width:1.4rem;height:1.4rem;overflow:visible;fill:none;stroke:currentColor;stroke-width:4;stroke-linecap:round;stroke-linejoin:round}
 .sections a:hover{outline:3px solid var(--ring);outline-offset:1px}
 .sections [aria-current]{background:var(--ink);color:var(--bg)}
-.sections+.bar{margin-top:1rem}
+.play .first{margin-top:3.5rem}
+.under{max-width:40rem;margin-top:.5rem}
+.first~.bar{margin-top:1.75rem}
+.shortcuts ul:has(li:nth-child(6)){grid-template-columns:repeat(3,minmax(0,1fr))}
 
 /* The retro corner */
 .telly{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);grid-template-rows:1fr auto auto 1fr;gap:0 3rem;margin-top:1.75rem;padding:2.25rem 3rem;background:var(--card);border-radius:2rem;box-shadow:var(--lift)}
@@ -569,6 +573,8 @@ html:has(.sections){scroll-padding-top:10rem}
  .glasses{grid-template-columns:repeat(auto-fit,minmax(min(100%,max(3.5rem,21%)),1fr));gap:.5rem}
  .glasses li{font-size:.8125rem}
  .shortcuts ul{grid-template-columns:repeat(auto-fit,minmax(min(100%,max(8rem,40%)),1fr))}
+ .shortcuts ul:has(li:nth-child(6)){grid-template-columns:repeat(auto-fit,minmax(min(100%,max(8rem,40%)),1fr))}
+ .play .first{margin-top:2.5rem}
  .shortcuts a{gap:.6rem;padding:.6rem .8rem}
  .shortcuts svg{width:1.9rem;height:1.9rem}
  .telly{display:block;padding:1.25rem}

@@ -302,15 +302,16 @@ $('again').addEventListener('click', () => {
   $('say').textContent = 'Everything is empty again.';
 });
 
-// The section buttons under the menu show where you are.
+// Once the big buttons scroll away, small ones appear under the menu and show where you are.
 const stops = [...document.querySelectorAll('#sections a[href^="#"]')].map(a => [a, document.querySelector(a.hash)]);
 let here;
 function locate() {
+  $('bar').hidden = document.querySelector('.shortcuts').getBoundingClientRect().bottom > 72;
+  if ($('bar').hidden) return;
   const line = innerHeight * 0.4;
   const end = innerHeight + scrollY >= document.documentElement.scrollHeight - 4;
   const [a] = (!end && stops.findLast(([, at]) => at.getBoundingClientRect().top < line)) || stops[end && scrollY ? stops.length - 1 : 0];
-  if (a === here) return;
-  here?.removeAttribute('aria-current');
+  if (a !== here) here?.removeAttribute('aria-current');
   here = a;
   a.setAttribute('aria-current', 'true');
   $('sections').scrollTo({ left: a.offsetLeft - ($('sections').clientWidth - a.offsetWidth) / 2 });
