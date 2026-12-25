@@ -83,12 +83,11 @@ fetch(library.href).then(r => r.text()).then(text => {
   let n = 0;
   for (const part of ['bachelor', 'master']) {
     for (const course of page.querySelectorAll(`#${part} .course`)) {
-      course.querySelectorAll('[data-p]').forEach((pdf, i) => {
-        const spine = document.createElement('i');
-        spine.style.cssText = `--p:${pdf.dataset.p};--n:${n++}`;
-        spine.className = (i ? '' : 'tall ') + (part === 'master' ? 'second' : '');
-        library.firstElementChild.append(spine);
-      });
+      const spine = document.createElement('i');
+      const pages = [...course.querySelectorAll('[data-p]')].reduce((sum, a) => sum + Number(a.dataset.p), 0);
+      spine.style.cssText = `--p:${pages + 40};--n:${n++}`;
+      spine.className = course.className;
+      library.firstElementChild.append(spine);
     }
   }
   seen.observe(library);

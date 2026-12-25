@@ -10,7 +10,7 @@ Plain HTML and CSS, plus a little JavaScript for the mobile menu and the notes s
 | `notes.html`, `notes/` | University notes, by year and course |
 | `_posts/` | Articles, one Markdown file each |
 | `articles.html`, `_layouts/` | List of articles and the page templates |
-| `js/notes.js` | Bookshelf and course search, both built from the list in `notes.html` |
+| `js/notes.js` | Library and course search, both built from the list in `notes.html`. The colour class on each course is its subject |
 | `play.html`, `records.html` | Small games, and a record player |
 | `css/styles.css` | All styles, for light and dark |
 | `docs/` | CV in Italian and English, study plans |
