@@ -90,7 +90,7 @@ dl .row{padding:.75rem 0;border-top:1px solid var(--rule)}
 /* Work as a comic page, background as a sticker album. The look comes from Pop Tech, my web project from 2023. */
 .blue{--a:#6cc4f8;--b:#e2f3fd;--d:#1c7fd0}.yellow{--a:#fdcb1c;--b:#fff5d1;--d:#f28a00}.pink{--a:#f7a1a8;--b:#fdeaea;--d:#dc3b50}
 .green{--a:#7fd6a0;--b:#e6f8ec;--d:#1f9450}.orange{--a:#ffb25e;--b:#fff0dc;--d:#e4572a}.violet{--a:#b9aaf6;--b:#efebfe;--d:#6a55d6}
-.comic,.album,.bubbles{--line:#1b1b1f}
+.comic,.album,.bubbles,.quotes{--line:#1b1b1f}
 .comic{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:.9rem;margin-top:1.75rem}
 .frame{--s:2.25rem;--shape:polygon(0 0,100% 0,100% 100%,0 100%);position:relative;grid-column:span 2;padding:1.35rem 1.6rem 1.75rem;background:var(--line);clip-path:var(--shape);color:var(--text,#1b1b1f)}
 .frame::before,.frame::after{content:"";position:absolute;inset:3px;clip-path:var(--shape)}
@@ -152,12 +152,19 @@ dl .row{padding:.75rem 0;border-top:1px solid var(--rule)}
 .bubbles li{position:relative;padding:.8rem 1.4rem .9rem;background:var(--b);border:3px solid var(--line);border-radius:1.75rem;color:var(--text,#1b1b1f);line-height:1.35;text-align:center;transition:transform .3s cubic-bezier(.2,2,.4,1)}
 .bubbles li:hover{transform:rotate(-3deg) scale(1.06)}
 .bubbles li::after{content:"";position:absolute;left:1.9rem;top:calc(100% - 1px);width:1.15rem;height:1rem;background:var(--line);clip-path:polygon(0 0,100% 0,0 100%)}
+.quotes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.25rem;margin-top:1.5rem}
+.quotes figure{display:flex;flex-direction:column;margin:0}
+.quotes blockquote{position:relative;margin:0 0 1.6rem;padding:1.25rem 1.4rem 1.35rem;background:linear-gradient(200deg,var(--a),var(--b) 75%);border:3px solid var(--line);border-radius:1.75rem;color:var(--text,#1b1b1f)}
+.quotes blockquote::after{content:"";position:absolute;left:1.9rem;top:calc(100% + 1px);width:1.4rem;height:1.2rem;background:var(--line);clip-path:polygon(0 0,100% 0,0 100%)}
+.quotes figcaption{padding-left:1.4rem}
+.quotes figcaption b,.quotes figcaption span{display:block}
+.quotes figcaption span{color:var(--muted)}
 .bubbles i{display:block;font-size:1.375rem;font-style:normal;font-weight:700}
 .bubbles li:nth-child(1) i{font-size:2.4rem}.bubbles li:nth-child(2) i{font-size:2rem}.bubbles li:nth-child(3) i{font-size:1.65rem}
 .more-certs{margin-top:2.25rem}
 
 @media (prefers-color-scheme:dark){
- .comic,.bubbles{--line:#f3f3f6;--text:#fff}
+ .comic,.bubbles,.quotes{--line:#f3f3f6;--text:#fff}
  .blue{--a:#175a94;--b:#122a42;--d:#2f8bdb}.yellow{--a:#8f5a00;--b:#36260a;--d:#d99a00}.pink{--a:#8f2338;--b:#37141d;--d:#d9475e}
  .green{--a:#1b6b40;--b:#11301f;--d:#2ea862}.orange{--a:#96420f;--b:#381d0d;--d:#e0702c}.violet{--a:#4c3da6;--b:#211c45;--d:#8574ea}
  .album .face .ico{stroke:#1b1b1f}
@@ -586,7 +593,7 @@ html:has(.sections){scroll-padding-top:10rem}
  .face{height:5.25rem;margin-bottom:.5rem}
  .face .ico{width:2.75rem;height:2.75rem}
  .face strong{right:.2rem;bottom:.2rem;padding:0 .3rem;font-size:.8125rem}
- .tools-row{grid-template-columns:minmax(0,1fr)}
+ .tools-row,.quotes{grid-template-columns:minmax(0,1fr)}
  .foot{grid-template-columns:repeat(auto-fit,minmax(min(100%,max(8rem,40%)),1fr));gap:2rem 1.5rem}
  .foot>div{grid-column:1/-1}
  .skyline{margin-top:2rem}

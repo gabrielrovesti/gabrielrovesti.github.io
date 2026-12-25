@@ -12,7 +12,7 @@ import sys
 from html.parser import HTMLParser
 
 # Names and code that stay the same in both languages.
-SAME = """CV (PDF)|Menu|Wikipedia|YouTube|light dark|width=device-width, initial-scale=1|Gabriel Rovesti|EN|IT|EN, English|IT, Italiano|Email|GitHub|LinkedIn|Play|g|a|b|r|i|e|l|Technology Reply|10|2.7|3|4|2023|350+
+SAME = """Michael A.|Stefano I.|Angela G.|CV (PDF)|Menu|Wikipedia|YouTube|light dark|width=device-width, initial-scale=1|Gabriel Rovesti|EN|IT|EN, English|IT, Italiano|Email|GitHub|LinkedIn|Play|g|a|b|r|i|e|l|Technology Reply|10|2.7|3|4|2023|350+
 fixpoint|AccessibleHub|ctrl-verify|spring-boot-migration-guide|web-sentinel|TinyML-Interpreter|mltt-padova|mini-compiler|weepingcan|modpwn|mini_astarte|spotify-to-ytmusic-transfer
 javax|jakarta|VerifiedMovies|Pop Tech|Accattivante Accessibile|104/110|98/110|100/100|Neo4j Certified Professional|Neo4j|MongoDB Java Developer Path|MongoDB
 Introduction to Kubernetes|Linux Foundation|Reactive Architecture|Lightbend|Accessible Technology Design|AccessibleEU|Claude Code Partner Badge|Anthropic|Claude Developer|Claude Architect|?
@@ -154,6 +154,20 @@ Used at work
 Usati al lavoro
 Used in projects
 Usati nei progetti
+What people say
+Dicono di me
+Software developer and teammate, on LinkedIn
+Sviluppatore e compagno di team, su LinkedIn (tradotto)
+A professional in every aspect, both human and professional, open to dialogue and collaboration. I have worked with Gabriel many times and he is a precise person who completes every challenge regardless of its complexity.
+Un professionista sotto ogni aspetto, umano e professionale, aperto al dialogo e alla collaborazione. Ho lavorato con Gabriel molte volte: è una persona precisa, che porta a termine ogni sfida, qualunque sia la sua complessità.
+Former CEO, learning IT with me, on Superprof
+Ex CEO, a lezione di informatica da me, su Superprof
+Very professional and knowledgeable! Great empathy and education in the approach with pupils! Definitely great satisfaction in learning with such a competent person, professional and also with great availability! Thank you Gabriel.
+Molto professionale e competente! Grande empatia e formazione nell'approccio con gli allievi! Sicuramente grande soddisfazione nell'apprendere con una persona così competente, professionale e anche con grande disponibilità! Grazie Gabriel.
+Mother of a student, on Superprof
+Mamma di uno studente, su Superprof
+Gabriel empathized with my son and helped him catch up in computer science with just a few lessons, avoiding the risk of a resit in September! Highly recommended!
+Gabriel ha empatizzato con mio figlio e lo ha aiutato a recuperare in informatica con poche lezioni, evitando il rischio di debito a settembre! Altamente raccomandato!
 Knows what a program can do without running it.
 Sa cosa può fare un programma senza eseguirlo.
 Input program
