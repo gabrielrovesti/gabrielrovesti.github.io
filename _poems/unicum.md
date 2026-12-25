@@ -1,7 +1,6 @@
 ---
 title: Unicum
 date: 2026-12-22
-description: Poesia filosofica e spirituale, girovaga tra identità, anima ed entità primordiale.
 ---
 
 Esisti in quanto creatura primordiale,

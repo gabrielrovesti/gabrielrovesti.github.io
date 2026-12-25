@@ -12,7 +12,7 @@ import sys
 from html.parser import HTMLParser
 
 # Names and code that stay the same in both languages.
-SAME = """Michael A.|Stefano I.|Angela G.|CV (PDF)|Menu|Wikipedia|YouTube|light dark|width=device-width, initial-scale=1|Gabriel Rovesti|EN|IT|EN, English|IT, Italiano|Email|GitHub|LinkedIn|Play|g|a|b|r|i|e|l|Technology Reply|10|2.7|3|4|2023|350+
+SAME = """Writing|Michael A.|Stefano I.|Angela G.|CV (PDF)|Menu|Wikipedia|YouTube|light dark|width=device-width, initial-scale=1|Gabriel Rovesti|EN|IT|EN, English|IT, Italiano|Email|GitHub|LinkedIn|Play|g|a|b|r|i|e|l|Technology Reply|10|2.7|3|4|2023|350+
 fixpoint|AccessibleHub|ctrl-verify|spring-boot-migration-guide|web-sentinel|TinyML-Interpreter|mltt-padova|mini-compiler|weepingcan|modpwn|mini_astarte|spotify-to-ytmusic-transfer
 javax|jakarta|VerifiedMovies|Pop Tech|Accattivante Accessibile|104/110|98/110|100/100|Neo4j Certified Professional|Neo4j|MongoDB Java Developer Path|MongoDB
 Introduction to Kubernetes|Linux Foundation|Reactive Architecture|Lightbend|Accessible Technology Design|AccessibleEU|Claude Code Partner Badge|Anthropic|Claude Developer|Claude Architect|?
@@ -42,8 +42,6 @@ Accessibility
 Accessibilità
 Background
 Formazione
-Writing
-Scrittura
 These dots spell "Gabriel" in braille. I used to set up braille displays for blind students.
 Questi punti scrivono "Gabriel" in braille. Ho configurato display braille per studenti non vedenti.
 I make complex software simple <span class="real">(for real)</span>.

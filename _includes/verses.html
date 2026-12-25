@@ -1,3 +1,0 @@
-{% comment %} One span per verse, so a long verse that wraps is indented, as in a printed book. {% endcomment %}<div class="verses">
-{{ include.text | strip | newline_to_br | strip_newlines | replace: '</p><br /><br /><p>', '</p><p>' | replace: '<br />', '</span><span>' | replace: '<p>', '<p><span>' | replace: '</p>', '</span></p>' }}
-</div>

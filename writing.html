@@ -2,6 +2,7 @@
 layout: default
 title: Writing
 permalink: /writing.html
+redirect_from: /articles.html
 description: Articles on things I had to understand properly, and poems on things I never will.
 ---
 <div class="post">
@@ -13,8 +14,9 @@ description: Articles on things I had to understand properly, and poems on thing
 {% endfor %}</ul>
 <p class="muted">New ones also appear in the <a href="/feed.xml">RSS feed</a>.</p>
 <h2 id="poems">Poems</h2>
-<p>In Italian. <a href="/poesie.html">Read them one after the other</a></p>
+<p>In Italian, all on one page. These are the latest.</p>
 <ul class="posts" lang="it">
-{% assign poems = site.poesie | sort: 'date' | reverse %}{% for poem in poems %}<li><time class="muted" lang="en" datetime="{{ poem.date | date: '%Y-%m-%d' }}">{{ poem.date | date: '%-d %b %Y' }}</time><div><h3><a href="{{ poem.url }}">{{ poem.title | escape }}</a></h3><p>{{ poem.description | escape }}</p></div></li>
+{% assign poems = site.poems | sort: 'date' | reverse %}{% for poem in poems limit: 5 %}<li><time class="muted" lang="en" datetime="{{ poem.date | date: '%Y-%m-%d' }}">{{ poem.date | date: '%-d %b %Y' }}</time><div><h3><a href="/poetries.html#{{ poem.title | slugify }}">{{ poem.title | escape }}</a></h3><p>{{ poem.content | markdownify | strip_html | strip | newline_to_br | split: '<br />' | first }}</p></div></li>
 {% endfor %}</ul>
+<p><a class="btn" href="/poetries.html">Read all the poems</a></p>
 </div>

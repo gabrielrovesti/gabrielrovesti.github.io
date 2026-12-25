@@ -1,0 +1,29 @@
+---
+layout: default
+title: Poesie
+permalink: /poetries.html
+redirect_from: [/poesie.html, /poesie/unicum/, /poesie/liberi-fatali/]
+description: Di giorno scrivo codice. Il resto finisce qui, una poesia alla volta.
+---
+{% comment %} Every file in _poems/ becomes one <article> here, newest first. js/poems.js shows them one at a time. {% endcomment %}
+{% assign poems = site.poems | sort: 'date' | reverse %}
+<div class="poetry" lang="it">
+<h1>Poesie</h1>
+<p class="lead">{{ page.description }}</p>
+<div id="poems">
+{% for poem in poems %}<article class="poem" id="{{ poem.title | slugify }}" aria-label="{{ poem.title | escape }}">
+<h2 tabindex="-1">{{ poem.title | escape }}</h2>
+<div class="verses">
+{{ poem.content | markdownify | strip | newline_to_br | strip_newlines | replace: '</p><br /><br /><p>', '</p><p>' | replace: '<br />', '</span><span>' | replace: '<p>', '<p><span>' | replace: '</p>', '</span></p>' }}
+</div>
+{% if poem.music or poem.reel %}<p class="with">{% if poem.music %}<span>Da leggere con <i>{{ poem.music | escape }}</i></span>{% endif %}{% if poem.reel %} <a href="{{ poem.reel }}">Guarda il reel</a>{% endif %}</p>
+{% endif %}<p class="muted"><time datetime="{{ poem.date | date: '%Y-%m-%d' }}">{{ poem.date | date: '%-d/%-m/%Y' }}</time></p>
+</article>
+{% endfor %}</div>
+<nav aria-labelledby="tutte"><h2 id="tutte">Tutte le poesie</h2>
+<ul class="poems">
+{% for poem in poems %}<li><a href="#{{ poem.title | slugify }}"><b>{{ poem.title | escape }}</b> <span>{{ poem.content | markdownify | strip_html | strip | newline_to_br | split: '<br />' | first }}</span></a></li>
+{% endfor %}</ul></nav>
+<nav class="shortcuts" aria-labelledby="dove"><h2 id="dove">Mi trovi anche qui</h2><ul><li><a class="blue" href="https://www.clubscrivere.it/poeta.php?poeta=41967"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 40l3-11L32 8l8 8-21 21zM28 12l8 8"/></svg>Scrivere</a></li><li><a class="orange" href="https://www.alidicarta.it/profilo/21117"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M4 22L44 6 32 42 21 28zM21 28L44 6M21 28v13l6-7"/></svg>Ali di Carta</a></li><li><a class="green" href="https://www.braviautori.it/grov-fm.htm#opere"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 12C18 7 10 7 5 9v30c5-2 13-2 19 3 6-5 14-5 19-3V9c-5-2-13-2-19 3zM24 12v30"/></svg>BraviAutori</a></li></ul></nav>
+</div>
+<script src="/js/poems.js?v=20" defer></script>

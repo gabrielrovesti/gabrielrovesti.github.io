@@ -3,13 +3,11 @@ title: Gabriel Rovesti
 description: Articles on software, simple (for real).
 url: https://gabrielrovesti.github.io
 timezone: Europe/Rome
-plugins: [jekyll-feed]
+plugins: [jekyll-feed, jekyll-redirect-from]
 feed: {excerpt_only: false}
 exclude: [README.md, tools, notes-md]
 collections:
-  poesie: {output: true, permalink: "/poesie/:name/"}
+  poems: {output: false}
 defaults:
   - scope: {path: "", type: posts}
     values: {layout: article, author: Gabriel Rovesti, permalink: "/articles/:title/"}
-  - scope: {path: "", type: poesie}
-    values: {layout: poem, author: Gabriel Rovesti}

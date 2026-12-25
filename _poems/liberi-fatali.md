@@ -1,7 +1,6 @@
 ---
 title: Liberi fatali
 date: 2026-12-25
-description: Così, d'improvviso, uscii a veder le stelle.
 ---
 
 Così, d'improvviso, uscii a veder le stelle.

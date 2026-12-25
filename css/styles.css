@@ -366,25 +366,25 @@ main>.part[id]{display:block;padding:2.5rem 0}
 
 /* Poems. The line breaks of the text file are the line breaks of the verses. */
 .poetry{max-width:46rem;margin:0 auto;padding:2rem 0 1rem}
-.poem{position:relative;overflow:hidden;margin-top:2.25rem;padding:3rem 3.25rem 2.5rem;background:var(--card);border-radius:var(--r);box-shadow:var(--lift)}
+.poem{position:relative;overflow:hidden;margin-top:1.25rem;padding:3rem 3.25rem 2.5rem;background:var(--card);border-radius:var(--r);box-shadow:var(--lift)}
 .poem::before{content:"";position:absolute;inset:0;background:#8574ea;opacity:.5;-webkit-mask:url(../img/halftone.svg) top right/15rem no-repeat;mask:url(../img/halftone.svg) top right/15rem no-repeat}
 .poem>*{position:relative}
-.poem .newest{margin-bottom:.5rem;color:var(--muted);font-weight:700}
-.poem h2{font-size:2.25rem}
-.poem h2 a{color:inherit;text-decoration-thickness:2px}
+.poem h2{outline:none;font-size:2.5rem}
+.js #poems:not(.ready) .poem~.poem,.poem[hidden],.turn[hidden]{display:none}
 .verses{margin:2rem 0 2.25rem;font-size:1.1875rem;line-height:1.85}
 .verses span{display:block;padding-left:1.25em;text-indent:-1.25em}
 .verses p+p{margin-top:1.75rem}
 .with{display:flex;flex-wrap:wrap;gap:.5rem 1.5rem;margin-bottom:1rem}
-.turn{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.5rem 1.5rem;padding:1.5rem .25rem}
-.turn a{display:inline-block;padding:.4rem 0}
-.poetry .more{margin-top:3.5rem}
-.poems{margin-top:1rem}
-.poems a{display:block;padding:1rem 0;border-top:1px solid var(--rule);color:inherit;text-decoration:none}
+.turn{display:flex;align-items:center;justify-content:space-between;gap:1rem;margin-top:1.25rem;scroll-margin-top:5.5rem}
+.turn button{flex:0 1 auto;min-width:0;min-height:2.75rem;padding:.5rem 1.2rem;border:0;border-radius:2rem;background:var(--card);box-shadow:var(--lift);color:inherit;font:inherit;overflow-wrap:anywhere;cursor:pointer}
+.turn button:hover{outline:3px solid var(--ring);outline-offset:2px}
+.turn p{flex:none;color:var(--muted)}
+#tutte{margin-top:3.5rem}
+.poems{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,18rem),1fr));gap:0 2rem;margin-top:1rem}
+.poems a{display:block;height:100%;padding:1rem 0;border-top:1px solid var(--rule);color:inherit;text-decoration:none}
 .poems b,.poems span{display:block}
-.poems b{font-size:1.25rem}
 .poems span{color:var(--muted)}
-.poems a:hover b{text-decoration:underline}
+.poems a:hover b,.poems [aria-current] b{text-decoration:underline;text-decoration-thickness:2px}
 .poetry .shortcuts{margin-top:3.5rem}
 .poetry .shortcuts h2{margin-bottom:1rem}
 .poetry .shortcuts ul{grid-template-columns:repeat(3,minmax(0,1fr))}
@@ -624,7 +624,6 @@ html:has(.sections){scroll-padding-top:10rem}
  .poem{padding:2rem 1.4rem 1.6rem}
  .poem::before{-webkit-mask-size:9rem;mask-size:9rem}
  .verses{font-size:1.0625rem}
- .turn{display:flex}
  .poetry .shortcuts ul{grid-template-columns:repeat(auto-fit,minmax(min(100%,max(8rem,40%)),1fr))}
  .skyline{margin-top:2rem}
  .lang{margin-left:.6rem}

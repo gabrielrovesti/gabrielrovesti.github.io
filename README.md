@@ -11,7 +11,7 @@ Plain HTML and CSS, plus a little JavaScript for the mobile menu and the notes s
 | `notes.html`, `notes/` | University notes, by year and course |
 | `_posts/` | Articles, one Markdown file each |
 | `writing.html`, `_layouts/` | List of articles and poems, and the page templates |
-| `poesie.html`, `_poesie/` | My poems, one file each |
+| `poetries.html`, `_poems/` | My poems: one page, and one short file for each poem |
 | `js/notes.js` | Library and course search, both built from the list in `notes.html`. The colour class on each course is its subject |
 | `play.html`, `records.html` | Small games, and a record player |
 | `css/styles.css` | All styles, for light and dark |
@@ -28,10 +28,12 @@ Files in `_drafts/` are never published on the site, but they are public in this
 
 ## Add a poem
 
-1. Create a file in `_poesie/`, such as `_poesie/titolo-breve.md`. Its name becomes the address.
-2. Start it like `_poesie/unicum.md`, with title, date and one sentence of description. If you like, add `music: "Song, Artist"` and `reel: https://…`.
-3. Paste the poem below. Every new line is a new verse, and an empty line starts a new stanza.
-4. Commit and push. The newest poem opens the page, and the others are listed below it.
+[**Open a new poem**](https://github.com/gabrielrovesti/gabrielrovesti.github.io/new/main?filename=_poems/titolo.md&value=---%0Atitle%3A%20Titolo%0Adate%3A%202026-12-25%0A---%0A%0APrimo%20verso%2C%0Asecondo%20verso.%0A%0ANuova%20strofa.%0A), also from a phone. Change the file name, title and date, paste the poem and press "Commit changes". That's all: it appears on `poetries.html` a few minutes later, newest first.
+
+- A poem dated in the future stays hidden until that day.
+- Every new line is a new verse, and an empty line starts a new stanza.
+- Under the date you can add `music: "Song, Artist"` and `reel: https://…`.
+- A title with a colon needs quotes: `title: "Uno: due"`.
 
 ## Turn the notes into accessible Markdown
 
@@ -69,4 +71,4 @@ A game is one line in `js/games.js`: name, year, console, colour, a sentence and
 
 ## After changing the styles or a script
 
-Raise the number after `?v=` in `index.html`, `notes.html`, `play.html`, `records.html` and `_layouts/default.html`. Otherwise returning visitors may see the new page with the old styles for a few minutes.
+Raise the number after `?v=` in `index.html`, `notes.html`, `play.html`, `records.html`, `poetries.html` and `_layouts/default.html`. Otherwise returning visitors may see the new page with the old styles for a few minutes.
