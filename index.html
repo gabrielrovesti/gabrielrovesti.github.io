@@ -17,10 +17,10 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="./img/favicon.ico">
 <link rel="preload" href="./fonts/atkinson-400.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="./css/styles.css">
+<link rel="stylesheet" href="./css/styles.css?v=4">
 <script>document.documentElement.classList.add('js')</script>
-<script src="./js/main.js" defer></script>
-<script src="./js/home.js" defer></script>
+<script src="./js/main.js?v=4" defer></script>
+<script src="./js/home.js?v=4" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -81,17 +81,12 @@
 </div></section>
 
 <section id="projects" aria-labelledby="p"><h2 id="p">Projects</h2>
-<svg class="sprite" width="0" height="0" aria-hidden="true">
-<symbol id="i-fixpoint" viewBox="0 0 100 100"><path fill="#1f6fd6" d="M0 0h100v100H0z"/><g stroke="#fff"><circle cx="50" cy="50" r="35" opacity=".35"/><circle cx="50" cy="50" r="22" opacity=".7"/></g><circle cx="50" cy="50" r="9" fill="#fff"/></symbol>
-<symbol id="i-AccessibleHub" viewBox="0 0 100 100"><path fill="#ffc62b" d="M0 0h100v100H0z"/><g stroke="#1b1b1f"><rect x="22" y="18" width="34" height="64" rx="8"/><path d="M34 71h10M68 38q9 12 0 24M79 29q16 21 0 42"/></g></symbol>
-<symbol id="i-ctrl-verify" viewBox="0 0 100 100"><path fill="#d42a3a" d="M0 0h100v100H0z"/><path stroke="#fff" d="M22 50l26-24 26 24M22 50l26 24 26-24"/><g fill="#fff"><circle cx="22" cy="50" r="10"/><circle cx="48" cy="26" r="10"/><circle cx="48" cy="74" r="10"/></g><path stroke="#fff" stroke-width="8" d="M68 42l16 16M84 42L68 58"/></symbol>
-<symbol id="i-spring-boot-migration-guide" viewBox="0 0 100 100"><path fill="#23834a" d="M0 0h100v100H0z"/><g fill="#fff"><rect x="18" y="60" width="18" height="22" rx="4" opacity=".45"/><rect x="41" y="42" width="18" height="40" rx="4" opacity=".72"/><rect x="64" y="20" width="18" height="62" rx="4"/></g></symbol>
-<symbol id="i-web-sentinel" viewBox="0 0 100 100"><path fill="#5747c2" d="M0 0h100v100H0z"/><g stroke="#fff"><path d="M14 50q36-44 72 0-36 44-72 0z"/></g><circle cx="50" cy="50" r="12" fill="#fff"/></symbol>
-<symbol id="i-more" viewBox="0 0 100 100"><path fill="#3a3b43" d="M0 0h100v100H0z"/><g fill="#fff"><circle cx="28" cy="32" r="7"/><circle cx="50" cy="32" r="7"/><circle cx="72" cy="32" r="7"/><circle cx="28" cy="54" r="7"/><circle cx="50" cy="54" r="7"/><circle cx="72" cy="54" r="7"/><circle cx="50" cy="76" r="7"/></g></symbol>
-</svg>
-<div class="body">
-<div class="panel" data-icon="fixpoint"><h3><a href="https://github.com/gabrielrovesti/fixpoint">fixpoint</a></h3>
+<div class="grid">
+<article class="card" style="--c:#1d66c9">
+<svg class="art" viewBox="0 0 320 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g class="ln"><circle class="r r3" cx="160" cy="100" r="82" opacity=".3"/><circle class="r r2" cx="160" cy="100" r="56" opacity=".55"/><circle class="r r1" cx="160" cy="100" r="31" opacity=".85"/></g><circle class="wh pulse" cx="160" cy="100" r="12"/><g class="orbit"><circle fill="#ffd34d" cx="242" cy="100" r="10"/></g></svg>
+<h3><a href="https://github.com/gabrielrovesti/fixpoint">fixpoint</a></h3>
 <p class="simple">Knows what a program can do without running it.</p>
+<div class="full">
 <figure><div class="pair">
 <pre role="group" tabindex="0" aria-label="Input program"><code>x := 10;
 while x &gt; 0 do
@@ -103,33 +98,54 @@ done</code></pre>
 {x ∈ [0, 9]}
 {x ∈ 0}         exit</code></pre>
 </div><figcaption>A program, then the values the interpreter infers for x at each point in it.</figcaption></figure>
-<details class="deeper"><summary>How it handles a loop</summary><div>
+<h4>How it handles a loop</h4>
 <p>A loop could run forever, so the interpreter can't just follow it. It tracks a range for each variable and goes round until the ranges stop changing: a fixed point.</p>
 <p>To be sure of getting there, it first overshoots (widening), then tightens the result (narrowing). That is how it proves that x is exactly 0 at the end. Written in Python for a software verification course, with the proofs alongside.</p>
-</div></details></div>
-<div class="panel" data-icon="AccessibleHub"><h3><a href="https://github.com/gabrielrovesti/AccessibleHub">AccessibleHub</a></h3>
+</div>
+</article>
+<article class="card" style="--c:#ffc62b">
+<svg class="art" viewBox="0 0 320 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g class="dk"><rect x="112" y="18" width="96" height="190" rx="16" fill="#fff"/><path d="M130 52h60M130 92h44M130 132h52"/></g><rect class="hop" x="121" y="35" width="78" height="34" rx="9"/><g class="dk waves"><path d="M226 74q16 26 0 52"/><path d="M246 60q26 40 0 80"/><path d="M94 74q-16 26 0 52"/><path d="M74 60q-26 40 0 80"/></g></svg>
+<h3><a href="https://github.com/gabrielrovesti/AccessibleHub">AccessibleHub</a></h3>
 <p class="simple">Teaches mobile developers accessibility by example.</p>
-<details class="deeper"><summary>What the thesis behind it found</summary><div>
+<div class="full">
+<h4>What the thesis behind it found</h4>
 <p>I compared React Native and Flutter with VoiceOver and TalkBack. By the thesis's measure, only 38% of components in React Native and 32% in Flutter were accessible without extra work. The app shows how to do that work, with components you can run and copy.</p>
 <p>TypeScript and WCAG 2.2. <a href="https://thesis.unipd.it/handle/20.500.12608/89971">Read the thesis</a></p>
-</div></details></div>
-<div class="panel" data-icon="ctrl-verify"><h3><a href="https://github.com/gabrielrovesti/ctrl-verify">ctrl-verify</a></h3>
+</div>
+</article>
+<article class="card" style="--c:#cf2a3a">
+<svg class="art" viewBox="0 0 320 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g class="ln" opacity=".55"><path d="M50 100L122 50M50 100L122 150M122 50L194 50M122 50L194 100M122 150L194 100M122 150L194 150M194 100L266 100M194 50L266 100"/></g><path class="route" d="M266 100L194 100L122 50L50 100"/><g class="wh"><circle class="n n1" cx="50" cy="100" r="13"/><circle class="n n2" cx="122" cy="50" r="13"/><circle class="n n2" cx="122" cy="150" r="13"/><circle class="n n3" cx="194" cy="50" r="13"/><circle class="n n3" cx="194" cy="100" r="13"/><circle class="n n3" cx="194" cy="150" r="13"/></g><g class="n n4"><circle cx="266" cy="100" r="20" fill="#1b1b1f"/><path class="ln" d="M258 92l16 16M274 92l-16 16"/></g></svg>
+<h3><a href="https://github.com/gabrielrovesti/ctrl-verify">ctrl-verify</a></h3>
 <p class="simple">Checks that a system never goes wrong, or shows exactly how it does.</p>
-<details class="deeper"><summary>How it finds the failure</summary><div>
+<div class="full">
+<h4>How it finds the failure</h4>
 <p>It explores states in layers, each one step further from the start, and stores whole sets of them as binary decision diagrams instead of listing them. The first layer containing a bad state gives the shortest route to it, rebuilt by walking backwards.</p>
 <p>A second part generates a controller for two factory rovers that can never collide. University assignments, in Python with NuSMV, and CIF.</p>
-</div></details></div>
-<div class="panel" data-icon="spring-boot-migration-guide"><h3><a href="https://github.com/gabrielrovesti/spring-boot-migration-guide">spring-boot-migration-guide</a></h3>
+</div>
+</article>
+<article class="card" style="--c:#1f7d45">
+<svg class="art" viewBox="0 0 320 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g class="wh"><rect x="46" y="136" width="70" height="80" rx="10" opacity=".55"/><rect x="125" y="104" width="70" height="112" rx="10" opacity=".78"/><rect x="204" y="72" width="70" height="150" rx="10"/></g><g class="num"><text x="81" y="176">2.7</text><text x="160" y="146">3</text><text x="239" y="116">4</text></g><g class="jump"><circle cx="239" cy="54" r="16" fill="#ffd34d"/></g></svg>
+<h3><a href="https://github.com/gabrielrovesti/spring-boot-migration-guide">spring-boot-migration-guide</a></h3>
 <p class="simple">What breaks between Spring Boot 2.7, 3 and 4.</p>
-<details class="deeper"><summary>Why the compiler is not enough</summary><div>
+<div class="full">
+<h4>Why the compiler is not enough</h4>
 <p>The <code>javax</code> to <code>jakarta</code> rename fails loudly. Other changes compile and then bite: trailing slashes stop matching in 3, and CSRF protection reaches API endpoints in 4. The guide separates the two kinds, and migrates one small service across three git tags so you can read each step as a diff.</p>
-</div></details></div>
-<div class="panel" data-icon="web-sentinel"><h3><a href="https://github.com/gabrielrovesti/web-sentinel">web-sentinel</a></h3>
+</div>
+</article>
+<article class="card" style="--c:#5546bd">
+<svg class="art" viewBox="0 0 320 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect class="wh" x="66" y="30" width="188" height="140" rx="14"/><g fill="#5546bd"><circle cx="84" cy="46" r="5"/><circle cx="100" cy="46" r="5"/><circle cx="116" cy="46" r="5"/></g><g fill="#cdc7f3"><rect x="84" y="68" width="96" height="12" rx="6"/><rect x="84" y="92" width="152" height="12" rx="6"/><rect x="84" y="116" width="64" height="30" rx="8"/><rect x="160" y="116" width="76" height="30" rx="8"/></g><rect class="catch" x="154" y="110" width="88" height="42" rx="12"/><rect class="beam" x="56" y="58" width="208" height="7" rx="3.500"/></svg>
+<h3><a href="https://github.com/gabrielrovesti/web-sentinel">web-sentinel</a></h3>
 <p class="simple">Audits a web page without sending it anywhere.</p>
-<details class="deeper"><summary>What it checks</summary><div>
+<div class="full">
+<h4>What it checks</h4>
 <p>Nine security checks, such as mixed content and unsandboxed iframes, and fifteen for accessibility, such as contrast, labels and heading order. Each finding highlights the element at fault. It is a Chrome extension in plain JavaScript.</p>
-</div></details></div>
-<div class="panel" data-icon="more"><h3>Seven smaller projects</h3>
+</div>
+</article>
+<article class="card" style="--c:#34353d">
+<svg class="art" viewBox="0 0 320 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><circle class="ball" style="--n:0" cx="52" cy="100" r="14" fill="#4d9bf5"/><circle class="ball" style="--n:1" cx="88" cy="100" r="14" fill="#ffc62b"/><circle class="ball" style="--n:2" cx="124" cy="100" r="14" fill="#f0525f"/><circle class="ball" style="--n:3" cx="160" cy="100" r="14" fill="#3fc27a"/><circle class="ball" style="--n:4" cx="196" cy="100" r="14" fill="#9384ff"/><circle class="ball" style="--n:5" cx="232" cy="100" r="14" fill="#ff9a3d"/><circle class="ball" style="--n:6" cx="268" cy="100" r="14" fill="#fff"/></svg>
+<h3>Seven more</h3>
+<p class="simple">Small languages, attacks, proofs and one playlist mover.</p>
+<div class="full">
 <ul class="small">
 <li><a href="https://github.com/gabrielrovesti/TinyML-Interpreter">TinyML-Interpreter</a>: an ML interpreter in F# with Hindley-Milner type inference</li>
 <li><a href="https://github.com/gabrielrovesti/mltt-padova">mltt-padova</a>: Martin-Löf type theory, formalised in Agda</li>
@@ -141,6 +157,7 @@ done</code></pre>
 </ul>
 <p><a href="https://github.com/gabrielrovesti?tab=repositories">All repositories on GitHub</a></p>
 </div>
+</article>
 </div></section>
 
 <section id="accessibility" aria-labelledby="a"><h2 id="a">Accessibility</h2>
@@ -186,18 +203,16 @@ done</code></pre>
 </div></section>
 
 <section id="fun" aria-labelledby="f"><h2 id="f">Fun facts</h2>
-<div class="body">
-<dl>
-<div class="row"><dt>Games</dt><dd>I love retro games and emulators. The modern side of the shelf is a Switch Lite and, somehow, a Switch 2.</dd></div>
-<div class="row"><dt>All-time favourites</dt><dd><i>Super Metroid</i>, <i>Castlevania: Symphony of the Night</i>, <i>Final Fantasy VIII</i>, the <i>Spyro the Dragon</i> trilogy, <i>Crash Bandicoot</i> and <i>Crash Team Racing</i>, <i>GTA III</i>, <i>Vice City</i>, <i>San Andreas</i> and <i>IV</i>, and <i>Super Mario Odyssey</i>.</dd></div>
-<div class="row"><dt>Blog</dt><dd>I started one as a kid. In 2015 I was already wondering what I would create "when I'm a programmer". This, apparently.</dd></div>
-<div class="row"><dt>Poetry</dt><dd>For years I published my poems on Instagram, each paired with a piece of music.</dd></div>
-<div class="row"><dt>Karate</dt><dd>Nine years of Shotokan, up to brown belt, with a few competition wins.</dd></div>
-<div class="row"><dt>Wikipedia</dt><dd>I write and translate articles, from small Italian towns to <a href="https://en.wikipedia.org/wiki/Rice%27s_theorem">Rice's theorem</a>, the reason tools like fixpoint can only approximate.</dd></div>
-<div class="row"><dt>Music</dt><dd>Main influences: Michael Jackson, Sade, James Brown, Zucchero, MF DOOM, Fleetwood Mac and Stevie Nicks, Bill Withers, Marvin Gaye, Stevie Wonder, Nick Drake and Luigi Tenco.</dd></div>
-<div class="row"><dt>Home</dt><dd>Born in Bologna, then Serravalle, by the Po near Ferrara, then Padua. I support SPAL, and I call myself <i lang="it">misto mare, ibrido Toyota</i>: mixed seafood, hybrid engine.<br><a class="btn" href="./play.html">Mix the three cities</a></dd></div>
-</dl>
-</div></section>
+<dl class="facts">
+<div class="fact"><dt><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="5" y="16" width="38" height="20" rx="10"/><path d="M15 22v8M11 26h8M31 24v.1M36 28v.1"/></svg>Games</dt><dd>I love retro games and emulators. The modern side of the shelf is a Switch Lite and, somehow, a Switch 2.</dd></div>
+<div class="fact wide"><dt><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 6l5.500 11.500L42 19l-9 8.500L35.500 40 24 34 12.500 40 15 27.500 6 19l12.500-1.500z"/></svg>All-time favourites</dt><dd><i>Super Metroid</i>, <i>Castlevania: Symphony of the Night</i>, <i>Final Fantasy VIII</i>, the <i>Spyro the Dragon</i> trilogy, <i>Crash Bandicoot</i> and <i>Crash Team Racing</i>, <i>GTA III</i>, <i>Vice City</i>, <i>San Andreas</i> and <i>IV</i>, and <i>Super Mario Odyssey</i>.</dd></div>
+<div class="fact"><dt><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 40l3-11L32 8l8 8-21 21zM28 12l8 8"/></svg>Blog</dt><dd>I started one as a kid. In 2015 I was already wondering what I would create "when I'm a programmer". This, apparently.</dd></div>
+<div class="fact"><dt><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 40C14 20 24 8 40 8c0 16-10 26-26 26M8 40l18-18"/></svg>Poetry</dt><dd>For years I published my poems on Instagram, each paired with a piece of music.</dd></div>
+<div class="fact"><dt><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M4 20h40v8H4zM20 18h8v12h-8zM21 30l-7 12M27 30l7 12"/></svg>Karate</dt><dd>Nine years of Shotokan, up to brown belt, with a few competition wins.</dd></div>
+<div class="fact roomy"><dt><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="18"/><path d="M6 24h36M24 6c-12 12-12 24 0 36M24 6c12 12 12 24 0 36"/></svg>Wikipedia</dt><dd>I write and translate articles, from small Italian towns to <a href="https://en.wikipedia.org/wiki/Rice%27s_theorem">Rice's theorem</a>, the reason tools like fixpoint can only approximate.</dd></div>
+<div class="fact roomy"><dt><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="13" cy="36" r="6"/><circle cx="35" cy="31" r="6"/><path d="M19 36V12l22-5v24"/></svg>Music</dt><dd>Main influences: Michael Jackson, Sade, James Brown, Zucchero, MF DOOM, Fleetwood Mac and Stevie Nicks, Bill Withers, Marvin Gaye, Stevie Wonder, Nick Drake and Luigi Tenco.</dd></div>
+<div class="fact roomy home"><dt><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M12 8c-3 14 1 21 12 21S39 22 36 8M24 29v13M16 42h16M12 17h24"/></svg>Home</dt><dd>Born in Bologna, then Serravalle, by the Po near Ferrara, then Padua. I support SPAL, and I call myself <i lang="it">misto mare, ibrido Toyota</i>: mixed seafood, hybrid engine.<br><a class="btn" href="./play.html">Mix the three cities</a></dd></div>
+</dl></section>
 </main>
 <footer class="wrap">
 <p><a href="mailto:rovestigabriel@gmail.com">rovestigabriel@gmail.com</a></p>

@@ -59,8 +59,6 @@ main>section[id]{display:grid;grid-template-columns:11.5rem minmax(0,1fr);gap:1.
 .small{margin-bottom:1rem}
 .small li{padding:.2rem 0}
 dl{margin-top:2rem}
-#fun dl{margin-top:0}
-#fun .row:first-child{padding-top:0;border:0}
 dl .row{padding:.75rem 0;border-top:1px solid var(--rule)}
 
 /* The name in braille: raised dots that go down under a finger, like buttons */
@@ -74,39 +72,87 @@ dl .row{padding:.75rem 0;border-top:1px solid var(--rule)}
 .key{fill:var(--muted);font-size:20px;text-anchor:middle}
 @keyframes rise{from{transform:scale(.33)}}
 
-/* Projects: a home menu. js/home.js builds the icons; without it the projects are simply listed. */
-main>section#projects{display:block}
-#projects .body{max-width:none}
-#projects h3{font-size:1.75rem;line-height:1.2;letter-spacing:-.015em}
-.sprite{position:absolute}
-.tiles{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:1.25rem;margin:1.75rem 0}
-.tiles button{align-self:start;padding:0;background:none;border:0;color:inherit;font:inherit;font-size:.9375rem;line-height:1.3;cursor:pointer}
-.tiles button:focus-visible{outline:none}
-.tile{position:relative;display:block;aspect-ratio:1;margin-bottom:.9rem;border-radius:var(--r);box-shadow:var(--lift);transition:transform .25s cubic-bezier(.2,1.4,.4,1)}
-.tile svg{fill:none;stroke-width:6;stroke-linecap:round;stroke-linejoin:round;display:block;width:100%;height:100%;border-radius:inherit}
-.tile::after{content:"";position:absolute;inset:-7px;border:4px solid transparent;border-radius:calc(var(--r) + 7px)}
-button:hover>.tile{transform:translateY(-4px)}
-[aria-selected=true]>.tile::after{border-color:var(--ring);animation:ring 2s ease-in-out infinite}
-button:focus-visible>.tile::after{border-color:var(--ink);animation:none}
-[aria-selected=true] b{color:var(--link)}
-.tiles b{font-weight:400;overflow-wrap:anywhere}
-[aria-selected=true] b{font-weight:700}
-@keyframes ring{50%{box-shadow:0 0 0 6px var(--glow),0 0 26px 4px var(--glow)}}
-.panel{padding:2rem 2.25rem;background:var(--card);border-radius:var(--r);box-shadow:var(--lift)}
-.panel+.panel{margin-top:1.5rem}
-.js .panel+.panel{margin-top:0}
-.panel>*{max-width:46rem}
-.panel[hidden]{display:none}
-.panel:not([hidden]){animation:in .3s ease-out}
-@keyframes in{from{transform:translateY(8px)}}
-.simple{margin-top:.35rem;font-size:1.3125rem;line-height:1.4}
+/* Projects and fun facts: grids. js/home.js opens a project; without it every card shows its full text. */
+main>section#projects,main>section#fun{display:block}
+.grid,.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.25rem;margin-top:1.75rem}
+.card{position:relative;overflow:hidden;background:var(--card);border-radius:var(--r);box-shadow:var(--lift);transition:transform .3s cubic-bezier(.2,1.4,.4,1)}
+.card h3{padding:1.1rem 1.25rem 0;font-size:1.1875rem;line-height:1.25}
+.card .simple{margin:.35rem 1.25rem 1.4rem;font-size:1.0625rem}
+.card .full{padding:0 1.25rem 1.25rem}
+.js .card .full{display:none}
+.card h3 button{padding:0;background:none;border:0;color:inherit;font:inherit;text-align:left;cursor:pointer}
+.card h3 button::after{content:"";position:absolute;inset:0;border-radius:var(--r)}
+.card h3 button:focus-visible{outline:none}
+.card:has(button):hover{transform:translateY(-5px)}
+.card:has(button):hover,.card:focus-within{outline:4px solid var(--ring);outline-offset:4px}
+.art{display:block;width:100%;aspect-ratio:16/10;background:var(--c)}
+
+.sheet{width:min(46rem,calc(100% - 2rem));max-height:calc(100% - 3rem);margin:auto;padding:0;overflow:auto;border:0;border-radius:2rem;background:var(--card);color:var(--ink);box-shadow:0 30px 80px -20px #000a}
+.sheet::backdrop{background:#0b0b0fa6;-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+.sheet[open]{animation:in .35s cubic-bezier(.2,1.3,.4,1)}
+@keyframes in{from{transform:translateY(24px) scale(.96)}}
+.sheet .art{aspect-ratio:auto;height:13rem}
+.inside{padding:1.75rem 2rem 1rem}
+.inside h2{outline:none}
+.inside h3{margin:1.5rem 0 .4rem}
+.keys{position:sticky;bottom:0;display:flex;flex-wrap:wrap;gap:.6rem;padding:1rem 2rem 1.25rem;background:var(--card)}
+.keys button,.keys a{min-height:2.75rem;padding:.5rem 1.2rem;border:0;border-radius:2rem;background:var(--code);color:inherit;font:inherit;text-decoration:none;cursor:pointer}
+.keys a{background:var(--ink);color:var(--bg);font-weight:700}
+.keys .close{margin-left:auto}
+.keys :hover{outline:3px solid var(--ring);outline-offset:2px}
+
+.fact{padding:1.4rem 1.4rem 1.5rem;background:var(--card);border-radius:var(--r);box-shadow:var(--lift)}
+.wide{grid-column:span 2}
+.fact dt{margin-bottom:.4rem;color:var(--ink);font-weight:700}
+.fact svg{display:block;width:2.75rem;height:2.75rem;margin-bottom:.9rem;overflow:visible;fill:none;stroke:var(--link);stroke-width:3;stroke-linecap:round;stroke-linejoin:round;transition:transform .5s cubic-bezier(.2,2,.4,1)}
+.fact:hover svg{transform:rotate(-10deg) scale(1.15)}
+.home{background:linear-gradient(135deg,#a81e2d,#b03a2a 60%,#b04e10);color:#fff}
+.home dt{color:#fff}
+.home svg{stroke:#fff}
+.home .btn{background:#fff;color:#1b1b1f}
+
+/* The illustrations. They move when they scroll into view, then rest, and move again under a pointer. */
+.art .ln{fill:none;stroke:#fff;stroke-width:7;stroke-linecap:round}
+.art .dk{fill:none;stroke:#1b1b1f;stroke-width:7;stroke-linecap:round}
+.art .wh{fill:#fff}
+.art .num{fill:#14532d;font-size:27px;font-weight:700;text-anchor:middle}
+.art .r,.art .pulse,.art .orbit,.art .n,.art .ball{transform-box:view-box;transform-origin:160px 100px}
+.art .n,.art .ball{transform-box:fill-box;transform-origin:center}
+.art .hop{fill:none;stroke:#0b57c9;stroke-width:6}
+.art .route{fill:none;stroke:#ffd34d;stroke-width:8;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:240}
+.art .catch{fill:none;stroke:#e0283a;stroke-width:6}
+.art .beam{fill:#35c9e8;transform:translateY(112px)}
+.go .orbit,.card:hover .orbit{animation:orbit 3.6s ease-in-out}
+@keyframes orbit{from{transform:rotate(-900deg) scale(1.25)}85%{transform:rotate(0) scale(0)}86%{opacity:0;transform:scale(0)}87%{opacity:0;transform:none}to{opacity:1}}
+.go .r,.card:hover .r{animation:tight 1.2s ease-out 3}
+.r2{animation-delay:.12s!important}.r1{animation-delay:.24s!important}
+@keyframes tight{from{transform:scale(1.35)}}
+.go .hop,.card:hover .hop{animation:hop 3.6s cubic-bezier(.6,0,.3,1)}
+@keyframes hop{0%,20%{transform:none}30%,50%{transform:translateY(40px)}60%,85%{transform:translateY(80px)}}
+.go .waves path,.card:hover .waves path{animation:wave 1.2s ease-out 3}
+.art .waves path:nth-child(even){animation-delay:.18s}
+@keyframes wave{from{opacity:.1}}
+.go .n,.card:hover .n{animation:pop 1s cubic-bezier(.2,1.8,.4,1) backwards}
+.art .n2{animation-delay:.45s!important}.art .n3{animation-delay:.9s!important}.art .n4{animation-delay:1.35s!important}
+@keyframes pop{from{transform:scale(.3)}}
+.go .route,.card:hover .route{animation:route 1.3s 2s ease-in-out backwards}
+@keyframes route{from{stroke-dashoffset:240}}
+.go .jump,.card:hover .jump{animation:jump 2.8s ease-in-out}
+@keyframes jump{0%,14%{transform:translate(-158px,64px)}28%{transform:translate(-118px,-14px)}42%,56%{transform:translate(-79px,32px)}70%{transform:translate(-39px,-30px)}84%{transform:none}91%{transform:translateY(-14px)}}
+.go .beam,.card:hover .beam{animation:beam 3.4s ease-in-out}
+@keyframes beam{from{transform:none}40%{transform:translateY(100px)}70%{transform:none}}
+.go .catch,.card:hover .catch{animation:catch 3.4s}
+@keyframes catch{0%,32%{opacity:0}36%,to{opacity:1}}
+.go .ball,.card:hover .ball{animation:ball .7s calc(var(--n)*.09s) ease-in-out 4}
+@keyframes ball{40%{transform:translateY(-46px)}}
+
+.simple{font-size:1.25rem;line-height:1.4}
 .deeper{border:0;margin-top:.5rem}
 .deeper summary{display:inline-block;padding:.35rem 0;font-weight:400;color:var(--link)}
 .deeper summary::before{content:"+";display:inline-block;width:1.1rem;font-weight:700}
 .deeper[open] summary::before{content:"\2212"}
 .deeper summary:hover{text-decoration:underline}
 .deeper>div{margin-top:.35rem;padding:1.25rem 1.4rem;background:var(--code);border-radius:1rem}
-.panel .small{margin-top:.75rem}
 
 figure{margin:1rem 0 .75rem}
 .pair{display:grid;grid-template-columns:1fr 1fr;gap:.75rem}
@@ -229,9 +275,16 @@ rect.bologna{fill:#a81e2d}
  .js #menu{display:none}
  .js #menu.open{display:block;padding-bottom:.75rem}
  #menu.open a{display:block;padding:.7rem .9rem}
- .tiles{display:flex;gap:1.1rem;margin:1rem -1.25rem .75rem;padding:.75rem 1.25rem 1rem;overflow-x:auto;scroll-snap-type:x proximity;scroll-padding:1.25rem}
- .tiles button{flex:0 0 8.25rem;scroll-snap-align:start}
- .panel{padding:1.5rem 1.35rem}
+ .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:.9rem}
+ .card h3{padding:.9rem .9rem 0;font-size:1.0625rem}
+ .card .simple{margin:.3rem .9rem 1.1rem;font-size:.9375rem}
+ .facts{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-flow:dense;gap:.9rem}
+ .fact{padding:1.1rem 1rem 1.2rem;font-size:.9688rem;line-height:1.5}
+ .roomy{grid-column:span 2}
+ .sheet .art{height:9.5rem}
+ .inside{padding:1.35rem 1.35rem .75rem}
+ .keys{gap:.4rem;padding:.85rem 1.35rem 1rem}
+ .keys button,.keys a{padding:.5rem .95rem}
  .octave{padding-bottom:2.5rem}
  .glasses{grid-template-columns:repeat(4,minmax(0,1fr));gap:.5rem}
  .glasses li{font-size:.8125rem}
@@ -255,4 +308,4 @@ rect.bologna{fill:#a81e2d}
  main>section[id],.row,.pair,.posts li{grid-template-columns:minmax(0,1fr)}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}@view-transition{navigation:none}*,::before,::after{animation:none!important;transition:none!important}}
-@media print{.top nav,#media,.skip,.tiles{display:none}.top{position:static}.panel[hidden]{display:block}}
+@media print{.top nav,#media,.skip,.art{display:none}.top{position:static}.js .card .full{display:block}}

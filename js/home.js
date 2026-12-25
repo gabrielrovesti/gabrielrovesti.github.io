@@ -1,45 +1,70 @@
-// Projects as a home menu: one icon per project, one open at a time.
-// The projects themselves stay in index.html. Without this script they are listed in full.
-const panels = [...document.querySelectorAll('#projects .panel')];
-const tiles = document.createElement('div');
-tiles.className = 'tiles';
-tiles.setAttribute('role', 'tablist');
-tiles.setAttribute('aria-labelledby', 'p');
+// Projects: each card opens in a sheet, with previous and next.
+// Everything shown comes from the cards in index.html, which are complete without this script.
+const cards = [...document.querySelectorAll('.card')];
+const sheet = document.createElement('dialog');
+sheet.className = 'sheet';
+sheet.setAttribute('aria-labelledby', 'sheet-title');
+document.body.append(sheet);
 
-const tabs = panels.map((panel, i) => {
-  const { icon } = panel.dataset;
-  const tab = document.createElement('button');
-  tab.type = 'button';
-  tab.id = `tab-${i}`;
-  tab.setAttribute('role', 'tab');
-  tab.setAttribute('aria-controls', `panel-${i}`);
-  tab.innerHTML = `<span class="tile"><svg aria-hidden="true"><use href="#i-${icon}"/></svg></span><b></b>`;
-  tab.querySelector('b').textContent = icon === 'more' ? 'Seven more' : icon;
-  panel.id = `panel-${i}`;
-  panel.setAttribute('role', 'tabpanel');
-  panel.setAttribute('aria-labelledby', tab.id);
-  tab.addEventListener('click', () => select(i));
-  tiles.append(tab);
-  return tab;
+const links = cards.map((card, i) => {
+  const title = card.querySelector('h3');
+  const link = title.querySelector('a');
+  const button = document.createElement('button');
+  button.type = 'button';
+  button.textContent = title.textContent;
+  button.setAttribute('aria-haspopup', 'dialog');
+  button.addEventListener('click', () => { show(i); sheet.showModal(); title2().focus(); });
+  title.replaceChildren(button);
+  return link;
 });
 
-function select(n) {
-  tabs.forEach((tab, i) => {
-    tab.setAttribute('aria-selected', String(i === n));
-    tab.tabIndex = i === n ? 0 : -1;
-    panels[i].hidden = i !== n;
-  });
+const title2 = () => sheet.querySelector('h2');
+let now = 0;
+
+function show(i) {
+  now = (i + cards.length) % cards.length;
+  const card = cards[now];
+  const art = card.querySelector('.art').cloneNode(true);
+  const inside = document.createElement('div');
+  inside.className = 'inside';
+  inside.innerHTML = '<h2 id="sheet-title" tabindex="-1"></h2>';
+  inside.firstChild.textContent = card.querySelector('h3').textContent;
+  inside.append(card.querySelector('.simple').cloneNode(true), ...[...card.querySelector('.full').children].map(e => e.cloneNode(true)));
+  // One level up: in the sheet these sit right under the title.
+  for (const h4 of inside.querySelectorAll('h4')) {
+    const h3 = document.createElement('h3');
+    h3.textContent = h4.textContent;
+    h4.replaceWith(h3);
+  }
+  const keys = document.createElement('div');
+  keys.className = 'keys';
+  keys.innerHTML = '<button type="button" data-step="-1" aria-label="Previous project">←</button><button type="button" data-step="1" aria-label="Next project">→</button><button type="button" class="close">Close</button>';
+  if (links[now]) {
+    const link = links[now].cloneNode();
+    link.textContent = 'GitHub';
+    keys.prepend(link);
+  }
+  sheet.style.setProperty('--c', card.style.getPropertyValue('--c'));
+  sheet.classList.add('go');
+  sheet.replaceChildren(art, inside, keys);
+  sheet.scrollTop = 0;
 }
 
-tiles.addEventListener('keydown', e => {
-  const now = tabs.indexOf(document.activeElement);
-  const to = { ArrowRight: now + 1, ArrowLeft: now - 1, Home: 0, End: tabs.length - 1 }[e.key];
-  if (to === undefined) return;
-  e.preventDefault();
-  const n = (to + tabs.length) % tabs.length;
-  select(n);
-  tabs[n].focus();
-});
+function step(by) { show(now + by); title2().focus(); }
 
-panels[0].before(tiles);
-select(0);
+sheet.addEventListener('click', e => {
+  if (e.target === sheet || e.target.closest('.close')) sheet.close();
+  else if (e.target.dataset.step) step(Number(e.target.dataset.step));
+});
+sheet.addEventListener('keydown', e => {
+  if (e.target.closest('pre')) return;
+  if (e.key === 'ArrowRight') step(1);
+  if (e.key === 'ArrowLeft') step(-1);
+});
+sheet.addEventListener('close', () => cards[now].querySelector('button').focus());
+
+// Each drawing moves once whenever it scrolls into view.
+const seen = new IntersectionObserver(list => {
+  for (const { target, isIntersecting } of list) target.classList.toggle('go', isIntersecting);
+}, { threshold: 0.6 });
+cards.forEach(card => seen.observe(card));

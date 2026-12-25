@@ -47,4 +47,8 @@ Edit `images.tsv` rather than the converted text, because each run rewrites it. 
 
 ## Adding a project
 
-Projects are the `.panel` blocks in `index.html`. Copy one, give it a `data-icon` name, and draw a matching `<symbol id="i-name">` in the list of icons just above. `js/home.js` turns them into the home menu.
+Each project is an `<article class="card">` in `index.html`: a colour, a drawing, a name, one sentence, and the full text. Copy one and change those. `js/home.js` does the rest.
+
+## After changing the styles or a script
+
+Raise the number after `?v=` in `index.html`, `notes.html`, `play.html` and `_layouts/default.html`. Otherwise returning visitors may see the new page with the old styles for a few minutes.
