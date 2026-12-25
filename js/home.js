@@ -69,6 +69,13 @@ const seen = new IntersectionObserver(list => {
 }, { threshold: 0.6 });
 cards.forEach(card => seen.observe(card));
 
+// Bursts pop and stickers land the first time they are seen.
+const once = new IntersectionObserver(list => {
+  for (const { target, isIntersecting } of list) if (isIntersecting) { target.classList.add('go'); once.unobserve(target); }
+}, { threshold: 0.25 });
+document.querySelectorAll('.album li').forEach((li, i) => li.style.setProperty('--n', i));
+document.querySelectorAll('.frame, .album').forEach(el => once.observe(el));
+
 // Notes: the bookshelf, read from the notes page so it is always up to date.
 const library = document.querySelector('.library');
 fetch(library.href).then(r => r.text()).then(text => {
