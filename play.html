@@ -17,12 +17,12 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="./img/favicon.ico">
 <link rel="preload" href="./fonts/atkinson-400.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="./css/styles.css?v=12">
+<link rel="stylesheet" href="./css/styles.css?v=13">
 <script>document.documentElement.classList.add('js')</script>
-<script src="./js/main.js?v=12" defer></script>
-<script src="./js/sounds.js?v=12" defer></script>
-<script src="./js/play.js?v=12" defer></script>
-<script src="./js/games.js?v=12" defer></script>
+<script src="./js/main.js?v=13" defer></script>
+<script src="./js/sounds.js?v=13" defer></script>
+<script src="./js/play.js?v=13" defer></script>
+<script src="./js/games.js?v=13" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -39,8 +39,8 @@
 <h1>Three cities, one spritz.</h1>
 <p class="lead">I'm a bit of Bologna, a bit of Ferrara and a bit of Padua, and people who know me can hear all three. Pour them together and see what comes out. One of the mixes is me.</p>
 <noscript><p class="lead">This page is a small game, so it needs JavaScript.</p></noscript>
-<nav class="shortcuts" aria-label="More fun"><ul><li><a class="orange" href="./play.html"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M12 8c-3 14 1 21 12 21S39 22 36 8M24 29v13M16 42h16M12 17h24"/></svg>Mix a spritz</a></li><li><a class="violet" href="./play.html#games"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="5" y="16" width="38" height="20" rx="10"/><path d="M15 22v8M11 26h8M31 24v.1M36 28v.1"/></svg>Switch on a game</a></li><li><a class="pink" href="./records.html"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="18"/><circle cx="24" cy="24" r="6"/><path d="M24 24v.1"/></svg>Put a record on</a></li><li><a class="green" href="./records.html#shuffle"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M6 14h7c10 0 12 20 22 20h7M6 34h7c4 0 6-3 8-7M27 21c2-4 4-7 8-7h7M37 8l6 6-6 6M37 28l6 6-6 6"/></svg>Shuffle my playlist</a></li></ul></nav>
-<div class="bar">
+<nav class="sections" aria-label="On this page"><ul id="sections"><li><a class="orange" href="#spritz"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M12 8c-3 14 1 21 12 21S39 22 36 8M24 29v13M16 42h16M12 17h24"/></svg>Spritz</a></li><li><a class="blue" href="#singing"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="13" cy="36" r="6"/><circle cx="35" cy="31" r="6"/><path d="M19 36V12l22-5v24"/></svg>Glasses</a></li><li><a class="yellow" href="#dishes"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M6 28h36q-2 13-18 13T6 28zM16 20q-4-5 0-10M25 20q-4-5 0-10M34 20q-4-5 0-10"/></svg>Table</a></li><li><a class="pink" href="#twenty"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M17 7q7 5 14 0l11 6-5 10-5-2v20H16V21l-5 2-5-10z"/></svg>Number 20</a></li><li><a class="violet" href="#games"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="5" y="16" width="38" height="20" rx="10"/><path d="M15 22v8M11 26h8M31 24v.1M36 28v.1"/></svg>Games</a></li><li><a class="green" href="./records.html"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="18"/><circle cx="24" cy="24" r="6"/><path d="M24 24v.1"/></svg>Music</a></li></ul></nav>
+<div class="bar" id="spritz">
 <div class="road" role="group" aria-label="Pour a city">
 <button type="button" class="padova" data-city="padova"><span>Padua</span> <span class="n"></span></button>
 <svg class="po" viewBox="0 0 320 34" aria-hidden="true"><path d="M0 17q20-14 40 0t40 0 40 0 40 0 40 0 40 0 40 0 40 0"/><text x="160" y="22">the river Po</text></svg>
@@ -62,19 +62,19 @@
 <p class="tools"><button type="button" id="shake" hidden>Shake it</button> <button type="button" id="empty" hidden>Empty the glass</button> <label><input type="checkbox" id="sound" checked> Sound</label></p>
 </div>
 </div>
-<section class="octave" aria-labelledby="o">
-<h2 id="o">The singing glasses</h2>
+<section class="octave" aria-labelledby="singing">
+<h2 id="singing">The singing glasses</h2>
 <p id="found">Every mix you find becomes a glass here, and every glass sings a note. Find all eight and they'll play you something.</p>
 <ul class="glasses" id="glasses"></ul>
 <p class="tools" id="extras" hidden><button type="button" id="tune">Play me something</button></p>
 </section>
-<section class="octave" aria-labelledby="t">
-<h2 id="t">On the table</h2>
+<section class="octave" aria-labelledby="dishes">
+<h2 id="dishes">On the table</h2>
 <p id="served"></p>
 <ul class="album" id="table"></ul>
 </section>
-<section class="octave" aria-labelledby="b20">
-<h2 id="b20">The number 20</h2>
+<section class="octave" aria-labelledby="twenty">
+<h2 id="twenty">The number 20</h2>
 <p>I owe my name to Gabriel Omar Batistuta. In 2001 he won the league with Roma, scoring 20 goals, so the next season he put a 20 on his back. Score 20 and the shirt is yours.</p>
 <div class="twenty">
 <div><svg id="shirt" class="shirt" viewBox="0 0 220 220" aria-hidden="true">

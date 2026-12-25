@@ -34,7 +34,9 @@ main:focus{outline:none}
 #menu{display:flex;flex-wrap:wrap;gap:0 .15rem;margin-right:-.9rem}
 #menu a{display:inline-block;padding:.45rem .9rem;border-radius:2rem;color:inherit;text-decoration:none}
 #menu a:hover{background:var(--code)}
-#menu a[aria-current]{background:var(--ink);color:var(--bg)}
+#menu a[aria-current]{background:var(--code);font-weight:700}
+#menu li:last-child a{background:var(--ink);color:var(--bg);font-weight:400}
+#menu li:last-child a:hover{outline:3px solid var(--ring);outline-offset:3px}
 .burger{display:none}
 footer.wrap{border-top:1px solid var(--rule);padding-top:2rem;padding-bottom:3rem}
 
@@ -433,6 +435,18 @@ rect.bologna{fill:#a81e2d}
 .shortcuts svg{flex:none;width:2.25rem;height:2.25rem;overflow:visible;fill:none;stroke:currentColor;stroke-width:3.500;stroke-linecap:round;stroke-linejoin:round;transition:transform .5s cubic-bezier(.2,2,.4,1)}
 .shortcuts a:hover svg{transform:rotate(-12deg) scale(1.12)}
 .play .shortcuts{margin-top:2rem}
+
+/* The sections of the Play page, always at hand */
+html:has(.sections){scroll-padding-top:10rem}
+.sections{display:block;z-index:1;margin-top:1.25rem;padding:.75rem 0;background:var(--bg);box-shadow:0 0 0 100vmax var(--bg);clip-path:inset(0 -100vmax)}
+@media (min-height:34rem){.sections{position:sticky;top:4.5rem}}
+.sections ul{position:relative;display:flex;gap:.6rem;overflow-x:auto;margin:0 -1.25rem;padding:.3rem 1.25rem;scrollbar-width:none}
+.sections li{flex:1 0 auto}
+.sections a{display:flex;align-items:center;justify-content:center;gap:.5rem;min-height:2.75rem;padding:.3rem 1rem;border-radius:2rem;background:linear-gradient(200deg,var(--a),var(--b));color:var(--ink);font-weight:700;text-decoration:none;white-space:nowrap}
+.sections svg{flex:none;width:1.4rem;height:1.4rem;overflow:visible;fill:none;stroke:currentColor;stroke-width:4;stroke-linecap:round;stroke-linejoin:round}
+.sections a:hover{outline:3px solid var(--ring);outline-offset:1px}
+.sections [aria-current]{background:var(--ink);color:var(--bg)}
+.sections+.bar{margin-top:1rem}
 
 /* The retro corner */
 .telly{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);grid-template-rows:1fr auto auto 1fr;gap:0 3rem;margin-top:1.75rem;padding:2.25rem 3rem;background:var(--card);border-radius:2rem;box-shadow:var(--lift)}
