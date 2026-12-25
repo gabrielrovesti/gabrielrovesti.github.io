@@ -17,10 +17,11 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="./img/favicon.ico">
 <link rel="preload" href="./fonts/atkinson-400.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="./css/styles.css?v=6">
+<link rel="stylesheet" href="./css/styles.css?v=7">
 <script>document.documentElement.classList.add('js')</script>
-<script src="./js/main.js?v=6" defer></script>
-<script src="./js/play.js?v=6" defer></script>
+<script src="./js/main.js?v=7" defer></script>
+<script src="./js/sounds.js?v=7" defer></script>
+<script src="./js/play.js?v=7" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -50,20 +51,52 @@
 <g clip-path="url(#bowl)"><g id="drink"></g><g class="ice extra"><rect x="66" y="58" width="40" height="40" rx="7" transform="rotate(-14 86 78)"/><rect x="118" y="78" width="38" height="38" rx="7" transform="rotate(18 137 97)"/></g></g>
 <path class="rim" d="M46 30C28 130 48 212 120 212S212 130 194 30M120 212V334M74 336h92"/>
 <g class="slice extra"><circle cx="48" cy="40" r="27"/><path d="M48 18v44M26 40h44M33 25l30 30M63 25L33 55"/></g>
+<g class="tin"><path fill="#d9dde6" d="M92 92l-22 40 16 176q34 14 68 0l16-176-22-40z"/><path fill="#aeb5c4" d="M148 92l22 40-16 176q-9 4-19 6l5-222z"/><path fill="#f3f5f9" d="M98 52h44v40H98z"/><path fill="none" stroke="#1b1b1f" stroke-width="4" stroke-linejoin="round" d="M98 52h44v40l28 40-16 176q-34 14-68 0L70 132l28-40zM98 92h44M70 132h100"/></g>
 </svg>
 <div class="talk">
 <div role="status"><p id="engine" class="engine">Empty glass</p><p id="line" class="line">Six pours fill it. Start anywhere.</p>
 <div id="me" hidden><p>Born in Bologna, at home by the Po near Ferrara, then Padua for university and work. So that's what I call myself.</p>
 <p>They say I have a good voice, with a bit of each city in it. Here each city is a note, and together they make a chord.</p></div></div>
-<p class="tools"><button type="button" id="empty" hidden>Empty the glass</button> <label><input type="checkbox" id="sound" checked> Sound</label></p>
+<p class="tools"><button type="button" id="shake" hidden>Shake it</button> <button type="button" id="empty" hidden>Empty the glass</button> <label><input type="checkbox" id="sound" checked> Sound</label></p>
 </div>
 </div>
 <section class="octave" aria-labelledby="o">
 <h2 id="o">The singing glasses</h2>
 <p id="found">Every mix you find becomes a glass here, and every glass sings a note. Find all eight and they'll play you something.</p>
 <ul class="glasses" id="glasses"></ul>
-<p class="tools" id="extras" hidden><button type="button" id="tune" hidden>Play me something</button> <button type="button" id="again">Start over</button></p>
+<p class="tools" id="extras" hidden><button type="button" id="tune">Play me something</button></p>
 </section>
+<section class="octave" aria-labelledby="t">
+<h2 id="t">On the table</h2>
+<p id="served"></p>
+<ul class="album" id="table"></ul>
+</section>
+<section class="octave" aria-labelledby="b20">
+<h2 id="b20">The number 20</h2>
+<p>I owe my name to Gabriel Omar Batistuta. In 2001 he won the league with Roma, scoring 20 goals, so the next season he put a 20 on his back. Score 20 and the shirt is yours.</p>
+<div class="twenty">
+<div><svg id="shirt" class="shirt" viewBox="0 0 220 220" aria-hidden="true">
+<defs><clipPath id="digits"><text x="110" y="152" class="digits">20</text></clipPath></defs>
+<path class="cloth" d="M76 14q34 18 68 0l42 20 26 54-34 16-12-20v124H54V84l-12 20L8 88l26-54z"/>
+<path class="trim" d="M76 14q34 18 68 0M8 88l34 16M212 88l-34 16M54 208h112"/>
+<text x="110" y="62" class="back">GABRIEL</text>
+<text x="110" y="152" class="digits hollow">20</text>
+<g clip-path="url(#digits)"><rect id="fill" x="40" y="154" width="140" height="110"/></g>
+</svg><p id="score" class="score"></p></div>
+<div>
+<svg id="pitch" class="pitch" viewBox="0 0 420 240" aria-hidden="true">
+<path class="grass" d="M0 170h420v70H0z"/>
+<path class="net" d="M40 30h340v140H40zM74 30v140M108 30v140M142 30v140M176 30v140M210 30v140M244 30v140M278 30v140M312 30v140M346 30v140M40 58h340M40 86h340M40 114h340M40 142h340"/>
+<path class="posts" d="M40 172V30h340v142"/>
+<g class="keeper"><path d="M196 172l8-42h12l8 42M204 132l-34-34M216 132l34-34"/><rect x="194" y="86" width="32" height="50" rx="9"/><circle cx="210" cy="70" r="13"/></g>
+<g class="ball"><circle cx="210" cy="214" r="13"/><path d="M210 207l7 5-3 8h-8l-3-8z"/></g>
+</svg>
+<p id="call" class="line" role="status">Pick a side.</p>
+<p class="tools"><button type="button" data-side="left">Left</button> <button type="button" data-side="centre">Centre</button> <button type="button" data-side="right">Right</button></p>
+</div>
+</div>
+</section>
+<p class="tools reset"><button type="button" id="again">Start everything over</button></p>
 <p class="say" role="status" id="say"></p>
 </main>
 <footer class="wrap">
