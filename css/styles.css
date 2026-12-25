@@ -425,14 +425,14 @@ rect.bologna{fill:#a81e2d}
 .say{position:absolute;left:-999rem}
 
 /* Shortcuts to the fun parts */
-.jump{display:block;grid-column:1/-1}
-.jump p{margin-bottom:.75rem;font-weight:700}
-.jump ul{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.75rem}
-.jump a{position:relative;display:flex;align-items:center;gap:.75rem;height:100%;min-height:4rem;padding:.7rem 1rem;border-radius:1.25rem;background:linear-gradient(200deg,var(--a),var(--b));box-shadow:var(--lift);color:var(--ink);font-weight:700;line-height:1.25;text-decoration:none;transition:transform .3s cubic-bezier(.2,1.8,.4,1)}
-.jump a:hover{transform:translateY(-4px)}
-.jump svg{flex:none;width:2.25rem;height:2.25rem;overflow:visible;fill:none;stroke:currentColor;stroke-width:3.500;stroke-linecap:round;stroke-linejoin:round;transition:transform .5s cubic-bezier(.2,2,.4,1)}
-.jump a:hover svg{transform:rotate(-12deg) scale(1.12)}
-.play .jump{margin-top:2rem}
+.shortcuts{display:block;grid-column:1/-1}
+.shortcuts p{margin-bottom:.75rem;font-weight:700}
+.shortcuts ul{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.75rem}
+.shortcuts a{position:relative;display:flex;align-items:center;gap:.75rem;height:100%;min-height:4rem;padding:.7rem 1rem;border-radius:1.25rem;background:linear-gradient(200deg,var(--a),var(--b));box-shadow:var(--lift);color:var(--ink);font-weight:700;line-height:1.25;text-decoration:none;transition:transform .3s cubic-bezier(.2,1.8,.4,1)}
+.shortcuts a:hover{transform:translateY(-4px)}
+.shortcuts svg{flex:none;width:2.25rem;height:2.25rem;overflow:visible;fill:none;stroke:currentColor;stroke-width:3.500;stroke-linecap:round;stroke-linejoin:round;transition:transform .5s cubic-bezier(.2,2,.4,1)}
+.shortcuts a:hover svg{transform:rotate(-12deg) scale(1.12)}
+.play .shortcuts{margin-top:2rem}
 
 /* The retro corner */
 .telly{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);grid-template-rows:1fr auto auto 1fr;gap:0 3rem;margin-top:1.75rem;padding:2.25rem 3rem;background:var(--card);border-radius:2rem;box-shadow:var(--lift)}
@@ -554,9 +554,9 @@ rect.bologna{fill:#a81e2d}
  .twenty .tools button{padding:.5rem 1.05rem}
  .glasses{grid-template-columns:repeat(auto-fit,minmax(min(100%,max(3.5rem,21%)),1fr));gap:.5rem}
  .glasses li{font-size:.8125rem}
- .jump ul{grid-template-columns:repeat(auto-fit,minmax(min(100%,max(8rem,40%)),1fr))}
- .jump a{gap:.6rem;padding:.6rem .8rem}
- .jump svg{width:1.9rem;height:1.9rem}
+ .shortcuts ul{grid-template-columns:repeat(auto-fit,minmax(min(100%,max(8rem,40%)),1fr))}
+ .shortcuts a{gap:.6rem;padding:.6rem .8rem}
+ .shortcuts svg{width:1.9rem;height:1.9rem}
  .telly{display:block;padding:1.25rem}
  .telly [role=status]{min-height:9.5rem;margin-top:1.25rem}
  .telly .tools{margin-top:.5rem}
