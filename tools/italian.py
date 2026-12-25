@@ -445,8 +445,12 @@ I started one as a kid. In 2015 I was already wondering what I would create "whe
 Ne ho aperto uno da ragazzino. Nel 2015 mi chiedevo già cosa avrei creato "quando sarò un programmatore". Questo, a quanto pare.
 Poetry
 Poesia
-For years I published my poems on Instagram, each paired with a piece of music.
-Per anni ho pubblicato le mie poesie su Instagram, ognuna abbinata a un brano musicale.
+For years I published my poems on Instagram, each paired with a piece of music. Now they are getting a page of their own.
+Per anni ho pubblicato le mie poesie su Instagram, ognuna abbinata a un brano musicale. Ora hanno una pagina tutta loro.
+Read my poems
+Leggi le mie poesie
+Poems
+Poesie, in italiano
 Nine years of Shotokan, up to brown belt, with a few competition wins.
 Nove anni di Shotokan, fino alla cintura marrone, con qualche gara vinta.
 I write and translate articles, from small Italian towns to
@@ -547,6 +551,7 @@ for old, new in sorted(pairs(), key=lambda p: -len(p[0])):
     if not count:
         problems.append(f'No longer in index.html: {old}')
 page = re.sub(r'\0(\d+)\0', lambda m: done[int(m[1])], page)
+page = page.replace('</i> ,', '</i>,')
 same = set(SAME.replace('\n', '|').split('|')) | {new for _, new in pairs()}
 problems += [f'Not translated: {t}' for t in sorted((Texts(english).found & Texts(page).found) - same)]
 if problems:

@@ -6,6 +6,10 @@ timezone: Europe/Rome
 plugins: [jekyll-feed]
 feed: {excerpt_only: false}
 exclude: [README.md, tools, notes-md]
+collections:
+  poesie: {output: true, permalink: "/poesie/:name/"}
 defaults:
   - scope: {path: "", type: posts}
     values: {layout: article, author: Gabriel Rovesti, permalink: "/articles/:title/"}
+  - scope: {path: "", type: poesie}
+    values: {layout: poem, author: Gabriel Rovesti}

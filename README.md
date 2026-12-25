@@ -11,6 +11,7 @@ Plain HTML and CSS, plus a little JavaScript for the mobile menu and the notes s
 | `notes.html`, `notes/` | University notes, by year and course |
 | `_posts/` | Articles, one Markdown file each |
 | `articles.html`, `_layouts/` | List of articles and the page templates |
+| `poesie.html`, `_poesie/` | My poems, one file each |
 | `js/notes.js` | Library and course search, both built from the list in `notes.html`. The colour class on each course is its subject |
 | `play.html`, `records.html` | Small games, and a record player |
 | `css/styles.css` | All styles, for light and dark |
@@ -24,6 +25,13 @@ Plain HTML and CSS, plus a little JavaScript for the mobile menu and the notes s
 3. Commit and push. It appears on the articles page and in the RSS feed a few minutes later.
 
 Files in `_drafts/` are never published on the site, but they are public in this repository. A post dated in the future stays hidden until the site is built on or after that day.
+
+## Add a poem
+
+1. Create a file in `_poesie/`, such as `_poesie/titolo-breve.md`. Its name becomes the address.
+2. Start it like `_poesie/unicum.md`, with title, date and one sentence of description. If you like, add `music: "Song, Artist"` and `reel: https://…`.
+3. Paste the poem below. Every new line is a new verse, and an empty line starts a new stanza.
+4. Commit and push. The newest poem opens the page, and the others are listed below it.
 
 ## Turn the notes into accessible Markdown
 

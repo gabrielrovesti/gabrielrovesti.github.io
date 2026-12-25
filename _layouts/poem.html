@@ -1,0 +1,12 @@
+---
+layout: default
+---
+<article class="poetry" lang="it">
+<div class="poem">
+<h1>{{ page.title | escape }}</h1>
+{% include verses.html text=content %}
+{% if page.music or page.reel %}<p class="with">{% if page.music %}<span>Da leggere con <i>{{ page.music | escape }}</i></span>{% endif %}{% if page.reel %} <a href="{{ page.reel }}">Guarda il reel</a>{% endif %}</p>
+{% endif %}<p class="muted">Gabriel Rovesti, <time datetime="{{ page.date | date: '%Y-%m-%d' }}">{{ page.date | date: '%-d/%-m/%Y' }}</time></p>
+</div>
+<nav class="turn" aria-label="Altre poesie">{% if page.previous %}<a href="{{ page.previous.url }}">← {{ page.previous.title | escape }}</a>{% endif %}<a href="/poesie.html">Tutte le poesie</a>{% if page.next %}<a href="{{ page.next.url }}">{{ page.next.title | escape }} →</a>{% endif %}</nav>
+</article>
