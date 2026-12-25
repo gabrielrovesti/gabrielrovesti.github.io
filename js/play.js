@@ -42,7 +42,15 @@ const mixes = {
 };
 
 let glass = [];
-const found = new Set();
+
+// The mixes found so far, remembered in this browser only.
+const KEY = 'three-cities';
+const names = Object.keys(mixes);
+let found = new Set();
+try { found = new Set(JSON.parse(localStorage.getItem(KEY) || '[]').filter(n => names.includes(n))); } catch { /* Not remembered: still playable. */ }
+function remember() {
+  try { found.size ? localStorage.setItem(KEY, JSON.stringify([...found])) : localStorage.removeItem(KEY); } catch { /* same */ }
+}
 const count = city => glass.filter(c => c === city).length;
 
 // Sound: short soft notes, only ever after a click.
@@ -95,6 +103,7 @@ function pour(city) {
   if (glass.length === FULL) return;
   const { note, lines } = cities[city];
   const line = lines[count(city)];
+  wobble($('glass'));
   glass.push(city);
   draw();
   if (glass.length < FULL) {
@@ -104,6 +113,7 @@ function pour(city) {
     return;
   }
   const key = result();
+  const had = found.has(key);
   found.add(key);
   let [title, text] = mixes[key];
   if (key === 'nearly') {
@@ -114,12 +124,76 @@ function pour(city) {
   if (key === 'me') text = 'Mixed seafood, with a Toyota hybrid engine. You found me!';
   $('engine').textContent = title;
   $('line').textContent = text;
-  $('found').textContent = `Mixes found: ${found.size} of ${Object.keys(mixes).length}`;
+  if (!had) { remember(); shelf(); }
+  $('say').textContent = had ? '' : `New glass: ${mixes[key][0]}. ${found.size} of ${names.length} found.`;
   const chord = Object.keys(cities).filter(count).map(c => cities[c].note).reverse();
   sing(key === 'me' ? [...chord, 523.25] : chord, 2);
 }
 
 for (const b of document.querySelectorAll('[data-city]')) b.addEventListener('click', () => pour(b.dataset.city));
+// The singing glasses: eight mixes, eight notes. A fuller glass sings lower, as real ones do.
+const SCALE = [261.63, 293.66, 329.63, 349.23, 392.0, 440.0, 493.88, 523.25];
+const BLEND = { nearly: ['bologna', 'bologna', 'ferrara', 'padova'], me: ['bologna', 'ferrara', 'padova'] };
+const JOY = [2, 2, 3, 4, 4, 3, 2, 1, 0, 0, 1, 2, 2, 1, 1, 0, 2, 2, 3, 4, 4, 3, 2, 1, 0, 0, 1, 2, 1, 0, 0, 7];
+let playing = [];
+
+function wobble(el) {
+  el.classList.remove('wobble');
+  el.getBoundingClientRect();
+  el.classList.add('wobble');
+}
+
+function picture(name, i) {
+  const layers = BLEND[name] || name.split('+');
+  const high = (150 - i * 14) / layers.length;
+  const drink = layers.map((c, n) => `<rect class="${c}" y="${212 - (n + 1) * high}" width="240" height="${high + 1}"/>`).join('');
+  return `<svg viewBox="0 0 240 350" aria-hidden="true">${found.has(name) ? `<g clip-path="url(#bowl)">${drink}</g>` : ''}<path class="rim" d="M46 30C28 130 48 212 120 212S212 130 194 30M120 212V334M74 336h92"/></svg>`;
+}
+
+function ring(i) {
+  const cell = $('glasses').children[i].firstElementChild;
+  if (cell.tagName === 'BUTTON') wobble(cell.firstElementChild);
+  sing([SCALE[i]], 1.1);
+}
+
+function shelf() {
+  $('glasses').innerHTML = names.map((name, i) => found.has(name)
+    ? `<li><button type="button" class="cell" data-i="${i}">${picture(name, i)}<span>${mixes[name][0]}</span></button></li>`
+    : `<li><div class="cell">${picture(name, i)}<span>Not found yet</span></div></li>`).join('');
+  const all = found.size === names.length;
+  $('found').textContent = all ? 'All eight, a full octave. Tap the glasses to play them, or let them play for you.'
+    : found.size ? `${found.size} of ${names.length} found. Tap a glass to hear it. Find them all and they'll play you something.`
+    : 'Every mix you find becomes a glass here, and every glass sings a note. Find all eight and they\'ll play you something.';
+  $('extras').hidden = !found.size;
+  $('tune').hidden = !all;
+}
+
+function stop() {
+  playing.forEach(clearTimeout);
+  playing = [];
+  $('tune').textContent = 'Play me something';
+}
+
+$('glasses').addEventListener('click', e => {
+  const b = e.target.closest('button');
+  if (b) ring(Number(b.dataset.i));
+});
+$('tune').addEventListener('click', () => {
+  if (playing.length) return stop();
+  playing = JOY.map((n, i) => setTimeout(() => ring(n), i * 360));
+  playing.push(setTimeout(stop, JOY.length * 360 + 600));
+  $('tune').textContent = 'Stop';
+});
+$('again').addEventListener('click', () => {
+  stop();
+  found.clear();
+  remember();
+  shelf();
+  $('say').textContent = 'The shelf is empty again.';
+  document.querySelector('[data-city]').focus();
+});
+shelf();
+
 $('empty').addEventListener('click', () => {
   glass = [];
   draw();

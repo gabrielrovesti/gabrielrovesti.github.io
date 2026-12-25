@@ -3,21 +3,24 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Gabriel Rovesti, backend engineer in Padua</title>
-<meta name="description" content="Backend engineer at Technology Reply in Padua, working on Java and Spring Boot services for the Generali group. Previously a networking teacher and university tutor.">
+<title>Gabriel Rovesti, IT consultant in Padua</title>
+<meta name="description" content="IT consultant at Technology Reply in Padua and application lead for three Generali systems. Previously a networking teacher and university tutor.">
 <meta name="color-scheme" content="light dark">
-<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#0b1020" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f4f4f6" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#17171a" media="(prefers-color-scheme: dark)">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://gabrielrovesti.github.io/">
-<meta property="og:title" content="Gabriel Rovesti, backend engineer in Padua">
-<meta property="og:description" content="Java and Spring Boot services for the Generali group, at Technology Reply. Also formal methods, mobile accessibility and teaching.">
-<meta property="og:image" content="https://gabrielrovesti.github.io/img/gabriel.jpg">
+<meta property="og:title" content="Gabriel Rovesti, IT consultant in Padua">
+<meta property="og:description" content="I make complex software simple (for real). Java and Spring Boot, formal methods, accessibility and teaching.">
+<meta property="og:image" content="https://gabrielrovesti.github.io/img/card.png">
+<meta property="og:image:alt" content="Gabriel written in braille dots. I make complex software simple (for real).">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="./img/favicon.ico">
 <link rel="preload" href="./fonts/atkinson-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="./css/styles.css">
 <script>document.documentElement.classList.add('js')</script>
 <script src="./js/main.js" defer></script>
+<script src="./js/home.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -78,8 +81,16 @@
 </div></section>
 
 <section id="projects" aria-labelledby="p"><h2 id="p">Projects</h2>
+<svg class="sprite" width="0" height="0" aria-hidden="true">
+<symbol id="i-fixpoint" viewBox="0 0 100 100"><path fill="#1f6fd6" d="M0 0h100v100H0z"/><g stroke="#fff"><circle cx="50" cy="50" r="35" opacity=".35"/><circle cx="50" cy="50" r="22" opacity=".7"/></g><circle cx="50" cy="50" r="9" fill="#fff"/></symbol>
+<symbol id="i-AccessibleHub" viewBox="0 0 100 100"><path fill="#ffc62b" d="M0 0h100v100H0z"/><g stroke="#1b1b1f"><rect x="22" y="18" width="34" height="64" rx="8"/><path d="M34 71h10M68 38q9 12 0 24M79 29q16 21 0 42"/></g></symbol>
+<symbol id="i-ctrl-verify" viewBox="0 0 100 100"><path fill="#d42a3a" d="M0 0h100v100H0z"/><path stroke="#fff" d="M22 50l26-24 26 24M22 50l26 24 26-24"/><g fill="#fff"><circle cx="22" cy="50" r="10"/><circle cx="48" cy="26" r="10"/><circle cx="48" cy="74" r="10"/></g><path stroke="#fff" stroke-width="8" d="M68 42l16 16M84 42L68 58"/></symbol>
+<symbol id="i-spring-boot-migration-guide" viewBox="0 0 100 100"><path fill="#23834a" d="M0 0h100v100H0z"/><g fill="#fff"><rect x="18" y="60" width="18" height="22" rx="4" opacity=".45"/><rect x="41" y="42" width="18" height="40" rx="4" opacity=".72"/><rect x="64" y="20" width="18" height="62" rx="4"/></g></symbol>
+<symbol id="i-web-sentinel" viewBox="0 0 100 100"><path fill="#5747c2" d="M0 0h100v100H0z"/><g stroke="#fff"><path d="M14 50q36-44 72 0-36 44-72 0z"/></g><circle cx="50" cy="50" r="12" fill="#fff"/></symbol>
+<symbol id="i-more" viewBox="0 0 100 100"><path fill="#3a3b43" d="M0 0h100v100H0z"/><g fill="#fff"><circle cx="28" cy="32" r="7"/><circle cx="50" cy="32" r="7"/><circle cx="72" cy="32" r="7"/><circle cx="28" cy="54" r="7"/><circle cx="50" cy="54" r="7"/><circle cx="72" cy="54" r="7"/><circle cx="50" cy="76" r="7"/></g></symbol>
+</svg>
 <div class="body">
-<article><h3><a href="https://github.com/gabrielrovesti/fixpoint">fixpoint</a></h3>
+<div class="panel" data-icon="fixpoint"><h3><a href="https://github.com/gabrielrovesti/fixpoint">fixpoint</a></h3>
 <p class="simple">Knows what a program can do without running it.</p>
 <figure><div class="pair">
 <pre role="group" tabindex="0" aria-label="Input program"><code>x := 10;
@@ -95,30 +106,30 @@ done</code></pre>
 <details class="deeper"><summary>How it handles a loop</summary><div>
 <p>A loop could run forever, so the interpreter can't just follow it. It tracks a range for each variable and goes round until the ranges stop changing: a fixed point.</p>
 <p>To be sure of getting there, it first overshoots (widening), then tightens the result (narrowing). That is how it proves that x is exactly 0 at the end. Written in Python for a software verification course, with the proofs alongside.</p>
-</div></details></article>
-<article><h3><a href="https://github.com/gabrielrovesti/AccessibleHub">AccessibleHub</a></h3>
+</div></details></div>
+<div class="panel" data-icon="AccessibleHub"><h3><a href="https://github.com/gabrielrovesti/AccessibleHub">AccessibleHub</a></h3>
 <p class="simple">Teaches mobile developers accessibility by example.</p>
 <details class="deeper"><summary>What the thesis behind it found</summary><div>
 <p>I compared React Native and Flutter with VoiceOver and TalkBack. By the thesis's measure, only 38% of components in React Native and 32% in Flutter were accessible without extra work. The app shows how to do that work, with components you can run and copy.</p>
 <p>TypeScript and WCAG 2.2. <a href="https://thesis.unipd.it/handle/20.500.12608/89971">Read the thesis</a></p>
-</div></details></article>
-<article><h3><a href="https://github.com/gabrielrovesti/ctrl-verify">ctrl-verify</a></h3>
+</div></details></div>
+<div class="panel" data-icon="ctrl-verify"><h3><a href="https://github.com/gabrielrovesti/ctrl-verify">ctrl-verify</a></h3>
 <p class="simple">Checks that a system never goes wrong, or shows exactly how it does.</p>
 <details class="deeper"><summary>How it finds the failure</summary><div>
 <p>It explores states in layers, each one step further from the start, and stores whole sets of them as binary decision diagrams instead of listing them. The first layer containing a bad state gives the shortest route to it, rebuilt by walking backwards.</p>
 <p>A second part generates a controller for two factory rovers that can never collide. University assignments, in Python with NuSMV, and CIF.</p>
-</div></details></article>
-<article><h3><a href="https://github.com/gabrielrovesti/spring-boot-migration-guide">spring-boot-migration-guide</a></h3>
+</div></details></div>
+<div class="panel" data-icon="spring-boot-migration-guide"><h3><a href="https://github.com/gabrielrovesti/spring-boot-migration-guide">spring-boot-migration-guide</a></h3>
 <p class="simple">What breaks between Spring Boot 2.7, 3 and 4.</p>
 <details class="deeper"><summary>Why the compiler is not enough</summary><div>
 <p>The <code>javax</code> to <code>jakarta</code> rename fails loudly. Other changes compile and then bite: trailing slashes stop matching in 3, and CSRF protection reaches API endpoints in 4. The guide separates the two kinds, and migrates one small service across three git tags so you can read each step as a diff.</p>
-</div></details></article>
-<article><h3><a href="https://github.com/gabrielrovesti/web-sentinel">web-sentinel</a></h3>
+</div></details></div>
+<div class="panel" data-icon="web-sentinel"><h3><a href="https://github.com/gabrielrovesti/web-sentinel">web-sentinel</a></h3>
 <p class="simple">Audits a web page without sending it anywhere.</p>
 <details class="deeper"><summary>What it checks</summary><div>
 <p>Nine security checks, such as mixed content and unsandboxed iframes, and fifteen for accessibility, such as contrast, labels and heading order. Each finding highlights the element at fault. It is a Chrome extension in plain JavaScript.</p>
-</div></details></article>
-<details class="deeper more"><summary>Seven smaller projects</summary><div>
+</div></details></div>
+<div class="panel" data-icon="more"><h3>Seven smaller projects</h3>
 <ul class="small">
 <li><a href="https://github.com/gabrielrovesti/TinyML-Interpreter">TinyML-Interpreter</a>: an ML interpreter in F# with Hindley-Milner type inference</li>
 <li><a href="https://github.com/gabrielrovesti/mltt-padova">mltt-padova</a>: Martin-Löf type theory, formalised in Agda</li>
@@ -129,7 +140,7 @@ done</code></pre>
 <li><a href="https://github.com/gabrielrovesti/spotify-to-ytmusic-transfer">spotify-to-ytmusic-transfer</a>: moves playlists between the two services; it matched 2,151 of 2,205 tracks</li>
 </ul>
 <p><a href="https://github.com/gabrielrovesti?tab=repositories">All repositories on GitHub</a></p>
-</div></details>
+</div>
 </div></section>
 
 <section id="accessibility" aria-labelledby="a"><h2 id="a">Accessibility</h2>

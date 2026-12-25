@@ -44,3 +44,7 @@ Edit `images.tsv` rather than the converted text, because each run rewrites it. 
 2. Replace the text in `index.html`, and the name, email and menu in `notes.html` and `_layouts/default.html`.
 3. Set your own title and address in `_config.yml`, and replace the site address in `index.html`, `notes.html` and `_layouts/default.html`.
 4. Replace my files in `_posts/`, `notes/`, `docs/`, `img/`, `audio/` and `video/` with yours.
+
+## Adding a project
+
+Projects are the `.panel` blocks in `index.html`. Copy one, give it a `data-icon` name, and draw a matching `<symbol id="i-name">` in the list of icons just above. `js/home.js` turns them into the home menu.

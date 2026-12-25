@@ -6,13 +6,15 @@
 <title>Three cities, one spritz, Gabriel Rovesti</title>
 <meta name="description" content="Mix Bologna, Ferrara and Padua in one glass, and see if you can find me.">
 <meta name="color-scheme" content="light dark">
-<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#0b1020" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f4f4f6" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#17171a" media="(prefers-color-scheme: dark)">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://gabrielrovesti.github.io/play.html">
 <meta property="og:title" content="Three cities, one spritz">
 <meta property="og:description" content="Mix Bologna, Ferrara and Padua in one glass, and see if you can find me.">
-<meta property="og:image" content="https://gabrielrovesti.github.io/img/gabriel.jpg">
+<meta property="og:image" content="https://gabrielrovesti.github.io/img/card.png">
+<meta property="og:image:alt" content="Gabriel written in braille dots. I make complex software simple (for real).">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="./img/favicon.ico">
 <link rel="preload" href="./fonts/atkinson-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="./css/styles.css">
@@ -54,9 +56,15 @@
 <div id="me" hidden><p>Born in Bologna, at home by the Po near Ferrara, then Padua for university and work. So that's what I call myself.</p>
 <p>They say I have a good voice, with a bit of each city in it. Here each city is a note, and together they make a chord.</p></div></div>
 <p class="tools"><button type="button" id="empty" hidden>Empty the glass</button> <label><input type="checkbox" id="sound" checked> Sound</label></p>
-<p id="found" class="muted"></p>
 </div>
 </div>
+<section class="octave" aria-labelledby="o">
+<h2 id="o">The singing glasses</h2>
+<p id="found">Every mix you find becomes a glass here, and every glass sings a note. Find all eight and they'll play you something.</p>
+<ul class="glasses" id="glasses"></ul>
+<p class="tools" id="extras" hidden><button type="button" id="tune" hidden>Play me something</button> <button type="button" id="again">Start over</button></p>
+</section>
+<p class="say" role="status" id="say"></p>
 </main>
 <footer class="wrap">
 <p><a href="mailto:rovestigabriel@gmail.com">rovestigabriel@gmail.com</a></p>
