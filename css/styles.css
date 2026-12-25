@@ -369,6 +369,7 @@ main>.part[id]{display:block;padding:2.5rem 0}
 .poem{position:relative;overflow:hidden;margin-top:1.25rem;padding:3rem 3.25rem 2.5rem;background:var(--card);border-radius:var(--r);box-shadow:var(--lift)}
 .poem::before{content:"";position:absolute;inset:0;background:#8574ea;opacity:.5;-webkit-mask:url(../img/halftone.svg) top right/15rem no-repeat;mask:url(../img/halftone.svg) top right/15rem no-repeat}
 .poem>*{position:relative}
+.js .poem{scroll-margin-top:5rem}
 .poem h2{outline:none;font-size:2.5rem}
 .js #poems:not(.ready) .poem~.poem,.poem[hidden],.turn[hidden]{display:none}
 .verses{margin:2rem 0 2.25rem;font-size:1.1875rem;line-height:1.85}
