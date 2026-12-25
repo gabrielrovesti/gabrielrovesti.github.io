@@ -45,7 +45,7 @@ Formazione
 Articles
 Articoli
 These dots spell "Gabriel" in braille. I used to set up braille displays for blind students.
-Questi punti scrivono "Gabriel" in braille. Ho configurato display braille per studenti ciechi.
+Questi punti scrivono "Gabriel" in braille. Ho configurato display braille per studenti non vedenti.
 I make complex software simple <span class="real">(for real)</span>.
 Rendo semplice il software complesso <span class="real">(per davvero)</span>.
 I'm Gabriel, an IT consultant at Technology Reply in Padua and application lead for three Generali systems. Before that I taught networking and the theory of computation.
@@ -244,7 +244,7 @@ Piccoli linguaggi, attacchi, dimostrazioni e un trasloco di playlist.
 All repositories on GitHub
 Tutti i repository su GitHub
 I set up screen readers and braille displays for blind students at the University of Padua, and advised its admission test committees. What I learned is public.
-Ho configurato screen reader e display braille per studenti ciechi dell'Università di Padova e ho affiancato le commissioni delle prove di ammissione. Quello che ho imparato è pubblico.
+Ho configurato screen reader e display braille per studenti non vedenti dell'Università di Padova e ho affiancato le commissioni delle prove di ammissione. Quello che ho imparato è pubblico.
 Accessible admission tests
 Prove di ammissione accessibili
 Guides, checklists and templates for university exam committees, in Italian.
