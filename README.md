@@ -49,6 +49,10 @@ Edit `images.tsv` rather than the converted text, because each run rewrites it. 
 
 Each project is an `<article class="card">` in `index.html`: a colour, a drawing, a name, one sentence, and the full text. Copy one and change those. `js/home.js` does the rest.
 
+## Adding a video
+
+Each channel in "Watch and listen" is a link in `index.html`, with its title, one sentence and length. Copy one, change those, and draw a cover. `js/watch.js` puts it on the screen.
+
 ## After changing the styles or a script
 
 Raise the number after `?v=` in `index.html`, `notes.html`, `play.html` and `_layouts/default.html`. Otherwise returning visitors may see the new page with the old styles for a few minutes.

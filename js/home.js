@@ -68,3 +68,21 @@ const seen = new IntersectionObserver(list => {
   for (const { target, isIntersecting } of list) target.classList.toggle('go', isIntersecting);
 }, { threshold: 0.6 });
 cards.forEach(card => seen.observe(card));
+
+// Notes: the bookshelf, read from the notes page so it is always up to date.
+const library = document.querySelector('.library');
+fetch(library.href).then(r => r.text()).then(text => {
+  const page = new DOMParser().parseFromString(text, 'text/html');
+  let n = 0;
+  for (const part of ['bachelor', 'master']) {
+    for (const course of page.querySelectorAll(`#${part} .course`)) {
+      course.querySelectorAll('[data-p]').forEach((pdf, i) => {
+        const spine = document.createElement('i');
+        spine.style.cssText = `--p:${pdf.dataset.p};--n:${n++}`;
+        spine.className = (i ? '' : 'tall ') + (part === 'master' ? 'second' : '');
+        library.firstElementChild.append(spine);
+      });
+    }
+  }
+  seen.observe(library);
+}).catch(() => { /* The link works without its picture. */ });

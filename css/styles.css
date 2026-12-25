@@ -73,7 +73,7 @@ dl .row{padding:.75rem 0;border-top:1px solid var(--rule)}
 @keyframes rise{from{transform:scale(.33)}}
 
 /* Projects and fun facts: grids. js/home.js opens a project; without it every card shows its full text. */
-main>section#projects,main>section#fun{display:block}
+main>section#projects,main>section#fun,main>section#media,main>section#notes{display:block}
 .grid,.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.25rem;margin-top:1.75rem}
 .card{position:relative;overflow:hidden;background:var(--card);border-radius:var(--r);box-shadow:var(--lift);transition:transform .3s cubic-bezier(.2,1.4,.4,1)}
 .card h3{padding:1.1rem 1.25rem 0;font-size:1.1875rem;line-height:1.25}
@@ -160,9 +160,42 @@ pre{background:var(--code);padding:1rem 1.15rem;border-radius:1rem;overflow-x:au
 code{font:inherit}
 figcaption{margin-top:.5rem;font-size:.95rem}
 
-#media h3:not(:first-child){margin-top:2rem}
-audio,video{display:block;width:100%;margin-top:.75rem}
-video{border-radius:1rem}
+.intro{max-width:40rem;margin-top:.5rem}
+/* Watch and listen: one screen, many channels. js/watch.js builds the screen; without it these are plain links. */
+.tv{display:grid;grid-template-columns:minmax(0,1fr) 17.5rem;align-items:center;gap:2.25rem;margin-top:1.75rem}
+.screen{position:relative;overflow:hidden;aspect-ratio:16/9;background:var(--c);border:8px solid #0c0c0e;border-radius:1.75rem;box-shadow:0 0 0 1px var(--rule),0 24px 90px -20px var(--c);transition:box-shadow .8s}
+.screen .art,.screen iframe,.screen video{display:block;width:100%;height:100%;border:0;aspect-ratio:auto}
+.screen video{background:#000}
+.on>:first-child{animation:on .45s cubic-bezier(.3,.9,.3,1)}
+@keyframes on{from{transform:scale(1.04,.012)}45%{transform:scale(1.02,.012)}}
+.start{position:absolute;right:1.1rem;bottom:1.1rem;display:flex;align-items:center;gap:.6rem;min-height:3.25rem;padding:.5rem 1.5rem .5rem 1.2rem;border:0;border-radius:2rem;background:#fff;color:#1b1b1f;font:inherit;font-weight:700;box-shadow:0 6px 20px #0005;cursor:pointer}
+.start svg{width:1.1rem;height:1.1rem;fill:currentColor}
+.start:hover{outline:3px solid #1b1b1f;outline-offset:3px}
+.screen audio{position:absolute;inset:auto 1rem 1rem;width:calc(100% - 2rem)}
+.playing .wave{cursor:pointer}
+.playing .wave rect{opacity:.4;transition:opacity .3s}
+.playing .wave .past{opacity:1;fill:#ffd34d}
+.now,.channels{position:relative}
+.now h3{font-size:1.5rem;line-height:1.2;letter-spacing:-.01em}
+.now p{margin-top:.6rem}
+.now .keys{position:static;padding:1.25rem 0 0;background:none}
+.channels{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:1.1rem;margin:2rem 0 1.25rem}
+.channels a,.channels button{display:block;width:100%;padding:0;background:none;border:0;border-radius:1rem;color:inherit;font:inherit;font-size:.9375rem;line-height:1.3;text-align:center;text-decoration:none;cursor:pointer}
+.channels .art{aspect-ratio:16/10;margin-bottom:.55rem;border-radius:1rem;box-shadow:var(--lift);transition:transform .25s cubic-bezier(.2,1.4,.4,1)}
+.channels a:hover .art,.channels button:hover .art{transform:translateY(-4px) scale(1.03)}
+.channels :focus-visible{outline:none}
+.channels :focus-visible .art{outline:3px solid var(--ink);outline-offset:3px}
+.channels [aria-current] .art{outline:4px solid var(--ring);outline-offset:3px}
+.channels [aria-current]{font-weight:700}
+.library{display:block;margin-top:1.5rem;padding:1.75rem 2rem;background:var(--card);border-radius:var(--r);box-shadow:var(--lift);color:inherit;text-decoration:none;transition:transform .3s cubic-bezier(.2,1.4,.4,1)}
+.library:hover{transform:translateY(-4px);outline:4px solid var(--ring);outline-offset:4px}
+.library b{display:block;font-size:1.25rem}
+.library .spines{height:8rem;margin-bottom:1.1rem}
+.library .spines:empty{display:none}
+.library .second{background:linear-gradient(90deg,#a99cf5,#7666dd 40%,#7666dd)}
+.library i{transform-origin:bottom}
+.go.library i{animation:grow .5s calc(var(--n)*9ms) ease-out backwards}
+@keyframes grow{from{transform:scaleY(0)}}
 
 /* Notes page */
 .notes h1{margin-top:2rem;max-width:18em}
@@ -282,6 +315,12 @@ rect.bologna{fill:#a81e2d}
  .fact{padding:1.1rem 1rem 1.2rem;font-size:.9688rem;line-height:1.5}
  .roomy{grid-column:span 2}
  .sheet .art{height:9.5rem}
+ .tv{grid-template-columns:minmax(0,1fr);gap:1.25rem}
+ .screen{border-width:5px;border-radius:1.25rem}
+ .channels{grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem .75rem}
+ .channels a,.channels button{font-size:.875rem}
+ .library{padding:1.25rem}
+ .library .spines{width:100%;height:6rem}
  .inside{padding:1.35rem 1.35rem .75rem}
  .keys{gap:.4rem;padding:.85rem 1.35rem 1rem}
  .keys button,.keys a{padding:.5rem .95rem}
