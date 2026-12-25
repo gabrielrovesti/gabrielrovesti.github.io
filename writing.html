@@ -1,0 +1,20 @@
+---
+layout: default
+title: Writing
+permalink: /writing.html
+description: Articles on things I had to understand properly, and poems on things I never will.
+---
+<div class="post">
+<h1>Writing</h1>
+<p class="lead">{{ page.description }}</p>
+<h2 id="articles">Articles</h2>
+<ul class="posts">
+{% for post in site.posts %}<li><time class="muted" datetime="{{ post.date | date: '%Y-%m-%d' }}">{{ post.date | date: '%-d %b %Y' }}</time><div><h3><a href="{{ post.url }}">{{ post.title | escape }}</a></h3><p>{{ post.description | escape }}</p></div></li>
+{% endfor %}</ul>
+<p class="muted">New ones also appear in the <a href="/feed.xml">RSS feed</a>.</p>
+<h2 id="poems">Poems</h2>
+<p>In Italian. <a href="/poesie.html">Read them one after the other</a></p>
+<ul class="posts" lang="it">
+{% assign poems = site.poesie | sort: 'date' | reverse %}{% for poem in poems %}<li><time class="muted" lang="en" datetime="{{ poem.date | date: '%Y-%m-%d' }}">{{ poem.date | date: '%-d %b %Y' }}</time><div><h3><a href="{{ poem.url }}">{{ poem.title | escape }}</a></h3><p>{{ poem.description | escape }}</p></div></li>
+{% endfor %}</ul>
+</div>

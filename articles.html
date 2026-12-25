@@ -1,15 +1,13 @@
 ---
-layout: default
-title: Articles
 permalink: /articles.html
-description: Things I had to understand properly, explained simply (for real).
 ---
-<div class="post">
-<h1>Articles</h1>
-<p class="lead">{{ page.description }}</p>
-<ul class="posts">
-{% for post in site.posts %}<li><time class="muted" datetime="{{ post.date | date: '%Y-%m-%d' }}">{{ post.date | date: '%-d %b %Y' }}</time><div><h2><a href="{{ post.url }}">{{ post.title | escape }}</a></h2><p>{{ post.description | escape }}</p></div></li>
-{% endfor %}</ul>
-<a class="aside violet" href="/poesie.html"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 40C14 20 24 8 40 8c0 16-10 26-26 26M8 40l18-18"/></svg><span><b>Not everything I write is technical</b> <span>I also write poems, in Italian.</span></span></a>
-<p class="muted">New ones also appear in the <a href="/feed.xml">RSS feed</a>.</p>
-</div>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Articles, Gabriel Rovesti</title>
+<meta http-equiv="refresh" content="0; url=/writing.html">
+<link rel="canonical" href="{{ '/writing.html' | absolute_url }}">
+</head>
+<body><p>The articles are now in <a href="/writing.html">Writing</a>.</p></body>
+</html>

@@ -10,7 +10,7 @@ Plain HTML and CSS, plus a little JavaScript for the mobile menu and the notes s
 | `it.html` | The home page in Italian. Built by `python -X utf8 tools/italian.py` from `index.html`: run it after every change there, never edit `it.html` by hand |
 | `notes.html`, `notes/` | University notes, by year and course |
 | `_posts/` | Articles, one Markdown file each |
-| `articles.html`, `_layouts/` | List of articles and the page templates |
+| `writing.html`, `_layouts/` | List of articles and poems, and the page templates |
 | `poesie.html`, `_poesie/` | My poems, one file each |
 | `js/notes.js` | Library and course search, both built from the list in `notes.html`. The colour class on each course is its subject |
 | `play.html`, `records.html` | Small games, and a record player |
@@ -22,7 +22,7 @@ Plain HTML and CSS, plus a little JavaScript for the mobile menu and the notes s
 
 1. Copy `_drafts/template.md` to `_posts/` and name it `YYYY-MM-DD-short-title.md`.
 2. Change the title and description, then write. Images go in `img/`.
-3. Commit and push. It appears on the articles page and in the RSS feed a few minutes later.
+3. Commit and push. It appears on the Writing page and in the RSS feed a few minutes later.
 
 Files in `_drafts/` are never published on the site, but they are public in this repository. A post dated in the future stays hidden until the site is built on or after that day.
 

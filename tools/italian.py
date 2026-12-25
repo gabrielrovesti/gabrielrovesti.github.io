@@ -42,8 +42,8 @@ Accessibility
 Accessibilità
 Background
 Formazione
-Articles
-Articoli
+Writing
+Scrittura
 These dots spell "Gabriel" in braille. I used to set up braille displays for blind students.
 Questi punti scrivono "Gabriel" in braille. Ho configurato display braille per studenti non vedenti.
 I make complex software simple <span class="real">(for real)</span>.

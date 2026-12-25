@@ -362,13 +362,7 @@ main>.part[id]{display:block;padding:2.5rem 0}
 .post pre .s,.post pre .s1,.post pre .s2{color:var(--link)}
 .back{padding-top:1.5rem}
 .posts li{display:grid;grid-template-columns:7rem minmax(0,1fr);gap:.25rem 1.5rem;padding:1.25rem 0;border-top:1px solid var(--rule)}
-.posts h2{font-size:1.25rem}
-
-.aside{display:flex;align-items:center;gap:1.1rem;padding:1.2rem 1.4rem;border-radius:1.25rem;background:linear-gradient(200deg,var(--a),var(--b));box-shadow:var(--lift);color:inherit;text-decoration:none;transition:transform .3s cubic-bezier(.2,1.8,.4,1)}
-.aside:hover{transform:translateY(-4px)}
-.aside svg{flex:none;width:2.25rem;fill:none;stroke:currentColor;stroke-width:3.5;stroke-linecap:round;stroke-linejoin:round}
-.aside b,.aside span span{display:block}
-.aside>span{min-width:0;overflow-wrap:anywhere}
+.posts h3{font-size:1.25rem}
 
 /* Poems. The line breaks of the text file are the line breaks of the verses. */
 .poetry{max-width:46rem;margin:0 auto;padding:2rem 0 1rem}
