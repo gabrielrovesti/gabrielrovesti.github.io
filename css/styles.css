@@ -424,6 +424,16 @@ rect.bologna{fill:#a81e2d}
 .glasses div .rim{stroke:var(--flat)}
 .say{position:absolute;left:-999rem}
 
+/* Shortcuts to the fun parts */
+.jump{display:block;grid-column:1/-1}
+.jump p{margin-bottom:.75rem;font-weight:700}
+.jump ul{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.75rem}
+.jump a{position:relative;display:flex;align-items:center;gap:.75rem;height:100%;min-height:4rem;padding:.7rem 1rem;border-radius:1.25rem;background:linear-gradient(200deg,var(--a),var(--b));box-shadow:var(--lift);color:var(--ink);font-weight:700;line-height:1.25;text-decoration:none;transition:transform .3s cubic-bezier(.2,1.8,.4,1)}
+.jump a:hover{transform:translateY(-4px)}
+.jump svg{flex:none;width:2.25rem;height:2.25rem;overflow:visible;fill:none;stroke:currentColor;stroke-width:3.500;stroke-linecap:round;stroke-linejoin:round;transition:transform .5s cubic-bezier(.2,2,.4,1)}
+.jump a:hover svg{transform:rotate(-12deg) scale(1.12)}
+.play .jump{margin-top:2rem}
+
 /* The retro corner */
 .telly{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);grid-template-rows:1fr auto auto 1fr;gap:0 3rem;margin-top:1.75rem;padding:2.25rem 3rem;background:var(--card);border-radius:2rem;box-shadow:var(--lift)}
 .telly>*+*{grid-column:2}
@@ -438,9 +448,9 @@ rect.bologna{fill:#a81e2d}
 .on.broken .pix{animation:roll .5s 3 steps(5)}
 @keyframes roll{50%{transform:translate(-8%,30%) skewX(14deg)}}
 .pix{display:block;shape-rendering:crispEdges}
-.carts{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:1rem;margin:1.75rem 0}
+.carts{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:.8rem;margin:1.75rem 0}
 .carts li{min-width:0}
-.carts button{display:flex;flex-direction:column;width:100%;height:100%;padding:.6rem .6rem .9rem;border:0;border-radius:.6rem .6rem 1.25rem 1.25rem;background:#d3d5dd;box-shadow:inset 0 -5px 0 #0002,var(--lift);color:#1b1b1f;font:inherit;font-size:.9375rem;line-height:1.25;text-align:center;cursor:pointer;overflow-wrap:anywhere;transition:transform .3s cubic-bezier(.2,1.8,.4,1)}
+.carts button{display:flex;flex-direction:column;width:100%;height:100%;padding:.6rem .6rem .9rem;border:0;border-radius:.6rem .6rem 1.25rem 1.25rem;background:#d3d5dd;box-shadow:inset 0 -5px 0 #0002,var(--lift);color:#1b1b1f;font:inherit;font-size:.875rem;line-height:1.25;text-align:center;cursor:pointer;overflow-wrap:anywhere;transition:transform .3s cubic-bezier(.2,1.8,.4,1)}
 .carts .disc{border-radius:.6rem;background:#fff}
 .carts button:hover{transform:translateY(-5px)}
 .carts [aria-pressed=true]{outline:4px solid var(--ring);outline-offset:3px}
@@ -469,7 +479,18 @@ rect.bologna{fill:#a81e2d}
 .playing .arm{transform:rotate(11deg)}
 .playing .vinyl{animation:turn 1.8s 8 linear}
 @keyframes turn{to{transform:rotate(1turn)}}
-.album.crate{grid-template-columns:repeat(4,minmax(0,1fr))}
+.album.crate{grid-template-columns:repeat(6,minmax(0,1fr));margin-bottom:1rem}
+.crate li{font-size:.875rem}
+.crate b a{color:inherit;text-decoration:none}
+.crate b a::after{content:"";position:absolute;inset:0;border-radius:.6rem}
+.moods{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.5rem}
+.moods button{min-height:2.75rem;padding:.4rem 1.1rem;border:0;border-radius:2rem;background:var(--card);box-shadow:var(--lift);color:inherit;font:inherit;cursor:pointer}
+.moods button:hover{outline:3px solid var(--ring);outline-offset:2px}
+.moods [aria-pressed=true]{background:var(--ink);color:var(--bg);font-weight:700}
+.deck.radio{margin-top:1.25rem}
+.radio .screen{display:flex;align-items:center;justify-content:center;background:linear-gradient(200deg,var(--a),var(--b));box-shadow:none}
+.big{padding:1rem;font-size:clamp(1.5rem,4vw,2.5rem);font-weight:700;line-height:1.1;text-align:center}
+.small{margin-top:1rem;font-size:.9375rem}
 .crate .face{height:auto;aspect-ratio:1}
 .album.crate .ico{width:48%;height:48%}
 .crate b button{min-height:0;padding:0;background:none;border:0;color:inherit;font:inherit;cursor:pointer}
@@ -533,6 +554,9 @@ rect.bologna{fill:#a81e2d}
  .twenty .tools button{padding:.5rem 1.05rem}
  .glasses{grid-template-columns:repeat(auto-fit,minmax(min(100%,max(3.5rem,21%)),1fr));gap:.5rem}
  .glasses li{font-size:.8125rem}
+ .jump ul{grid-template-columns:repeat(auto-fit,minmax(min(100%,max(8rem,40%)),1fr))}
+ .jump a{gap:.6rem;padding:.6rem .8rem}
+ .jump svg{width:1.9rem;height:1.9rem}
  .telly{display:block;padding:1.25rem}
  .telly [role=status]{min-height:9.5rem;margin-top:1.25rem}
  .telly .tools{margin-top:.5rem}

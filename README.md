@@ -56,7 +56,7 @@ Each channel in "Watch and listen" is a link in `index.html`, with its title, on
 
 ## Adding a game or a record
 
-A game is one line in `js/games.js`: name, year, console, colour, a sentence and a small pixel drawing. A record is one `<li>` in `records.html`, plus a groove with the same name in `js/records.js`.
+A game is one line in `js/games.js`: name, year, console, colour, a sentence and a small pixel drawing. A record is one `<li>` in `records.html`, plus a groove with the same name in `js/records.js`. The playlist songs are in `js/shuffle.js`.
 
 ## After changing the styles or a script
 

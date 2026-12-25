@@ -14,6 +14,11 @@ const grooves = {
   gaye: { bpm: 100, root: 40, k: 'x..x..x...x.....', s: '....x.......x...', h: 'x.xxx.xxx.xxx.xx', b: '0..7..9.0..4..7.', c: 'x..x......x.....', ch: [[0, M], [9, m], [2, m], [7, D]] },
   wonder: { bpm: 106, root: 47, k: 'x...x...x...x...', s: '....x.......x...', h: 'x.x.x.x.x.x.x.x.', b: '0.0.3.0.5.6.7.a.', c: 'x..x..x..x.x..x.', ch: [[0, m], [0, m], [5, D], [7, D]] },
   drake: { bpm: 96, root: 43, k: '................', s: '................', h: '................', b: '0.......7.......', c: 'a', ch: [[0, M], [5, M], [9, m], [7, D]] },
+  doors: { bpm: 124, root: 45, k: 'x...x...x...x...', s: '....x.......x..x', h: 'x.xxx.xxx.xxx.xx', b: '0.7.c.7.0.7.a.7.', c: '..x...x...x...x.', ch: [[0, m], [2, m], [0, m], [2, m]] },
+  sabbath: { bpm: 68, root: 40, k: 'x.....x.x.......', s: '....x.......x.x.', h: 'x...x...x...x...', b: '0...0...c.a.7...', c: 'x.......x.......', ch: [[0, [0, 7, 12]], [1, [0, 7, 12]], [0, [0, 7, 12]], [10, [0, 7, 12]]] },
+  radiohead: { bpm: 80, root: 41, k: 'x.........x.....', s: '....x.......x...', h: 'x.x.x.x.x.x.x.x.', b: '0.......7.......', c: 'a', ch: [[0, M], [9, m], [5, M], [5, m]] },
+  bowie: { bpm: 92, root: 47, k: 'x..x..x..x.x....', s: '..x..x..x....x..', h: 'x.xx.xx.x.xx.xx.', b: '0.....a...7.....', c: 'x..........x....', ch: [[0, m], [8, M], [0, m], [6, D]] },
+  nas: { bpm: 88, root: 46, k: 'x.x.......x.....', s: '....x.......x...', h: 'x.x.x.x.x.x.x.x.', b: '0.0.....7.a.....', c: 'a', ch: [[0, m], [8, M], [0, m], [5, m]] },
   tenco: { bpm: 84, root: 45, k: '................', s: '................', h: 'x...x.x.x...x.x.', b: '0...7...0...7...', c: 'a', ch: [[0, m], [5, m], [7, D], [0, m]] },
 };
 
@@ -48,6 +53,7 @@ function lift() {
 }
 function play(button) {
   lift();
+  dispatchEvent(new Event('needle'));
   const record = button.closest('li');
   for (const b of document.querySelectorAll('.crate button')) b.setAttribute('aria-pressed', String(b === button));
   el('deck').className = `deck ${record.className}`;
@@ -65,7 +71,7 @@ function play(button) {
   el('deck').classList.add('playing');
   timer = setTimeout(() => { if (document.activeElement === el('stop')) button.focus({ preventScroll: true }); lift(); }, length * 1000);
 }
-for (const b of document.querySelectorAll('.crate b')) {
+for (const b of document.querySelectorAll('.crate [data-record] b')) {
   const button = document.createElement('button');
   button.type = 'button';
   button.setAttribute('aria-pressed', 'false');

@@ -3,25 +3,26 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Twelve records, Gabriel Rovesti</title>
-<meta name="description" content="The twelve artists who influenced me most, one record each. Put one on.">
+<title>Seventeen records, Gabriel Rovesti</title>
+<meta name="description" content="The seventeen artists who influenced me most, one record each, and my playlist on shuffle.">
 <meta name="color-scheme" content="light dark">
 <meta name="theme-color" content="#f4f4f6" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#17171a" media="(prefers-color-scheme: dark)">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://gabrielrovesti.github.io/records.html">
-<meta property="og:title" content="Twelve records">
-<meta property="og:description" content="The twelve artists who influenced me most, one record each. Put one on.">
+<meta property="og:title" content="Seventeen records">
+<meta property="og:description" content="The seventeen artists who influenced me most, one record each, and my playlist on shuffle.">
 <meta property="og:image" content="https://gabrielrovesti.github.io/img/card.png">
 <meta property="og:image:alt" content="Gabriel written in braille dots. I make complex software simple (for real).">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="./img/favicon.ico">
 <link rel="preload" href="./fonts/atkinson-400.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="./css/styles.css?v=10">
+<link rel="stylesheet" href="./css/styles.css?v=11">
 <script>document.documentElement.classList.add('js')</script>
-<script src="./js/main.js?v=10" defer></script>
-<script src="./js/sounds.js?v=10" defer></script>
-<script src="./js/records.js?v=10" defer></script>
+<script src="./js/main.js?v=11" defer></script>
+<script src="./js/sounds.js?v=11" defer></script>
+<script src="./js/records.js?v=11" defer></script>
+<script src="./js/shuffle.js?v=11" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -35,8 +36,9 @@
 </div>
 </header>
 <main id="main" class="wrap play" tabindex="-1">
-<h1>Twelve records.</h1>
+<h1>Seventeen records.</h1>
 <p class="lead">Music is a deep passion of mine. These are the artists who influenced me most, with one record each to start from. Put one on.</p>
+<nav class="jump" aria-label="More fun"><ul><li><a class="orange" href="./play.html"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M12 8c-3 14 1 21 12 21S39 22 36 8M24 29v13M16 42h16M12 17h24"/></svg>Mix a spritz</a></li><li><a class="violet" href="./play.html#games"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="5" y="16" width="38" height="20" rx="10"/><path d="M15 22v8M11 26h8M31 24v.1M36 28v.1"/></svg>Switch on a game</a></li><li><a class="pink" href="./records.html"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="18"/><circle cx="24" cy="24" r="6"/><path d="M24 24v.1"/></svg>Put a record on</a></li><li><a class="green" href="./records.html#shuffle"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M6 14h7c10 0 12 20 22 20h7M6 34h7c4 0 6-3 8-7M27 21c2-4 4-7 8-7h7M37 8l6 6-6 6M37 28l6 6-6 6"/></svg>Shuffle my playlist</a></li></ul></nav>
 <div class="deck" id="deck">
 <svg class="turntable" viewBox="0 0 340 260" aria-hidden="true">
 <rect class="plinth" x="6" y="6" width="328" height="248" rx="26"/>
@@ -65,8 +67,26 @@
 <li class="orange" data-record="wonder"><span class="face"><svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><path d="M5 10h38v28H5zM14 24v14M24 10v28M33 24v14"/><path class="solid" d="M11 10h6v15h-6zM30 10h6v15h-6z"/></svg></span><b>Songs in the Key of Life</b><span class="who">Stevie Wonder, 1976</span><p class="about"><span>Two records weren't enough, so he added a small third one. Twenty-one songs.</span> <a href="https://www.youtube.com/results?search_query=Stevie+Wonder+Songs+in+the+Key+of+Life+album">Listen on YouTube</a></p></li>
 <li class="pink" data-record="drake"><span class="face"><svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="21" r="14"/><path d="M4 41q5-5 10 0t10 0 10 0 10 0M18 15v.1M29 19v.1M21 27v.1"/></svg></span><b>Pink Moon</b><span class="who">Nick Drake, 1972</span><p class="about"><span>Two nights, one voice, one guitar. Only the title song has a little piano.</span> <a href="https://www.youtube.com/results?search_query=Nick+Drake+Pink+Moon+album">Listen on YouTube</a></p></li>
 <li class="green" data-record="tenco"><span class="face"><svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><path d="M34 5l5 5-5 4-3 18q-1 12-12 12T8 34q1-6 6-6 4 0 4 4t4 2l6-24zM30 17l5 1M29 23l5 1"/></svg></span><b>Luigi Tenco</b><span class="who">Luigi Tenco, 1962</span><p class="about"><span>The one with "Mi sono innamorato di te". I fell in love with you, because I had nothing else to do.</span> <a href="https://www.youtube.com/results?search_query=Luigi+Tenco+Luigi+Tenco+album">Listen on YouTube</a></p></li>
+<li class="violet" data-record="doors"><span class="face"><svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><path d="M8 42V6h32v36M4 42h40M14 12h20v30H14zM29 27v2M24 12v30"/></svg></span><b>The Doors</b><span class="who">The Doors, 1967</span><p class="about"><span>The band had no bass player. On stage, Ray Manzarek played the bass part on a keyboard, with his left hand.</span> <a href="https://www.youtube.com/results?search_query=The+Doors+The+Doors+album">Listen on YouTube</a></p></li>
+<li class="red" data-record="sabbath"><span class="face"><svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><path d="M12 38c-6-12 0-28 12-28s18 16 12 28zM6 40h36M24 10V4M19 4h10M24 40v3M18 22q6-6 12 0"/></svg></span><b>Black Sabbath</b><span class="who">Black Sabbath, 1970</span><p class="about"><span>Recorded live, in about twelve hours. Heavy metal was in a hurry.</span> <a href="https://www.youtube.com/results?search_query=Black+Sabbath+Black+Sabbath+album">Listen on YouTube</a></p></li>
+<li class="blue" data-record="radiohead"><span class="face"><svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><path d="M8 6h32v28H8zM14 12h20v16H14zM18 34v8M30 34v8M12 42h24M19 17v2M29 17v2M19 24q5-3 10 0"/></svg></span><b>OK Computer</b><span class="who">Radiohead, 1997</span><p class="about"><span>One track is read out by the voice of a Mac. Screen reader users will feel at home.</span> <a href="https://www.youtube.com/results?search_query=Radiohead+OK+Computer+album">Listen on YouTube</a></p></li>
+<li class="yellow" data-record="bowie"><span class="face"><svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><path class="solid" d="M24 4l5.500 14H44L32 27l5 15-13-9-13 9 5-15L4 18h14.500z"/></svg></span><b>Blackstar</b><span class="who">David Bowie, 2016</span><p class="about"><span>It came out on his 69th birthday, two days before he died. A goodbye, on time.</span> <a href="https://www.youtube.com/results?search_query=David+Bowie+Blackstar+album">Listen on YouTube</a></p></li>
+<li class="orange" data-record="nas"><span class="face"><svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><path d="M4 42V20h10v22M14 42V8h12v34M26 42V16h10v26M36 42V26h8v16zM18 14v.1M22 14v.1M18 21v.1M22 21v.1M18 28v.1M22 28v.1M31 22v.1M31 29v.1M9 26v.1M9 33v.1"/></svg></span><b>Illmatic</b><span class="who">Nas, 1994</span><p class="about"><span>He was twenty when it came out. The cornet on one of the songs is played by his father.</span> <a href="https://www.youtube.com/results?search_query=Nas+Illmatic+album">Listen on YouTube</a></p></li>
+<li class="shiny"><span class="face"><svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><path d="M6 14h7c10 0 12 20 22 20h7M6 34h7c4 0 6-3 8-7M27 21c2-4 4-7 8-7h7M37 8l6 6-6 6M37 28l6 6-6 6"/></svg></span><b><a href="#shuffle">Everything else</a></b><span class="who">My playlist, on shuffle</span></li>
 </ul>
-<p class="end">More fun this way: <a href="./play.html">the Play page</a>.</p>
+</section>
+<section class="octave" aria-labelledby="shuffle">
+<h2 id="shuffle">Shuffle my playlist</h2>
+<p>My playlist has more than 3,000 songs, from Zucchero to the Castlevania soundtrack. Sixty of them are in here. <a href="https://www.youtube.com/playlist?list=PLzNXlWVQnYyA5oOO_3Q9y4NHIJp5ozta7">See the whole playlist on YouTube</a>.</p>
+<div class="moods" id="moods" role="group" aria-label="Mood"></div>
+<div class="deck radio" id="radio">
+<div class="screen green" id="reel"></div>
+<div>
+<div role="status"><p id="s-title" class="engine">What's next?</p><p id="s-artist" class="muted">Nobody knows. That's the point.</p></div>
+<p class="tools"><button type="button" id="next">Shuffle</button></p>
+<p class="muted small">Nothing loads from YouTube until you choose something.</p>
+</div>
+</div>
 </section>
 </main>
 <footer class="wrap">
