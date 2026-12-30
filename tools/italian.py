@@ -453,50 +453,42 @@ Shuffle my playlist
 Mescola la mia playlist
 Games
 Giochi
-I love retro games and emulators. The modern side of the shelf is a Switch Lite and, somehow, a Switch 2.
-Amo i giochi retro e gli emulatori. Il lato moderno dello scaffale è una Switch Lite e, chissà come, una Switch 2.
+Mostly retro, on emulators. Also a Switch Lite and, somehow, a Switch 2.
+Soprattutto retro, su emulatore. Più una Switch Lite e, chissà come, una Switch 2.
 All-time favourites
 I preferiti di sempre
-, the
-, la trilogia di
-trilogy,
-,
-and
-e
-1 and 2, and
-1 e 2, e
+. The rest are on the shelf.
+. Gli altri sono sullo scaffale.
 Switch one on
 Accendine uno
-I started one as a kid. In 2015 I was already wondering what I would create "when I'm a programmer". This, apparently.
-Ne ho aperto uno da ragazzino. Nel 2015 mi chiedevo già cosa avrei creato "quando sarò un programmatore". Questo, a quanto pare.
+In 2015, on my blog, I wondered what I would create "when I'm a programmer". This, apparently.
+Nel 2015, sul mio blog, mi chiedevo cosa avrei creato "quando sarò un programmatore". Questo, a quanto pare.
 Poetry
 Poesia
 Exams
 Esami
-I passed 12 of my master's 13 exams in the first year, and never failed one. That's how I came 39th in the Top 100 STEM students.
-Ho dato 12 dei 13 esami della magistrale nel primo anno, senza mai essere bocciato. Così sono arrivato 39° tra i Top 100 studenti STEM.
-For years I published my poems on Instagram, each paired with a piece of music. Now they have a page of their own.
-Per anni ho pubblicato le mie poesie su Instagram, ognuna abbinata a un brano musicale. Ora hanno una pagina tutta loro.
+12 of my master's 13 exams in the first year, none failed. That's how I came 39th in the Top 100 STEM students.
+12 dei 13 esami della magistrale nel primo anno, nessuna bocciatura. Così sono arrivato 39° tra i Top 100 studenti STEM.
+Years of poems on Instagram, each paired with music. Now they have their own page.
+Anni di poesie su Instagram, ognuna con la sua musica. Ora hanno una pagina tutta loro.
 Read my poems
 Leggi le mie poesie
 Poems
 Poesie, in italiano
-Nine years of Shotokan, up to brown belt, with a few competition wins.
-Nove anni di Shotokan, fino alla cintura marrone, con qualche gara vinta.
+Nine years of Shotokan, a brown belt and a few competition wins.
+Nove anni di Shotokan, cintura marrone e qualche gara vinta.
 I write and translate articles, from small Italian towns to
 Scrivo e traduco voci, dai piccoli paesi italiani al
 Rice's theorem
 teorema di Rice
-, the reason tools like fixpoint can only approximate.
-, il motivo per cui strumenti come fixpoint possono solo approssimare.
 Music
 Musica
-Main influences: Michael Jackson, Sade, James Brown, Zucchero, MF DOOM, Fleetwood Mac and Stevie Nicks, Bill Withers, Marvin Gaye, Stevie Wonder, The Doors, Black Sabbath, David Bowie, Radiohead, Nas, Nick Drake and Luigi Tenco.
-Le influenze principali: Michael Jackson, Sade, James Brown, Zucchero, MF DOOM, Fleetwood Mac e Stevie Nicks, Bill Withers, Marvin Gaye, Stevie Wonder, The Doors, Black Sabbath, David Bowie, Radiohead, Nas, Nick Drake e Luigi Tenco.
+Michael Jackson, Sade, James Brown, Zucchero, MF DOOM, Fleetwood Mac, Radiohead and Luigi Tenco, to name a few.
+Michael Jackson, Sade, James Brown, Zucchero, MF DOOM, Fleetwood Mac, Radiohead e Luigi Tenco, per dirne alcuni.
 Home
 Casa
-Born in Bologna, then Serravalle, by the Po near Ferrara, then Padua. I support SPAL, and I call myself
-Nato a Bologna, poi Serravalle, sul Po vicino a Ferrara, poi Padova. Tifo SPAL e mi definisco
+Bologna, then Serravalle, by the Po near Ferrara, then Padua. SPAL supporter and
+Bologna, poi Serravalle, sul Po vicino a Ferrara, poi Padova. Tifoso della SPAL e
 : mixed seafood, hybrid engine.
 .
 Mix the three cities
