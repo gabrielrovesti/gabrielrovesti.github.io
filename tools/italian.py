@@ -287,8 +287,26 @@ US Department of Homeland Security. Certificate due in January
 Sicurezza Interna USA. Certificato in arrivo a gennaio
 Short courses
 Corsi brevi
-MCP, Kubernetes, NSE 1 and 2, networking and ethical hacking
-MCP, Kubernetes, NSE 1 e 2, reti ed ethical hacking
+Flink, Kubernetes, security, UX, MATLAB and MCP
+Flink, Kubernetes, sicurezza, UX, MATLAB e MCP
+See the short courses
+Vedi i corsi brevi
+Data
+Dati
+Stream processing with Apache Flink and Flink SQL (Ververica), index design (MongoDB)
+Stream processing con Apache Flink e Flink SQL (Ververica), progettazione degli indici (MongoDB)
+Cloud
+Cloud
+Kubernetes monitoring (Datadog), networking with Cilium (Linux Foundation)
+Monitoraggio di Kubernetes (Datadog), reti con Cilium (Linux Foundation)
+Security and networks
+Sicurezza e reti
+NSE 1 and 2, next generation firewalls, cybersecurity and cloud fundamentals (Fortinet), Ethical Hacker, Introduction to Cybersecurity, Networking Basics (Cisco)
+NSE 1 e 2, firewall di nuova generazione, fondamenti di cybersecurity e cloud (Fortinet), Ethical Hacker, Introduction to Cybersecurity, Networking Basics (Cisco)
+Design and maths
+Design e matematica
+User Experience Design Fundamentals (IBM SkillsBuild), MATLAB Onramp (MathWorks, summer 2023)
+User Experience Design Fundamentals (IBM SkillsBuild), MATLAB Onramp (MathWorks, estate 2023)
 Missing.
 Mi manca.
 Studying for it

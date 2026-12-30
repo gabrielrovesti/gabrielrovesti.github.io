@@ -256,6 +256,10 @@ a.fact:hover{outline:4px solid var(--ring);outline-offset:4px}
 .deeper summary::before{content:"+";display:inline-block;width:1.1rem;font-weight:700}
 .deeper[open] summary::before{content:"\2212"}
 .deeper summary:hover{text-decoration:underline}
+.courses{margin:-1.5rem 0 3rem}
+.courses dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,20rem),1fr));gap:1.25rem 2.5rem;margin:.75rem 0 0}
+.courses dt{color:inherit;font-weight:700}
+.courses dd{margin:0}
 .deeper>div{margin-top:.35rem;padding:1.25rem 1.4rem;background:var(--code);border-radius:1rem}
 
 figure{margin:1rem 0 .75rem}
