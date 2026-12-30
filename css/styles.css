@@ -260,6 +260,7 @@ a.fact:hover{outline:4px solid var(--ring);outline-offset:4px}
 .courses dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,20rem),1fr));gap:1.25rem 2.5rem;margin:.75rem 0 0}
 .courses dt{color:inherit;font-weight:700}
 .courses dd{margin:0}
+.courses p{margin-top:1.25rem}
 .deeper>div{margin-top:.35rem;padding:1.25rem 1.4rem;background:var(--code);border-radius:1rem}
 
 figure{margin:1rem 0 .75rem}

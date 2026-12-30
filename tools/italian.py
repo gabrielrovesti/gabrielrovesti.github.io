@@ -313,8 +313,16 @@ Studying for it
 Sto studiando
 Claude Certified Developer, Professional
 Claude Certified Developer, Professional
-Anthropic. Certificate due in January
-Anthropic. Certificato in arrivo a gennaio
+Anthropic.
+Anthropic.
+See the badge
+Vedi il badge
+See the badge: Claude Certified Developer, Professional
+Vedi il badge: Claude Certified Developer, Professional
+See the badge: Claude Code Partner Badge
+Vedi il badge: Claude Code Partner Badge
+Most of these badges are on Credly
+Quasi tutti questi badge sono su Credly
 Studying for Claude Architect
 Sto studiando per Claude Architect
 Languages I speak
