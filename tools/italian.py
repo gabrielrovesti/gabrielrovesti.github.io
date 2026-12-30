@@ -255,8 +255,8 @@ Thesis sources
 Sorgenti della tesi
 The full React Native and Flutter comparison.
 Il confronto completo tra React Native e Flutter, in inglese.
-Degrees, certificates and awards. The shiny ones are awards, and I'm studying for the last two.
-Titoli, certificazioni e premi. Quelli lucidi sono premi, e per gli ultimi due sto studiando.
+Degrees, certificates and awards. The shiny ones are awards, and I'm studying for the last one.
+Titoli, certificazioni e premi. Quelli lucidi sono premi, e per l'ultima sto studiando.
 M.Sc. in Computer Science
 Laurea magistrale in Informatica
 B.Sc. in Computer Science
@@ -281,10 +281,10 @@ Università di Padova, 2024/25
 2023, con
 , a comic shop
 , una fumetteria
-Trusted Tester training
-Formazione Trusted Tester
-US Department of Homeland Security
-Dipartimento della Sicurezza Interna USA
+Trusted Tester, Section 508
+Trusted Tester, Section 508
+US Department of Homeland Security. Certificate due in January
+Sicurezza Interna USA. Certificato in arrivo a gennaio
 Short courses
 Corsi brevi
 MCP, Kubernetes, NSE 1 and 2, networking and ethical hacking
@@ -293,8 +293,10 @@ Missing.
 Mi manca.
 Studying for it
 Sto studiando
-Studying for Claude Developer
-Sto studiando per Claude Developer
+Claude Certified Developer, Professional
+Claude Certified Developer, Professional
+Anthropic. Certificate due in January
+Anthropic. Certificato in arrivo a gennaio
 Studying for Claude Architect
 Sto studiando per Claude Architect
 Languages I speak

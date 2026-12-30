@@ -3,7 +3,7 @@ title: How to prepare for the Claude Professional exams
 description: The Developer and Architect exams test judgement more than memory. Here is what they cover and how to study for them.
 ---
 
-I'm preparing for Anthropic's two Professional certifications: **Developer (CCDV-P)** and **Architect (CCAR-P)**. This is the short guide I would give a colleague starting today.
+Anthropic has two Professional certifications: **Developer (CCDV-P)**, which I've done, and **Architect (CCAR-P)**, which I'm preparing for. This is the short guide I would give a colleague starting today.
 
 ## First, check that you can register
 
