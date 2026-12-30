@@ -273,7 +273,7 @@ Polo Tecnico di Adria, 2020
 39°
 Top 100 STEM students
 Top 100 studenti STEM
-2024/25
+University of Padua, 2024/25
 Università di Padova, 2024/25
 2nd
 2°
@@ -471,7 +471,11 @@ I started one as a kid. In 2015 I was already wondering what I would create "whe
 Ne ho aperto uno da ragazzino. Nel 2015 mi chiedevo già cosa avrei creato "quando sarò un programmatore". Questo, a quanto pare.
 Poetry
 Poesia
-For years I published my poems on Instagram, each paired with a piece of music. Now they are getting a page of their own.
+Exams
+Esami
+I passed 12 of my master's 13 exams in the first year, and never failed one. That's how I came 39th in the Top 100 STEM students.
+Ho dato 12 dei 13 esami della magistrale nel primo anno, senza mai essere bocciato. Così sono arrivato 39° tra i Top 100 studenti STEM.
+For years I published my poems on Instagram, each paired with a piece of music. Now they have a page of their own.
 Per anni ho pubblicato le mie poesie su Instagram, ognuna abbinata a un brano musicale. Ora hanno una pagina tutta loro.
 Read my poems
 Leggi le mie poesie
