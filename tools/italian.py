@@ -313,10 +313,10 @@ Security and networks
 Sicurezza e reti
 NSE 1 and 2, next generation firewalls, cybersecurity and cloud fundamentals (Fortinet), Ethical Hacker, Introduction to Cybersecurity, Networking Basics (Cisco)
 NSE 1 e 2, firewall di nuova generazione, fondamenti di cybersecurity e cloud (Fortinet), Ethical Hacker, Introduction to Cybersecurity, Networking Basics (Cisco)
-Design and maths
-Design e matematica
-User Experience Design Fundamentals (IBM SkillsBuild), MATLAB Onramp (MathWorks, summer 2023)
-User Experience Design Fundamentals (IBM SkillsBuild), MATLAB Onramp (MathWorks, estate 2023)
+Design, maths and marketing
+Design, matematica e marketing
+User Experience Design Fundamentals (IBM SkillsBuild), MATLAB Onramp (MathWorks, summer 2023), digital marketing and Google Ads (Google) and HubSpot Academy, all in summer 2020
+User Experience Design Fundamentals (IBM SkillsBuild), MATLAB Onramp (MathWorks, estate 2023), marketing digitale e Google Ads (Google) e HubSpot Academy, tutti nell'estate 2020
 Missing.
 Mi manca.
 Studying for it
