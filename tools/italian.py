@@ -287,8 +287,12 @@ US Department of Homeland Security. Certificate due in January
 Sicurezza Interna USA. Certificato in arrivo a gennaio
 Short courses
 Corsi brevi
-Flink, Kubernetes, security, UX, MATLAB and MCP
-Flink, Kubernetes, sicurezza, UX, MATLAB e MCP
+AI agents, MCP, Flink, Kubernetes, security and UX
+Agenti IA, MCP, Flink, Kubernetes, sicurezza e UX
+AI agents
+Agenti IA
+LangChain, LangGraph, deep agents, LangSmith, agent observability and evaluation (LangChain Academy)
+LangChain, LangGraph, deep agents, LangSmith, osservabilità e valutazione degli agenti (LangChain Academy)
 See the short courses
 Vedi i corsi brevi
 Data
