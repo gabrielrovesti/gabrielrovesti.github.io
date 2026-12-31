@@ -161,7 +161,8 @@ dl .row{padding:.75rem 0;border-top:1px solid var(--rule)}
 .quotes figcaption span{color:var(--muted)}
 .bubbles i{display:block;font-size:1.375rem;font-style:normal;font-weight:700}
 .bubbles li:nth-child(1) i{font-size:2.4rem}.bubbles li:nth-child(2) i{font-size:2rem}.bubbles li:nth-child(3) i{font-size:1.65rem}
-.more-certs{margin-top:2.25rem}
+.bubbles+.intro{margin-top:2.25rem}
+.more-certs{margin-top:1.25rem}
 
 @media (prefers-color-scheme:dark){
  .comic,.bubbles,.quotes{--line:#f3f3f6;--text:#fff}

@@ -287,22 +287,28 @@ US Department of Homeland Security. Certificate due in January
 Sicurezza Interna USA. Certificato in arrivo a gennaio
 Short courses
 Corsi brevi
-AI agents, MCP, Flink, Kubernetes, security and UX
-Agenti IA, MCP, Flink, Kubernetes, sicurezza e UX
-AI agents
-Agenti IA
-LangChain, LangGraph, deep agents, LangSmith, agent observability and evaluation (LangChain Academy)
-LangChain, LangGraph, deep agents, LangSmith, osservabilità e valutazione degli agenti (LangChain Academy)
+AI agents, FastAPI, Flink, Kubernetes, security and UX
+Agenti IA, FastAPI, Flink, Kubernetes, sicurezza e UX
+AI
+IA
+Claude and MCP (Anthropic Academy), LangChain, LangGraph, deep agents, LangSmith, agent observability and evaluation (LangChain Academy), Building with AI (Saylor University), Artificial Intelligence A-Z and GitHub Copilot (Udemy)
+Claude e MCP (Anthropic Academy), LangChain, LangGraph, deep agents, LangSmith, osservabilità e valutazione degli agenti (LangChain Academy), Building with AI (Saylor University), Artificial Intelligence A-Z e GitHub Copilot (Udemy)
+Programming
+Programmazione
+FastAPI (Udemy), Bitcoin for Developers (Saylor University)
+FastAPI (Udemy), Bitcoin for Developers (Saylor University)
+Data and cloud
+Dati e cloud
+Stream processing with Apache Flink and Flink SQL (Ververica), index design (MongoDB), Kubernetes monitoring (Datadog), networking with Cilium (Linux Foundation)
+Stream processing con Apache Flink e Flink SQL (Ververica), progettazione degli indici (MongoDB), monitoraggio di Kubernetes (Datadog), reti con Cilium (Linux Foundation)
+Accessibility and inclusion
+Accessibilità e inclusione
+Accessible public transport in Europe (AccessibleEU), equity and inclusion (University of Padua)
+Trasporto pubblico accessibile in Europa (AccessibleEU), equità e inclusione (Università di Padova)
+I have always loved English: Trinity in middle school, B2 First from Cambridge in 2019, IELTS in 2026. It was also the first subject I ever taught.
+L'inglese mi è sempre piaciuto: Trinity alle medie, B2 First di Cambridge nel 2019, IELTS nel 2026. È stata anche la prima materia che ho insegnato.
 See the short courses
 Vedi i corsi brevi
-Data
-Dati
-Stream processing with Apache Flink and Flink SQL (Ververica), index design (MongoDB)
-Stream processing con Apache Flink e Flink SQL (Ververica), progettazione degli indici (MongoDB)
-Cloud
-Cloud
-Kubernetes monitoring (Datadog), networking with Cilium (Linux Foundation)
-Monitoraggio di Kubernetes (Datadog), reti con Cilium (Linux Foundation)
 Security and networks
 Sicurezza e reti
 NSE 1 and 2, next generation firewalls, cybersecurity and cloud fundamentals (Fortinet), Ethical Hacker, Introduction to Cybersecurity, Networking Basics (Cisco)
@@ -325,8 +331,8 @@ See the badge: Claude Certified Developer, Professional
 Vedi il badge: Claude Certified Developer, Professional
 See the badge: Claude Code Partner Badge
 Vedi il badge: Claude Code Partner Badge
-Most of these badges are on Credly
-Quasi tutti questi badge sono su Credly
+See my badges on Credly
+Vedi i miei badge su Credly
 Studying for Claude Architect
 Sto studiando per Claude Architect
 Languages I speak
