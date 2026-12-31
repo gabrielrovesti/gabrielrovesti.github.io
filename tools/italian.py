@@ -12,7 +12,7 @@ import sys
 from html.parser import HTMLParser
 
 # Names and code that stay the same in both languages.
-SAME = """Writing|Michael A.|Stefano I.|Angela G.|CV (PDF)|Menu|Wikipedia|YouTube|light dark|width=device-width, initial-scale=1|Gabriel Rovesti|EN|IT|EN, English|IT, Italiano|Email|GitHub|LinkedIn|Play|g|a|b|r|i|e|l|Technology Reply|10|2.7|3|4|2023|350+
+SAME = """Groovy|OAuth|Writing|Michael A.|Stefano I.|Angela G.|CV (PDF)|Menu|Wikipedia|YouTube|light dark|width=device-width, initial-scale=1|Gabriel Rovesti|EN|IT|EN, English|IT, Italiano|Email|GitHub|LinkedIn|Play|g|a|b|r|i|e|l|Technology Reply|10|2.7|3|4|2023|350+
 fixpoint|AccessibleHub|ctrl-verify|spring-boot-migration-guide|web-sentinel|TinyML-Interpreter|mltt-padova|mini-compiler|weepingcan|modpwn|mini_astarte|spotify-to-ytmusic-transfer
 javax|jakarta|VerifiedMovies|Pop Tech|Accattivante Accessibile|104/110|98/110|100/100|Neo4j Certified Professional|Neo4j|MongoDB Java Developer Path|MongoDB
 Introduction to Kubernetes|Linux Foundation|Reactive Architecture|Lightbend|Accessible Technology Design|AccessibleEU|Claude Code Partner Badge|Anthropic|Claude Developer|Claude Architect|?
@@ -315,8 +315,6 @@ Call-centre commissions
 Provvigioni dei call center
 I develop new features.
 Sviluppo nuove funzionalità.
-Application lead of three Generali systems, in Java and Spring Boot.
-Referente applicativo di tre sistemi Generali, in Java e Spring Boot.
 AccessibleHub is my master's thesis, and it took months. The others are university work and weekend experiments, often built with AI models. I like trying things early: blockchain for my bachelor's thesis, AI models since they first came out. That is the fun of computer science.
 AccessibleHub è la mia tesi magistrale e ha richiesto mesi. Gli altri sono lavori universitari ed esperimenti del fine settimana, spesso fatti con modelli di IA. Mi piace provare presto le cose nuove: la blockchain per la tesi triennale, i modelli di IA da quando sono usciti. È il bello dell'informatica.
 I'm Gabriel, an IT consultant at Technology Reply in Padua. I have worked with a bit of everything, and I go deepest in Java, Spring Boot and AI. I lead three Generali systems, from the code to the infrastructure. Before that I taught networking and the theory of computation.
@@ -325,16 +323,12 @@ Java 8 to 21, Spring Boot 2 to 4. I lead three systems for Generali.
 Da Java 8 a 21, da Spring Boot 2 a 4. Sono referente di tre sistemi per Generali.
 Java and Spring Boot, old and new
 Java e Spring Boot, vecchi e nuovi
-I started on Spring Boot 2 and have migrated code from Java 8 to 17 and 21. My knowledge goes up to Spring Boot 4, the latest.
-Sono partito da Spring Boot 2 e ho migrato codice da Java 8 a 17 e 21. Arrivo fino a Spring Boot 4, il più recente.
 Documentation and AI
 Documentazione e IA
 My own initiative: the full documentation for these systems, and AI agents that help maintain them. I also build generative AI prototypes for claims assessment and Jira.
 Una mia iniziativa: tutta la documentazione di questi sistemi e agenti IA che aiutano a mantenerli. Creo anche prototipi di IA generativa per le perizie assicurative e per Jira.
 Safe and on call
 Sicurezza e reperibilità
-Tests, CVE fixes and DORA, the EU rules on digital resilience in finance. Second and third level support.
-Test, correzione di CVE e DORA, le regole europee sulla resilienza digitale nella finanza. Supporto di secondo e terzo livello.
 Early on AI
 IA, da subito
 I have used ChatGPT since it launched and Claude since version 3, in 2024. Now I am certified on it.
@@ -343,6 +337,20 @@ Words
 Parole
 In 2015 I wondered on my blog what I would create "when I'm a programmer". Then came years of poems, each paired with music.
 Nel 2015 mi chiedevo sul mio blog cosa avrei creato "quando sarò programmatore". Poi sono arrivati anni di poesie, ognuna abbinata a una musica.
+Application lead of three Generali systems, for their whole life cycle.
+Referente applicativo di tre sistemi Generali, in tutto il loro ciclo di vita.
+I started on Spring Boot 2 and now work up to Spring Boot 4, the latest. I have also migrated code from Java 8 to 17 and 21.
+Sono partito da Spring Boot 2 e oggi lavoro fino a Spring Boot 4, il più recente. Ho anche migrato codice da Java 8 a 17 e 21.
+CVE fixes, OAuth and DORA, the EU rules on digital resilience in finance. Incidents and on-call support, at second and third level.
+Correzione di CVE, OAuth e DORA, le regole europee sulla resilienza digitale nella finanza. Incident e reperibilità, di secondo e terzo livello.
+New technologies
+Nuove tecnologie
+I assess them and study how to move from one to another, including from one CMS to another. I learn what is missing on my own, with AI and the documentation.
+Le valuto e studio come passare da una all'altra, anche da un CMS a un altro. Quello che non so lo imparo da solo, con l'IA e la documentazione.
+Pipelines and containers
+Pipeline e container
+Jenkins pipelines in Groovy, Docker, proxies and networks.
+Pipeline Jenkins in Groovy, Docker, proxy e reti.
 Languages I speak
 Lingue che parlo
 Italian
