@@ -313,8 +313,8 @@ I look after it by myself. That included moving it from Docker Swarm to Kubernet
 Lo curo da solo. Ho anche portato tutto da Docker Swarm a Kubernetes, proxy e DNS compresi.
 Call-centre commissions
 Provvigioni dei call center
-I develop new features.
-Sviluppo nuove funzionalità.
+I build new features, write the documentation and handle maintenance, through its whole life cycle.
+Sviluppo nuove funzionalità, scrivo la documentazione e seguo la manutenzione, in tutto il ciclo di vita.
 AccessibleHub is my master's thesis, and it took months. The others are university work and weekend experiments, often built with AI models. I like trying things early: blockchain for my bachelor's thesis, AI models since they first came out. That is the fun of computer science.
 AccessibleHub è la mia tesi magistrale e ha richiesto mesi. Gli altri sono lavori universitari ed esperimenti del fine settimana, spesso fatti con modelli di IA. Mi piace provare presto le cose nuove: la blockchain per la tesi triennale, i modelli di IA da quando sono usciti. È il bello dell'informatica.
 I'm Gabriel, an IT consultant at Technology Reply in Padua. I have worked with a bit of everything, and I go deepest in Java, Spring Boot and AI. I lead three Generali systems, from the code to the infrastructure. Before that I taught networking and the theory of computation.
