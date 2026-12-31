@@ -8,6 +8,7 @@ Plain HTML and CSS, plus a little JavaScript for the mobile menu and the notes s
 | :--- | :--- |
 | `index.html` | Work, projects, background |
 | `it.html` | The home page in Italian. Built by `python -X utf8 tools/italian.py` from `index.html`: run it after every change there, never edit `it.html` by hand |
+| `teaching.html`, `js/teaching.js` | My teaching: every lesson as a dot, the path, common questions |
 | `notes.html`, `notes/` | University notes, by year and course |
 | `_posts/` | Articles, one Markdown file each |
 | `writing.html`, `_layouts/` | List of articles and poems, and the page templates |
@@ -71,4 +72,4 @@ A game is one line in `js/games.js`: name, year, console, colour, a sentence and
 
 ## After changing the styles or a script
 
-Raise the number after `?v=` in `index.html`, `notes.html`, `play.html`, `records.html`, `poetries.html` and `_layouts/default.html`. Otherwise returning visitors may see the new page with the old styles for a few minutes.
+Raise the number after `?v=` in `index.html`, `notes.html`, `play.html`, `records.html`, `poetries.html`, `teaching.html` and `_layouts/default.html`. Otherwise returning visitors may see the new page with the old styles for a few minutes.

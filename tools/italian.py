@@ -12,7 +12,7 @@ import sys
 from html.parser import HTMLParser
 
 # Names and code that stay the same in both languages.
-SAME = """Groovy|OAuth|Writing|Michael A.|Stefano I.|Angela G.|CV (PDF)|Menu|Wikipedia|YouTube|light dark|width=device-width, initial-scale=1|Gabriel Rovesti|EN|IT|EN, English|IT, Italiano|Email|GitHub|LinkedIn|Play|g|a|b|r|i|e|l|Technology Reply|10|2.7|3|4|2023|350+
+SAME = """Groovy|OAuth|Writing|Michael A.|Stefano I.|Angela G.|CV (PDF)|Menu|Wikipedia|YouTube|light dark|width=device-width, initial-scale=1|Gabriel Rovesti|EN|IT|EN, English|IT, Italiano|Email|GitHub|LinkedIn|Play|g|a|b|r|i|e|l|Technology Reply|11|2.7|3|4|2023|350+
 fixpoint|AccessibleHub|ctrl-verify|spring-boot-migration-guide|web-sentinel|TinyML-Interpreter|mltt-padova|mini-compiler|weepingcan|modpwn|mini_astarte|spotify-to-ytmusic-transfer
 javax|jakarta|VerifiedMovies|Pop Tech|Accattivante Accessibile|104/110|98/110|100/100|Neo4j Certified Professional|Neo4j|MongoDB Java Developer Path|MongoDB
 Introduction to Kubernetes|Linux Foundation|Reactive Architecture|Lightbend|Accessible Technology Design|AccessibleEU|Claude Code Partner Badge|Anthropic|Claude Developer|Claude Architect|?
@@ -74,8 +74,8 @@ WCAG 2.2, screen readers and a thesis on mobile apps.
 WCAG 2.2, screen reader e una tesi sulle app mobili.
 Explain it clearly
 Spiegarlo con chiarezza
-Ten years of lessons, from middle school to university.
-Dieci anni di lezioni, dalle medie all'università.
+Eleven years of lessons, from middle school to university.
+Undici anni di lezioni, dalle medie all'università.
 Sep 2025 to now
 Da set 2025 a oggi
 IT Consultant, Technology Reply
@@ -461,6 +461,10 @@ The YouTube videos have automatic captions. The radio interview and the news rep
 I video su YouTube hanno i sottotitoli automatici. L'intervista e il servizio del TG non li hanno ancora.
 Notes
 Appunti
+Teaching
+Lezioni
+All my teaching
+Tutte le mie lezioni
 7,310 pages, 90 PDFs, two degrees
 7.310 pagine, 90 PDF, due lauree
 All my university notes, free for students. Browse by year and course.
