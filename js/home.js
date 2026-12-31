@@ -92,3 +92,14 @@ fetch(library.href).then(r => r.text()).then(text => {
   }
   seen.observe(library);
 }).catch(() => { /* The link works without its picture. */ });
+
+// Teaching: the wall of lessons, read from the teaching page. Without it the card shows only its text.
+const slate = document.querySelector('.slate');
+fetch(slate.href).then(r => r.text()).then(text => {
+  const svg = new DOMParser().parseFromString(text, 'text/html').querySelector('.wall svg');
+  svg.querySelectorAll('text, rect').forEach(el => el.remove());
+  svg.removeAttribute('role');
+  svg.removeAttribute('aria-label');
+  slate.firstElementChild.append(svg);
+  once.observe(slate);
+}).catch(() => {});

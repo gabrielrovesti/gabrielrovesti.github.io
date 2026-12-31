@@ -463,6 +463,10 @@ Notes
 Appunti
 Teaching
 Lezioni
+649 lessons, 44 tutorials, eleven years
+649 lezioni, 44 tutorati, undici anni
+Every dot is a lesson I gave. See the blackboard, and the questions that always come back.
+Ogni punto è una lezione che ho fatto. Guarda la lavagna e le domande che tornano sempre.
 On this page
 In questa pagina
 All my teaching
