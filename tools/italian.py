@@ -70,8 +70,8 @@ Java and Spring Boot. I lead three systems for Generali.
 Java e Spring Boot. Sono referente di tre sistemi per Generali.
 Move it to the cloud
 Portarlo sul cloud
-From Docker Swarm to Kubernetes, with Jenkins and AWS.
-Da Docker Swarm a Kubernetes, con Jenkins e AWS.
+I moved an insurance portal to Kubernetes on my own.
+Ho portato da solo un portale assicurativo su Kubernetes.
 Make it accessible
 Renderlo accessibile
 WCAG 2.2, screen readers and a thesis on mobile apps.
@@ -92,8 +92,8 @@ Employee management, a policy portal for insurance groups, and call-centre commi
 Gestione del personale, portale polizze per gruppi assicurativi e provvigioni dei call center.
 Docker Swarm to Kubernetes
 Da Docker Swarm a Kubernetes
-Leading the move.
-Guido la migrazione.
+Leading the move. So far I have taken an insurance portal across on my own, proxies and DNS included.
+Guido il passaggio. Finora ho migrato da solo un portale assicurativo, proxy e DNS compresi.
 Safe and tested
 Sicuro e testato
 Test coverage, CVE fixes and DORA, the EU rules on digital resilience in finance.
@@ -285,30 +285,26 @@ Trusted Tester, Section 508
 Trusted Tester, Section 508
 US Department of Homeland Security. Certificate due in January
 Sicurezza Interna USA. Certificato in arrivo a gennaio
-Short courses
-Corsi brevi
-AI agents, FastAPI, Flink, Kubernetes, security and UX
-Agenti IA, FastAPI, Flink, Kubernetes, sicurezza e UX
 AI
 IA
-Claude and MCP (Anthropic Academy), LangChain, LangGraph, deep agents, LangSmith, agent observability and evaluation (LangChain Academy), Building with AI (Saylor University), Artificial Intelligence A-Z and GitHub Copilot (Udemy)
-Claude e MCP (Anthropic Academy), LangChain, LangGraph, deep agents, LangSmith, osservabilità e valutazione degli agenti (LangChain Academy), Building with AI (Saylor University), Artificial Intelligence A-Z e GitHub Copilot (Udemy)
+Claude, MCP and the Claude Code Partner Badge (Anthropic), LangChain, LangGraph, deep agents, LangSmith, agent observability and evaluation (LangChain Academy), Building with AI (Saylor University), Artificial Intelligence A-Z and GitHub Copilot (Udemy)
+Claude, MCP e il Claude Code Partner Badge (Anthropic), LangChain, LangGraph, deep agents, LangSmith, osservabilità e valutazione degli agenti (LangChain Academy), Building with AI (Saylor University), Artificial Intelligence A-Z e GitHub Copilot (Udemy)
 Programming
 Programmazione
-FastAPI (Udemy), Bitcoin for Developers (Saylor University)
-FastAPI (Udemy), Bitcoin for Developers (Saylor University)
+Reactive Architecture (Lightbend), FastAPI (Udemy), Bitcoin for Developers (Saylor University)
+Reactive Architecture (Lightbend), FastAPI (Udemy), Bitcoin for Developers (Saylor University)
 Data and cloud
 Dati e cloud
-Stream processing with Apache Flink and Flink SQL (Ververica), index design (MongoDB), Kubernetes monitoring (Datadog), networking with Cilium (Linux Foundation)
-Stream processing con Apache Flink e Flink SQL (Ververica), progettazione degli indici (MongoDB), monitoraggio di Kubernetes (Datadog), reti con Cilium (Linux Foundation)
+Stream processing with Apache Flink and Flink SQL (Ververica), Java Developer Path and index design (MongoDB), Kubernetes and Cilium (Linux Foundation), Kubernetes monitoring (Datadog)
+Stream processing con Apache Flink e Flink SQL (Ververica), Java Developer Path e progettazione degli indici (MongoDB), Kubernetes e Cilium (Linux Foundation), monitoraggio di Kubernetes (Datadog)
 Accessibility and inclusion
 Accessibilità e inclusione
 Accessible public transport in Europe (AccessibleEU), equity and inclusion (University of Padua)
 Trasporto pubblico accessibile in Europa (AccessibleEU), equità e inclusione (Università di Padova)
 I have always loved English: Trinity in middle school, B2 First from Cambridge in 2019, IELTS in 2026. It was also the first subject I ever taught.
 L'inglese mi è sempre piaciuto: Trinity alle medie, B2 First di Cambridge nel 2019, IELTS nel 2026. È stata anche la prima materia che ho insegnato.
-See the short courses
-Vedi i corsi brevi
+See certificates and short courses
+Vedi attestati e corsi brevi
 Security and networks
 Sicurezza e reti
 NSE 1 and 2, next generation firewalls, cybersecurity and cloud fundamentals (Fortinet), Ethical Hacker, Introduction to Cybersecurity, Networking Basics (Cisco)
@@ -317,8 +313,8 @@ Design, maths and marketing
 Design, matematica e marketing
 User Experience Design Fundamentals (IBM SkillsBuild), MATLAB Onramp (MathWorks, summer 2023), digital marketing and Google Ads (Google) and HubSpot Academy, all in summer 2020
 User Experience Design Fundamentals (IBM SkillsBuild), MATLAB Onramp (MathWorks, estate 2023), marketing digitale e Google Ads (Google) e HubSpot Academy, tutti nell'estate 2020
-Missing.
-Mi manca.
+Next exam.
+Prossimo esame.
 Studying for it
 Sto studiando
 Claude Certified Developer, Professional
@@ -329,12 +325,12 @@ See the badge
 Vedi il badge
 See the badge: Claude Certified Developer, Professional
 Vedi il badge: Claude Certified Developer, Professional
-See the badge: Claude Code Partner Badge
-Vedi il badge: Claude Code Partner Badge
 See my badges on Credly
 Vedi i miei badge su Credly
 Studying for Claude Architect
 Sto studiando per Claude Architect
+AccessibleHub is my master's thesis, and it took months. The others are university work and weekend experiments, often built with AI models. Trying things out is the fun of computer science.
+AccessibleHub è la mia tesi magistrale e ha richiesto mesi. Gli altri sono lavori universitari ed esperimenti del fine settimana, spesso fatti con modelli di IA. Sperimentare è il bello dell'informatica.
 Languages I speak
 Lingue che parlo
 Italian
