@@ -335,6 +335,14 @@ Safe and on call
 Sicurezza e reperibilità
 Tests, CVE fixes and DORA, the EU rules on digital resilience in finance. Second and third level support.
 Test, correzione di CVE e DORA, le regole europee sulla resilienza digitale nella finanza. Supporto di secondo e terzo livello.
+Early on AI
+IA, da subito
+I have used ChatGPT since it launched and Claude since version 3, in 2024. Now I am certified on it.
+Uso ChatGPT da quando è uscito e Claude dalla versione 3, nel 2024. Ora sono anche certificato.
+Words
+Parole
+In 2015 I wondered on my blog what I would create "when I'm a programmer". Then came years of poems, each paired with music.
+Nel 2015 mi chiedevo sul mio blog cosa avrei creato "quando sarò programmatore". Poi sono arrivati anni di poesie, ognuna abbinata a una musica.
 Languages I speak
 Lingue che parlo
 Italian
@@ -471,16 +479,10 @@ I preferiti di sempre
 . Gli altri sono sullo scaffale.
 Switch one on
 Accendine uno
-In 2015, on my blog, I wondered what I would create "when I'm a programmer". This, apparently.
-Nel 2015, sul mio blog, mi chiedevo cosa avrei creato "quando sarò un programmatore". Questo, a quanto pare.
-Poetry
-Poesia
 Exams
 Esami
 12 of my master's 13 exams in the first year, none failed. That's how I came 39th in the Top 100 STEM students.
 12 dei 13 esami della magistrale nel primo anno, nessuna bocciatura. Così sono arrivato 39° tra i Top 100 studenti STEM.
-Years of poems on Instagram, each paired with music. Now they have their own page.
-Anni di poesie su Instagram, ognuna con la sua musica. Ora hanno una pagina tutta loro.
 Read my poems
 Leggi le mie poesie
 Poems
