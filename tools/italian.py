@@ -46,8 +46,6 @@ These dots spell "Gabriel" in braille. I used to set up braille displays for bli
 Questi punti scrivono "Gabriel" in braille. Ho configurato display braille per studenti non vedenti.
 I make complex software simple <span class="real">(for real)</span>.
 Rendo semplice il software complesso <span class="real">(per davvero)</span>.
-I'm Gabriel, an IT consultant at Technology Reply in Padua and application lead for three Generali systems. Before that I taught networking and the theory of computation.
-Sono Gabriel, consulente IT in Technology Reply a Padova e referente applicativo di tre sistemi Generali. Prima ho insegnato reti e teoria della computazione.
 CV in Italian
 CV in italiano
 Why "for real"?
@@ -84,28 +82,6 @@ Sep 2025 to now
 Da set 2025 a oggi
 IT Consultant, Technology Reply
 Consulente IT, Technology Reply
-For Generali, in Java and Spring Boot.
-Per Generali, in Java e Spring Boot.
-Application lead of three systems
-Referente applicativo di tre sistemi
-Employee management, a policy portal for insurance groups, and call-centre commissions.
-Gestione del personale, portale polizze per gruppi assicurativi e provvigioni dei call center.
-Docker Swarm to Kubernetes
-Da Docker Swarm a Kubernetes
-Leading the move. So far I have taken an insurance portal across on my own, proxies and DNS included.
-Guido il passaggio. Finora ho migrato da solo un portale assicurativo, proxy e DNS compresi.
-Safe and tested
-Sicuro e testato
-Test coverage, CVE fixes and DORA, the EU rules on digital resilience in finance.
-Copertura dei test, correzione di CVE e DORA, le regole europee sulla resilienza digitale nella finanza.
-On call
-Reperibilità
-Genertel monitoring, at second and third level.
-Monitoraggio Genertel, di secondo e terzo livello.
-Generative AI
-AI generativa
-Prototypes for claims assessment and Jira.
-Prototipi per le perizie assicurative e per Jira.
 2024 to 2025
 2024 - 2025
 Networking teacher, ITI Galileo Ferraris
@@ -329,8 +305,36 @@ See my badges on Credly
 Vedi i miei badge su Credly
 Studying for Claude Architect
 Sto studiando per Claude Architect
-AccessibleHub is my master's thesis, and it took months. The others are university work and weekend experiments, often built with AI models. Trying things out is the fun of computer science.
-AccessibleHub è la mia tesi magistrale e ha richiesto mesi. Gli altri sono lavori universitari ed esperimenti del fine settimana, spesso fatti con modelli di IA. Sperimentare è il bello dell'informatica.
+Employee management
+Gestione del personale
+I handle all of it on my own, from back end to front end, tickets included.
+Seguo tutto da solo, dal back end al front end, ticket compresi.
+Insurance portal
+Portale assicurativo
+I look after it by myself. That included moving it from Docker Swarm to Kubernetes, with its proxies and DNS.
+Lo curo da solo. Ho anche portato tutto da Docker Swarm a Kubernetes, proxy e DNS compresi.
+Documentation and AI agents
+Documentazione e agenti IA
+My own initiative. I wrote the full documentation for these systems, and built AI agents that help maintain them.
+Una mia iniziativa. Ho scritto tutta la documentazione di questi sistemi e creato agenti IA che aiutano a mantenerli.
+Call-centre commissions
+Provvigioni dei call center
+I develop new features.
+Sviluppo nuove funzionalità.
+Prototypes
+Prototipi
+Generative AI for claims assessment and Jira.
+IA generativa per le perizie assicurative e per Jira.
+Safe and on call
+Sicurezza e reperibilità
+Test coverage, CVE fixes and DORA, the EU rules on digital resilience in finance. I also monitor Genertel, at second and third level.
+Copertura dei test, correzione di CVE e DORA, le regole europee sulla resilienza digitale nella finanza. Seguo anche il monitoraggio Genertel, di secondo e terzo livello.
+Application lead of three Generali systems, in Java and Spring Boot.
+Referente applicativo di tre sistemi Generali, in Java e Spring Boot.
+I'm Gabriel, an IT consultant at Technology Reply in Padua. I lead three Generali systems and do whatever they need: back end, front end, infrastructure, documentation. Before that I taught networking and the theory of computation.
+Sono Gabriel, consulente IT in Technology Reply a Padova. Seguo tre sistemi Generali e faccio ciò che serve: back end, front end, infrastruttura, documentazione. Prima ho insegnato reti e teoria della computazione.
+AccessibleHub is my master's thesis, and it took months. The others are university work and weekend experiments, often built with AI models. I like trying things early: blockchain for my bachelor's thesis, AI models since they first came out. That is the fun of computer science.
+AccessibleHub è la mia tesi magistrale e ha richiesto mesi. Gli altri sono lavori universitari ed esperimenti del fine settimana, spesso fatti con modelli di IA. Mi piace provare presto le cose nuove: la blockchain per la tesi triennale, i modelli di IA da quando sono usciti. È il bello dell'informatica.
 Languages I speak
 Lingue che parlo
 Italian
