@@ -64,8 +64,6 @@ What I can do
 Cosa so fare
 Build and run business software
 Sviluppare e gestire software aziendale
-Java and Spring Boot. I lead three systems for Generali.
-Java e Spring Boot. Sono referente di tre sistemi per Generali.
 Move it to the cloud
 Portarlo sul cloud
 I moved an insurance portal to Kubernetes on my own.
@@ -313,28 +311,30 @@ Insurance portal
 Portale assicurativo
 I look after it by myself. That included moving it from Docker Swarm to Kubernetes, with its proxies and DNS.
 Lo curo da solo. Ho anche portato tutto da Docker Swarm a Kubernetes, proxy e DNS compresi.
-Documentation and AI agents
-Documentazione e agenti IA
-My own initiative. I wrote the full documentation for these systems, and built AI agents that help maintain them.
-Una mia iniziativa. Ho scritto tutta la documentazione di questi sistemi e creato agenti IA che aiutano a mantenerli.
 Call-centre commissions
 Provvigioni dei call center
 I develop new features.
 Sviluppo nuove funzionalità.
-Prototypes
-Prototipi
-Generative AI for claims assessment and Jira.
-IA generativa per le perizie assicurative e per Jira.
-Safe and on call
-Sicurezza e reperibilità
-Test coverage, CVE fixes and DORA, the EU rules on digital resilience in finance. I also monitor Genertel, at second and third level.
-Copertura dei test, correzione di CVE e DORA, le regole europee sulla resilienza digitale nella finanza. Seguo anche il monitoraggio Genertel, di secondo e terzo livello.
 Application lead of three Generali systems, in Java and Spring Boot.
 Referente applicativo di tre sistemi Generali, in Java e Spring Boot.
-I'm Gabriel, an IT consultant at Technology Reply in Padua. I lead three Generali systems and do whatever they need: back end, front end, infrastructure, documentation. Before that I taught networking and the theory of computation.
-Sono Gabriel, consulente IT in Technology Reply a Padova. Seguo tre sistemi Generali e faccio ciò che serve: back end, front end, infrastruttura, documentazione. Prima ho insegnato reti e teoria della computazione.
 AccessibleHub is my master's thesis, and it took months. The others are university work and weekend experiments, often built with AI models. I like trying things early: blockchain for my bachelor's thesis, AI models since they first came out. That is the fun of computer science.
 AccessibleHub è la mia tesi magistrale e ha richiesto mesi. Gli altri sono lavori universitari ed esperimenti del fine settimana, spesso fatti con modelli di IA. Mi piace provare presto le cose nuove: la blockchain per la tesi triennale, i modelli di IA da quando sono usciti. È il bello dell'informatica.
+I'm Gabriel, an IT consultant at Technology Reply in Padua. I have worked with a bit of everything, and I go deepest in Java, Spring Boot and AI. I lead three Generali systems, from the code to the infrastructure. Before that I taught networking and the theory of computation.
+Sono Gabriel, consulente IT in Technology Reply a Padova. Ho lavorato un po' con tutto, e vado più a fondo in Java, Spring Boot e IA. Seguo tre sistemi Generali, dal codice all'infrastruttura. Prima ho insegnato reti e teoria della computazione.
+Java 8 to 21, Spring Boot 2 to 4. I lead three systems for Generali.
+Da Java 8 a 21, da Spring Boot 2 a 4. Sono referente di tre sistemi per Generali.
+Java and Spring Boot, old and new
+Java e Spring Boot, vecchi e nuovi
+I started on Spring Boot 2 and have migrated code from Java 8 to 17 and 21. My knowledge goes up to Spring Boot 4, the latest.
+Sono partito da Spring Boot 2 e ho migrato codice da Java 8 a 17 e 21. Arrivo fino a Spring Boot 4, il più recente.
+Documentation and AI
+Documentazione e IA
+My own initiative: the full documentation for these systems, and AI agents that help maintain them. I also build generative AI prototypes for claims assessment and Jira.
+Una mia iniziativa: tutta la documentazione di questi sistemi e agenti IA che aiutano a mantenerli. Creo anche prototipi di IA generativa per le perizie assicurative e per Jira.
+Safe and on call
+Sicurezza e reperibilità
+Tests, CVE fixes and DORA, the EU rules on digital resilience in finance. Second and third level support.
+Test, correzione di CVE e DORA, le regole europee sulla resilienza digitale nella finanza. Supporto di secondo e terzo livello.
 Languages I speak
 Lingue che parlo
 Italian
