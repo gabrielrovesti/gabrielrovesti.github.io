@@ -74,8 +74,8 @@ WCAG 2.2, screen readers and a thesis on mobile apps.
 WCAG 2.2, screen reader e una tesi sulle app mobili.
 Explain it clearly
 Spiegarlo con chiarezza
-Eleven years of lessons, from middle school to university.
-Undici anni di lezioni, dalle medie all'università.
+Ten years of lessons, from middle school to university.
+Dieci anni di lezioni, dalle medie all'università.
 Sep 2025 to now
 Da set 2025 a oggi
 IT Consultant, Technology Reply
@@ -463,8 +463,8 @@ Notes
 Appunti
 Teaching
 Lezioni
-649 lessons, 44 tutorials, eleven years
-649 lezioni, 44 tutorati, undici anni
+649 lessons, 44 tutorials, ten years
+649 lezioni, 44 tutorati, dieci anni
 Every dot is a lesson I gave. See the blackboard, and the questions that always come back.
 Ogni punto è una lezione che ho fatto. Guarda la lavagna e le domande che tornano sempre.
 On this page
