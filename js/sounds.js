@@ -72,6 +72,12 @@ const Sounds = {
   },
   chip(ctx, t, list) { list.forEach((hz, i) => Sounds.tone(ctx, t + i * 0.09, hz, i === list.length - 1 ? 0.4 : 0.11, 0.06, { type: 'square' })); },
   buzz(ctx, t) { [98, 104, 92].forEach((hz, i) => Sounds.tone(ctx, t + i * 0.14, hz, 0.15, 0.08, { type: 'sawtooth' })); },
+  crack(ctx, t) {
+    Sounds.noise(ctx, t, 0.09, 0.9, 1900, { to: 700, q: 0.7 });
+    Sounds.noise(ctx, t + 0.05, 0.12, 0.5, 900, { q: 1.5 });
+    Sounds.tone(ctx, t, 240, 0.1, 0.3, { to: 90 });
+  },
+  groan(ctx, t, i = 0) { Sounds.tone(ctx, t, 92 + i * 9, 0.9, 0.09, { to: 58 + i * 5, type: 'sawtooth' }); },
   blow(ctx, t) { Sounds.noise(ctx, t, 0.5, 0.7, 900, { to: 1800, q: 0.8, attack: 0.12 }); },
   notes(ctx, t, list, length = 0.7) { list.forEach((hz, i) => Sounds.tone(ctx, t + i * 0.16, hz, length, 0.13, { type: 'triangle' })); },
 };

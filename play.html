@@ -4,25 +4,27 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Come and play, Gabriel Rovesti</title>
-<meta name="description" content="Mix a spritz, win the number 20, switch on an old game or put a record on.">
+<meta name="description" content="Mix a spritz, win the number 20, break a board, wake the dead or switch on an old game.">
 <meta name="color-scheme" content="light dark">
 <meta name="theme-color" content="#f4f4f6" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#17171a" media="(prefers-color-scheme: dark)">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://gabrielrovesti.github.io/play.html">
 <meta property="og:title" content="Come and play">
-<meta property="og:description" content="Mix a spritz, win the number 20, switch on an old game or put a record on.">
+<meta property="og:description" content="Mix a spritz, win the number 20, break a board, wake the dead or switch on an old game.">
 <meta property="og:image" content="https://gabrielrovesti.github.io/img/card.png">
 <meta property="og:image:alt" content="Gabriel written in braille dots. I make complex software simple (for real).">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="./img/favicon.ico">
 <link rel="preload" href="./fonts/atkinson-400.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="./css/styles.css?v=28">
+<link rel="stylesheet" href="./css/styles.css?v=29">
 <script>document.documentElement.classList.add('js')</script>
-<script src="./js/main.js?v=28" defer></script>
-<script src="./js/sounds.js?v=28" defer></script>
-<script src="./js/play.js?v=28" defer></script>
-<script src="./js/games.js?v=28" defer></script>
+<script src="./js/main.js?v=29" defer></script>
+<script src="./js/sounds.js?v=29" defer></script>
+<script src="./js/play.js?v=29" defer></script>
+<script src="./js/karate.js?v=29" defer></script>
+<script src="./js/undead.js?v=29" defer></script>
+<script src="./js/games.js?v=29" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -37,9 +39,9 @@
 </header>
 <main id="main" class="wrap play" tabindex="-1">
 <h1>Come and play.</h1>
-<p class="lead">A cocktail, some penalties, old games and good music. Where do you want to start?</p>
-<nav class="shortcuts" aria-label="Pick something"><ul><li><a class="orange" href="#spritz"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M12 8c-3 14 1 21 12 21S39 22 36 8M24 29v13M16 42h16M12 17h24"/></svg>Mix a spritz</a></li><li><a class="blue" href="#singing"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="13" cy="36" r="6"/><circle cx="35" cy="31" r="6"/><path d="M19 36V12l22-5v24"/></svg>Play the glasses</a></li><li><a class="yellow" href="#dishes"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M6 28h36q-2 13-18 13T6 28zM16 20q-4-5 0-10M25 20q-4-5 0-10M34 20q-4-5 0-10"/></svg>Fill the table</a></li><li><a class="pink" href="#twenty"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M17 7q7 5 14 0l11 6-5 10-5-2v20H16V21l-5 2-5-10z"/></svg>Win the number 20</a></li><li><a class="violet" href="#games"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="5" y="16" width="38" height="20" rx="10"/><path d="M15 22v8M11 26h8M31 24v.1M36 28v.1"/></svg>Switch on a game</a></li><li><a class="green" href="./records.html"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="18"/><circle cx="24" cy="24" r="6"/><path d="M24 24v.1"/></svg>Put a record on</a></li></ul></nav>
-<nav class="sections" id="bar" hidden aria-label="On this page"><ul id="sections"><li><a class="orange" href="#spritz"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M12 8c-3 14 1 21 12 21S39 22 36 8M24 29v13M16 42h16M12 17h24"/></svg>Spritz</a></li><li><a class="blue" href="#singing"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="13" cy="36" r="6"/><circle cx="35" cy="31" r="6"/><path d="M19 36V12l22-5v24"/></svg>Glasses</a></li><li><a class="yellow" href="#dishes"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M6 28h36q-2 13-18 13T6 28zM16 20q-4-5 0-10M25 20q-4-5 0-10M34 20q-4-5 0-10"/></svg>Table</a></li><li><a class="pink" href="#twenty"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M17 7q7 5 14 0l11 6-5 10-5-2v20H16V21l-5 2-5-10z"/></svg>Number 20</a></li><li><a class="violet" href="#games"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="5" y="16" width="38" height="20" rx="10"/><path d="M15 22v8M11 26h8M31 24v.1M36 28v.1"/></svg>Games</a></li><li><a class="green" href="./records.html"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="18"/><circle cx="24" cy="24" r="6"/><path d="M24 24v.1"/></svg>Music</a></li></ul></nav>
+<p class="lead">A cocktail, some penalties, a bit of karate, six zombies, old games and good music. Where do you want to start?</p>
+<nav class="shortcuts" aria-label="Pick something"><ul><li><a class="orange" href="#spritz"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M12 8c-3 14 1 21 12 21S39 22 36 8M24 29v13M16 42h16M12 17h24"/></svg>Mix a spritz</a></li><li><a class="blue" href="#singing"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="13" cy="36" r="6"/><circle cx="35" cy="31" r="6"/><path d="M19 36V12l22-5v24"/></svg>Play the glasses</a></li><li><a class="yellow" href="#dishes"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M6 28h36q-2 13-18 13T6 28zM16 20q-4-5 0-10M25 20q-4-5 0-10M34 20q-4-5 0-10"/></svg>Fill the table</a></li><li><a class="pink" href="#twenty"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M17 7q7 5 14 0l11 6-5 10-5-2v20H16V21l-5 2-5-10z"/></svg>Win the number 20</a></li><li><a class="red" href="#karate"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M4 20h40v8H4zM20 18h8v12h-8zM21 30l-7 12M27 30l7 12"/></svg>Break a board</a></li><li><a class="blue" href="#undead"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M10 42V20Q10 6 24 6t14 14v22M4 42h40M24 15v14M18 20h12"/></svg>Wake the dead</a></li><li><a class="violet" href="#games"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="5" y="16" width="38" height="20" rx="10"/><path d="M15 22v8M11 26h8M31 24v.1M36 28v.1"/></svg>Switch on a game</a></li><li><a class="green" href="./records.html"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="18"/><circle cx="24" cy="24" r="6"/><path d="M24 24v.1"/></svg>Put a record on</a></li></ul></nav>
+<nav class="sections" id="bar" hidden aria-label="On this page"><ul id="sections"><li><a class="orange" href="#spritz"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M12 8c-3 14 1 21 12 21S39 22 36 8M24 29v13M16 42h16M12 17h24"/></svg>Spritz</a></li><li><a class="blue" href="#singing"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="13" cy="36" r="6"/><circle cx="35" cy="31" r="6"/><path d="M19 36V12l22-5v24"/></svg>Glasses</a></li><li><a class="yellow" href="#dishes"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M6 28h36q-2 13-18 13T6 28zM16 20q-4-5 0-10M25 20q-4-5 0-10M34 20q-4-5 0-10"/></svg>Table</a></li><li><a class="pink" href="#twenty"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M17 7q7 5 14 0l11 6-5 10-5-2v20H16V21l-5 2-5-10z"/></svg>Number 20</a></li><li><a class="red" href="#karate"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M4 20h40v8H4zM20 18h8v12h-8zM21 30l-7 12M27 30l7 12"/></svg>Karate</a></li><li><a class="blue" href="#undead"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M10 42V20Q10 6 24 6t14 14v22M4 42h40M24 15v14M18 20h12"/></svg>Undead</a></li><li><a class="violet" href="#games"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="5" y="16" width="38" height="20" rx="10"/><path d="M15 22v8M11 26h8M31 24v.1M36 28v.1"/></svg>Games</a></li><li><a class="green" href="./records.html"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="18"/><circle cx="24" cy="24" r="6"/><path d="M24 24v.1"/></svg>Music</a></li></ul></nav>
 <noscript><p class="lead">These are small games, so they need JavaScript.</p></noscript>
 <h2 id="spritz" class="first">Three cities, one spritz</h2>
 <p class="under">I'm a bit of Bologna, a bit of Ferrara and a bit of Padua, and people who know me can hear all three. Pour them together and see what comes out. One of the mixes is me.</p>
@@ -100,6 +102,30 @@
 <p class="tools"><button type="button" data-side="left">Left</button> <button type="button" data-side="centre">Centre</button> <button type="button" data-side="right">Right</button></p>
 </div>
 </div>
+</section>
+<section class="octave" aria-labelledby="karate">
+<h2 id="karate">Nine years of karate</h2>
+<p>Shotokan, from 2009 to 2018. I trained in Ariano nel Polesine and Corbola with Moretto, and in Copparo with Borellini. I won a few competitions, did many shows around the Polesine, and got as far as the brown belt. In 2015 we even made <a href="https://www.lanuovaferrara.it/sport/2015/01/03/news/piccoli-campioni-a-serravalle-1.10604010">the local paper</a> (in Italian). Your turn.</p>
+<div class="twenty mat">
+<svg id="dojo" class="dojo" viewBox="0 0 420 240" aria-hidden="true">
+<circle class="sun" cx="300" cy="96" r="66"/><path class="tatami" d="M0 200h420v40H0zM105 200l-24 40M210 200v40M315 200l24 40"/>
+<g class="blocks"><rect x="262" y="140" width="24" height="60"/><rect x="354" y="140" width="24" height="60"/></g>
+<g class="plank"><path class="half l" d="M252 124h68l-7 8 7 8h-68z"/><path class="half r" d="M388 124h-68l-7 8 7 8h68z"/></g>
+<g class="me"><path class="gi" d="M92 200l14-62h40l22 62h-22l-18-38-14 38z"/><path class="gi" d="M98 84q28-14 56 0l-4 58h-48z"/><path class="fold" d="M112 82l16 26 14-26M128 108v20"/><path class="belt" d="M101 132h50M126 132l-8 22M126 132l12 20"/><circle class="skin" cx="126" cy="58" r="19"/><path class="hair" d="M107 56q0-20 19-20t19 18q-14 2-22-6-4 8-16 8z"/><path class="beard" d="M110 64q16 10 32 0-2 15-16 15t-16-15z"/><path class="sleeve" d="M104 94L82 118l20 8"/><g class="arm"><path class="sleeve" d="M150 94l34-14"/><path class="hand" d="M184 80l22-9"/></g></g>
+</svg>
+<div><p id="belt" class="engine"></p><p id="kiai" class="line" role="status"></p>
+<p class="tools"><button type="button" id="strike">Hit the board</button></p></div>
+</div>
+</section>
+<section class="octave" aria-labelledby="undead">
+<h2 id="undead">Born on the Day of the Dead</h2>
+<p>My birthday is 2 November, when Italy remembers its <a href="https://en.wikipedia.org/wiki/All_Souls%27_Day">dead</a>. You get a strange sense of humour from it. <span id="until"></span></p>
+<div class="night">
+<ul class="graves" id="graves"></ul>
+<div role="status"><p id="who" class="engine"></p><p id="epitaph" class="line"></p></div>
+<p class="tools"><button type="button" id="dance" hidden>Make them dance</button></p>
+</div>
+<p>Need something to dance to? <a href="./records.html">Pick a record</a>. For something quieter, there are <a href="./poetries.html">my poems</a>.</p>
 </section>
 <section class="octave" aria-labelledby="games">
 <h2 id="games">The retro corner</h2>

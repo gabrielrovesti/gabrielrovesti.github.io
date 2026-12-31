@@ -530,7 +530,50 @@ html:has(.sections){scroll-padding-top:10rem}
 .play .first{margin-top:3.5rem}
 .under{max-width:40rem;margin-top:.5rem}
 .first~.bar{margin-top:1.75rem}
-.shortcuts ul:has(li:nth-child(6)){grid-template-columns:repeat(3,minmax(0,1fr))}
+.shortcuts ul:has(li:nth-child(6)):not(:has(li:nth-child(8))){grid-template-columns:repeat(3,minmax(0,1fr))}
+.mat{grid-template-columns:minmax(0,1.2fr) minmax(0,1fr)}
+.mat .engine{color:var(--ink);font-size:1.75rem;font-weight:700;line-height:1.15}
+.mat .line{min-height:5.8rem}
+.dojo{display:block;width:100%;border-radius:1.25rem;background:#f6ead2;stroke-linecap:round;stroke-linejoin:round}
+.dojo .sun{fill:#e2574c}
+.dojo .tatami{fill:#c9b87a;stroke:#8f7f48;stroke-width:3}
+.dojo .blocks{fill:#8d9099;stroke:#1b1b1f;stroke-width:4}
+.dojo .half{fill:#d99a55;stroke:#1b1b1f;stroke-width:4;transition:transform .35s cubic-bezier(.3,0,.8,1)}
+.dojo .gi{fill:#fff;stroke:#1b1b1f;stroke-width:4}
+.dojo .fold{fill:none;stroke:#1b1b1f;stroke-width:3}
+.dojo .belt{fill:none;stroke:var(--belt);stroke-width:9;filter:drop-shadow(0 0 1px #1b1b1f) drop-shadow(0 0 1px #1b1b1f)}
+.dojo .skin{fill:#e9b48f;stroke:#1b1b1f;stroke-width:4}
+.dojo .hair,.dojo .beard{fill:#3a2a20}
+.dojo .sleeve,.dojo .hand{fill:none;stroke:#1b1b1f;stroke-width:22}
+.dojo .sleeve{stroke:#fff;filter:drop-shadow(0 0 1.500px #1b1b1f) drop-shadow(0 0 1px #1b1b1f)}
+.dojo .hand{stroke:#e9b48f;stroke-width:15;filter:drop-shadow(0 0 1.500px #1b1b1f) drop-shadow(0 0 1px #1b1b1f)}
+.dojo .me,.dojo .arm{transition:transform .17s ease-in}
+.dojo .arm{transform-origin:150px 94px;transform:rotate(-38deg)}
+.dojo.hit .me{transform:translateX(100px)}
+.dojo.hit .arm{transform:rotate(48deg)}
+.dojo.broken .l{transform:translate(-4px,52px) rotate(14deg);transform-origin:262px 130px}
+.dojo.broken .r{transform:translate(4px,52px) rotate(-14deg);transform-origin:378px 130px}
+.night{--ink:#f3f3f6;--bg:#141a33;--ring:#ffd34d;margin-top:1.75rem;padding:2.25rem 3rem;background:radial-gradient(circle at 90% 3.5rem,#fff3c4 0 1.9rem,#fff3c422 2rem 3.4rem,transparent 3.5rem),linear-gradient(#141a33,#2b2f5c);border-radius:2rem;color:var(--ink);box-shadow:var(--lift)}
+.night .engine{color:var(--ink);font-size:1.75rem;font-weight:700;line-height:1.15}
+.night [role=status]{min-height:7.5rem;margin-top:1.75rem;max-width:40rem}
+.night .tools{margin-top:.5rem}
+.graves{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:.75rem;margin-top:5rem}
+.graves button{display:flex;flex-direction:column;width:100%;height:100%;padding:0 0 .5rem;background:none;border:0;border-radius:1rem;color:inherit;font:inherit;font-weight:700;line-height:1.25;cursor:pointer}
+.graves button:hover{outline:3px solid var(--ring);outline-offset:2px}
+.graves svg{display:block;width:100%;overflow:hidden;stroke:#1b1b1f;stroke-width:4;stroke-linecap:round;stroke-linejoin:round}
+.graves span{padding:.5rem .35rem 0;width:100%;text-align:center}
+.graves .stone{fill:#a9adbb}
+.graves .soil{fill:#5a4632}
+.graves text{fill:#1b1b1f;stroke:none;font-size:22px;font-weight:700;text-anchor:middle}
+.graves .zombie{transform:translateY(115px);transition:transform .7s cubic-bezier(.2,1.5,.4,1)}
+.graves [aria-pressed=true] .zombie{transform:none}
+.graves .skin{fill:none;stroke:#86c07a;stroke-width:13}
+.graves .head{fill:#86c07a}
+.graves .rags{fill:#7a4a8c}
+.graves .hair,.graves .mouth{fill:none}
+.graves .eye{fill:#fff}
+.graves.dancing .zombie{transform-origin:80px 170px;animation:undead 1.28s calc(var(--n)*-20ms) ease-in-out infinite}
+@keyframes undead{0%,100%{transform:rotate(-9deg)}25%{transform:translateY(12px)}50%{transform:rotate(9deg)}75%{transform:translateY(12px)}}
 
 /* The retro corner */
 .telly{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);grid-template-rows:1fr auto auto 1fr;gap:0 3rem;margin-top:1.75rem;padding:2.25rem 3rem;background:var(--card);border-radius:2rem;box-shadow:var(--lift)}
@@ -658,6 +701,9 @@ html:has(.sections){scroll-padding-top:10rem}
  #table{grid-template-columns:repeat(auto-fit,minmax(min(100%,max(5.75rem,28%)),1fr))}
  .twenty{grid-template-columns:minmax(0,1fr);gap:1.25rem;padding:1.5rem 1.25rem}
  .shirt{width:min(11rem,100%);margin:auto}
+ .night{padding:1.5rem 1.25rem;background:linear-gradient(#141a33,#2b2f5c)}
+ .graves{grid-template-columns:repeat(auto-fit,minmax(min(100%,max(7rem,30%)),1fr));gap:1rem .75rem;margin-top:0}
+ .night [role=status]{min-height:11rem}
  .twenty .tools{gap:.5rem}
  .twenty .tools button{padding:.5rem 1.05rem}
  .glasses{grid-template-columns:repeat(auto-fit,minmax(min(100%,max(3.5rem,21%)),1fr));gap:.5rem}

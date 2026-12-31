@@ -513,6 +513,10 @@ Rice's theorem
 teorema di Rice
 Music
 Musica
+Break a board
+Rompi una tavoletta
+Where else I write
+Dove altro scrivo
 Michael Jackson, Sade, James Brown, Zucchero, MF DOOM, Fleetwood Mac, Radiohead and Luigi Tenco, to name a few.
 Michael Jackson, Sade, James Brown, Zucchero, MF DOOM, Fleetwood Mac, Radiohead e Luigi Tenco, per dirne alcuni.
 Home

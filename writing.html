@@ -19,4 +19,13 @@ description: Articles on things I had to understand properly, and poems on thing
 {% assign poems = site.poems | sort: 'date' | reverse %}{% for poem in poems limit: 5 %}<li><time class="muted" lang="en" datetime="{{ poem.date | date: '%Y-%m-%d' }}">{{ poem.date | date: '%-d %b %Y' }}</time><div><h3><a href="/poetries.html#{{ poem.title | slugify }}">{{ poem.title | escape }}</a></h3><p>{{ poem.content | markdownify | strip_html | strip | newline_to_br | split: '<br />' | first }}</p></div></li>
 {% endfor %}</ul>
 <p><a class="btn" href="/poetries.html">Read all the poems</a></p>
+<h2 id="elsewhere">Elsewhere</h2>
+<p>I started as a kid, with a blog about technology, music, football and everyday life. I never really stopped, I just spread out.</p>
+<ul class="posts">
+<li><span class="muted">Poems and stories</span><div><h3>Italian writing sites</h3><p>I publish on <a href="https://www.clubscrivere.it/poeta.php?poeta=41967">Scrivere</a>, <a href="https://www.alidicarta.it/profilo/21117">Ali di Carta</a> and <a href="https://www.braviautori.it/grov-fm.htm#opere">BraviAutori</a>, all in Italian.</p></div></li>
+<li><span class="muted">Since 2016</span><div><h3>Wikipedia</h3><p>I write and translate between Italian and English: <a href="https://en.wikipedia.org/wiki/Rice%27s_theorem">Rice's theorem</a>, the <a href="https://en.wikipedia.org/wiki/Rice%E2%80%93Shapiro_theorem">Rice-Shapiro theorem</a>, the <a href="https://en.wikipedia.org/wiki/Law_of_small_numbers">law of small numbers</a>, Italian towns and musicians. The first two are also in <a href="/notes.html">my notes</a>.</p></div></li>
+<li><span class="muted">2021</span><div><h3>A book on the Venetian navy</h3><p>I prepared the Kindle edition of Danilo Pagliaro's essay <a href="https://www.amazon.it/Marina-della-Repubblica-Venezia-origini/dp/B09F16L1X3" lang="it">La Marina della Repubblica di Venezia dalle origini alla fine del Medio Evo</a>, from the layout to its publication on Amazon.</p></div></li>
+<li><span class="muted">Since 2018</span><div><h3 lang="it">Il Gomitolo delle Magie</h3><p>I helped it get online, with its WordPress site and its <a href="https://www.youtube.com/@IlGomitolodelleMagie">YouTube channel</a>, which is still going and has over 7,000 subscribers.</p></div></li>
+</ul>
+<p>And when I'm not writing, I <a href="/play.html#undead">wake the dead</a>.</p>
 </div>
