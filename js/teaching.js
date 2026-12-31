@@ -24,8 +24,8 @@ for (const key of keys) {
   });
 }
 
-// Bursts pop and dots land the first time they are seen.
+// Dots land and red circles are drawn the first time they are seen.
 const once = new IntersectionObserver(list => {
   for (const { target, isIntersecting } of list) if (isIntersecting) { target.classList.add('go'); once.unobserve(target); }
 }, { threshold: 0.25 });
-document.querySelectorAll('.frame, .wall').forEach(el => once.observe(el));
+document.querySelectorAll('.wall, .notebook li').forEach(el => once.observe(el));
