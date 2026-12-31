@@ -1,6 +1,7 @@
 ---
 title: Finding a computer science job in 2027
 description: What the data says about junior hiring in the US and in Italy, and a weekly routine for finding a niche, building proof and applying with care.
+ai_draft: true
 ---
 
 If you read the news, computer science graduates have no future. If you read the data, it depends on where you live and how you look. I'm a consultant, not a recruiter, so take this as the advice I'd give a student of mine.

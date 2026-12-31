@@ -5,6 +5,7 @@ layout: default
 <h1>{{ page.title | escape }}</h1>
 <p class="lead">{{ page.description | escape }}</p>
 <p class="muted"><time datetime="{{ page.date | date: '%Y-%m-%d' }}">{{ page.date | date: '%-d %B %Y' }}</time></p>
-{{ content }}
+{% if page.ai_draft %}<p class="muted">The topic and the main ideas are mine. An AI model, Claude, wrote the draft, and I reviewed it.</p>
+{% endif %}{{ content }}
 <p class="back"><a href="/writing.html">All my writing</a></p>
 </article>

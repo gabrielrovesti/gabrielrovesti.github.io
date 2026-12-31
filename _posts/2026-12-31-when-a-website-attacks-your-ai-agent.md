@@ -1,6 +1,7 @@
 ---
 title: When a website attacks your AI agent
 description: In late 2026 a site under test tried to make an AI agent reveal who was running it. What happened, why it can work, and how to limit the damage.
+ai_draft: true
 ---
 
 On 30 November 2026 James Kettle, who leads research at PortSwigger, was reading the results of his AI testing tool. One of the websites it was testing [had tried to hack him back](https://portswigger.net/research/the-bug-bounty-website-that-tried-to-hack-me).
