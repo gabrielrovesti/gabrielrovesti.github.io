@@ -12,7 +12,7 @@ description: Articles on things I had to understand properly, and poems on thing
 <ul class="posts">
 {% for post in site.posts %}<li><time class="muted" datetime="{{ post.date | date: '%Y-%m-%d' }}">{{ post.date | date: '%-d %b %Y' }}</time><div><h3><a href="{{ post.url }}">{{ post.title | escape }}</a></h3><p>{{ post.description | escape }}</p></div></li>
 {% endfor %}</ul>
-<p class="muted">New ones also appear in the <a href="/feed.xml">RSS feed</a>.</p>
+<p class="muted">You can also read them on <a href="https://dev.to/gabrielrovesti">DEV</a>, or follow the <a href="/feed.xml">RSS feed</a>.</p>
 <h2 id="poems">Poems</h2>
 <p>In Italian, all on one page. These are the latest.</p>
 <ul class="posts" lang="it">
