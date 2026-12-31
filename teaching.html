@@ -1,0 +1,138 @@
+---
+layout: default
+title: Teaching
+permalink: /teaching.html
+description: Ten years of lessons, from middle school to university, and the computer science questions that keep coming back.
+---
+<div class="post" lang="it">
+<h1>Dieci anni di lezioni, semplici (per davvero).</h1>
+<p class="lead">Dal 2016 al 2026 ho insegnato dalle medie all'università: a casa, in classe e nei tutorati. Qui trovi cosa ho insegnato e le domande di informatica che tornano sempre.</p>
+<ul>
+<li><a href="#percorso">Il percorso</a></li>
+<li><a href="#materie">Le materie</a></li>
+<li><a href="#informatica">Informatica: le domande che tornano</a></li>
+<li><a href="#materiale">Tutto il materiale</a></li>
+</ul>
+
+<h2 id="percorso">Il percorso</h2>
+<ul>
+<li><b>Ripetizioni private, 2016-2026.</b> Da 10 a 15 studenti a settimana, dalle medie all'università.</li>
+<li><b>Tutor all'Università di Padova, 2023-2025.</b> <a href="https://github.com/gabrielrovesti/Tutorato-Programmazione-ad-Oggetti-2023-2024">Programmazione a oggetti</a>, <a href="https://github.com/gabrielrovesti/Tutorato-Automi-e-Linguaggi-Formali-2024-2025">Automi</a> e, in inglese, <a href="https://github.com/gabrielrovesti/Computability-Tutoring-2024-2025">Computability</a>. Ho anche coordinato i tutor di informatica.</li>
+<li><b>Tutor per l'inclusione.</b> Oltre 350 ore con studenti con disabilità e DSA: materiali adattati, screen reader, display braille.</li>
+<li><b>Docente di Sistemi e Reti, ITI Galileo Ferraris, 2024-2025.</b> Due classi e piani individuali. <a href="https://github.com/gabrielrovesti/sistemi-e-reti-2024-2025">Materiale del corso</a>.</li>
+</ul>
+
+<h2 id="materie">Le materie</h2>
+<p><b>Informatica alle superiori.</b> Informatica, Sistemi e reti, TPSIT, Telecomunicazioni, Gestione progetto e preparazione alla maturità.</p>
+<p><b>Informatica all'università.</b> Programmazione in C, C++ e Python, Algoritmi, Automi, Basi di dati, Ingegneria del software, Paradigmi, Sistemi operativi e Tecnologie web.</p>
+<p><b>Matematica all'università.</b> Analisi, Algebra lineare, Probabilità e statistica, Calcolo numerico, Ricerca operativa e MATLAB.</p>
+<p><b>Tutto il resto.</b> Matematica, Fisica, Italiano, Storia, Inglese, Diritto, Geografia e Scienze.</p>
+
+<h2 id="informatica">Informatica: le domande che tornano</h2>
+<p>Una risposta breve, l'errore tipico e dove approfondire.</p>
+
+<h3>Programmazione</h3>
+<details class="deeper"><summary>"Cosa stampa" in C++: come si affronta?</summary><div>
+<p>Per ogni chiamata, chiediti due cose: qual è il tipo <i>statico</i>, quello scritto nel codice? Il metodo è <code>virtual</code> in quel tipo? Se sì, decide il tipo dinamico, cioè l'oggetto reale. Se no, decide il tipo statico.</p>
+<pre><code>struct A {
+  virtual void f() { cout &lt;&lt; "A::f "; }
+  void g() { cout &lt;&lt; "A::g "; f(); }
+};
+struct B : A {
+  void f() override { cout &lt;&lt; "B::f "; }
+  void g() { cout &lt;&lt; "B::g "; }
+};
+
+A* p = new B;
+p-&gt;f();  // B::f
+p-&gt;g();  // A::g B::f</code></pre>
+<p><b>L'errore tipico:</b> rispondere <code>B::g</code>. <code>g</code> non è virtuale, quindi parte quella di <code>A</code>. Al suo interno però <code>f</code> è virtuale, e torna a decidere l'oggetto.</p>
+<p><a href="./notes/triennale/2/Programmazione ad Oggetti/Programmazione ad oggetti semplice (per davvero).pdf">Appunti di Programmazione a oggetti</a></p>
+</div></details>
+<details class="deeper"><summary>Classe astratta o interfaccia, in Java?</summary><div>
+<p>Classe astratta se le sottoclassi condividono <i>stato</i> e codice: un <code>Veicolo</code> con targa e velocità. Interfaccia se classi anche molto diverse sanno fare la stessa cosa: <code>Stampabile</code>, <code>Comparable</code>.</p>
+<p><b>L'errore tipico:</b> scegliere solo perché "l'interfaccia non ha codice". Da Java 8 può avere metodi <code>default</code>. Restano due differenze: non ha campi d'istanza, e una classe può implementarne molte ma estendere una sola classe.</p>
+</div></details>
+<details class="deeper"><summary>Come si scrive una funzione ricorsiva?</summary><div>
+<p>Tre passi. Trova il caso così piccolo da avere già la risposta. Fidati che la funzione funzioni su un problema più piccolo. Usa quel risultato per risolvere il tuo.</p>
+<p><b>L'errore tipico:</b> seguire a mente tutte le chiamate. Controlla invece che il caso base ci sia e che ogni chiamata ci si avvicini.</p>
+<p><a href="./notes/triennale/1/Programmazione/Programmazione semplice (per davvero).pdf">Appunti di Programmazione</a></p>
+</div></details>
+
+<h3>Basi di dati</h3>
+<details class="deeper"><summary>Come passo dallo schema ER alle tabelle?</summary><div>
+<p>Ogni entità diventa una tabella. Poi guarda le associazioni:</p>
+<ul>
+<li><b>uno a molti:</b> la chiave esterna va dalla parte del "molti". Un ordine ha un solo cliente, quindi il cliente si scrive nell'ordine.</li>
+<li><b>molti a molti:</b> serve una tabella in più, con le chiavi di entrambe e gli attributi dell'associazione, come il voto di uno studente in un esame.</li>
+</ul>
+<p><b>L'errore tipico:</b> mettere la chiave esterna dalla parte dell'"uno", dove servirebbe una lista di valori in una sola cella.</p>
+<p><a href="./notes/triennale/2/Basi di Dati/Basi di dati semplici (per davvero).pdf">Appunti di Basi di dati</a></p>
+</div></details>
+<details class="deeper"><summary>WHERE o HAVING, in SQL?</summary><div>
+<p><code>WHERE</code> filtra le righe prima di raggruppare. <code>HAVING</code> filtra i gruppi dopo.</p>
+<pre><code>SELECT cliente, COUNT(*) AS ordini
+FROM Ordine
+WHERE anno = 2025
+GROUP BY cliente
+HAVING COUNT(*) &gt; 1;</code></pre>
+<p>Clienti con più di un ordine nel 2025: l'anno riguarda la singola riga, il conteggio riguarda il gruppo.</p>
+<p><b>L'errore tipico:</b> scrivere <code>WHERE COUNT(*) &gt; 1</code>. In quel momento i gruppi non esistono ancora.</p>
+</div></details>
+<details class="deeper"><summary>Da dove parto con la seconda prova di Informatica?</summary><div>
+<ol>
+<li>Leggi tutto e sottolinea i nomi (possibili entità) e i verbi (possibili associazioni).</li>
+<li>Scrivi le ipotesi aggiuntive: dove il testo tace, decidi tu e lo dichiari.</li>
+<li>Disegna lo schema ER, poi ricava le tabelle.</li>
+<li>Rileggi le query richieste e controlla che ogni dato esista nello schema.</li>
+<li>Solo allora scrivi l'SQL e la parte web.</li>
+</ol>
+<p><b>L'errore tipico:</b> partire dalle query e scoprire a metà prova che manca una tabella.</p>
+</div></details>
+
+<h3>Reti</h3>
+<details class="deeper"><summary>Come trovo rete e broadcast di un indirizzo?</summary><div>
+<p>Esempio: <code>192.168.1.130/26</code>.</p>
+<ol>
+<li>Restano 32 − 26 = 6 bit per gli host, quindi blocchi da 2<sup>6</sup> = 64 indirizzi.</li>
+<li>I blocchi iniziano a 0, 64, 128 e 192. Il 130 cade in quello che parte da 128.</li>
+<li>Rete: <code>192.168.1.128</code>. Broadcast: <code>192.168.1.191</code>, l'ultimo prima del blocco successivo.</li>
+<li>Host utilizzabili: 64 − 2 = 62, da <code>.129</code> a <code>.190</code>.</li>
+</ol>
+<p><b>L'errore tipico:</b> dimenticare di togliere rete e broadcast dal conteggio.</p>
+<p><a href="./notes/triennale/2/Reti di Calcolatori/Reti semplici (per davvero).pdf">Appunti di Reti</a></p>
+</div></details>
+
+<h3>Algoritmi e teoria</h3>
+<details class="deeper"><summary>Greedy o programmazione dinamica?</summary><div>
+<p>Greedy se puoi <i>dimostrare</i> che la scelta migliore adesso fa parte di una soluzione ottima. Altrimenti, se i sottoproblemi si ripetono, programmazione dinamica: li risolvi una volta e salvi il risultato.</p>
+<p>Un controesempio: monete da 1, 3 e 4, resto 6. Il greedy prende la più grande: 4 + 1 + 1, tre monete. L'ottimo è 3 + 3, due monete.</p>
+<p><b>L'errore tipico:</b> dire "è greedy" perché funziona su un esempio. Gli esempi possono smentire, non dimostrare.</p>
+<p><a href="./notes/triennale/2/Algoritmi e Strutture Dati/Algoritmi semplici (per davvero).pdf">Appunti di Algoritmi</a></p>
+</div></details>
+<details class="deeper"><summary>A cosa serve il pumping lemma?</summary><div>
+<p>A dimostrare che un linguaggio <i>non</i> è regolare. È un gioco a turni: l'avversario sceglie la lunghezza <i>k</i>, tu scegli la parola, lui la divide, tu scegli quante volte ripetere il pezzo centrale. Vinci se esci dal linguaggio, <i>comunque</i> lui divida.</p>
+<p><b>Gli errori tipici:</b> scegliere tu la divisione, oppure usare il lemma per dire che un linguaggio è regolare. Per quello serve un automa o un'espressione regolare.</p>
+<p><a href="./notes/triennale/2/Automi e Linguaggi Formali/Automi semplici (per davvero).pdf">Appunti di Automi</a></p>
+</div></details>
+<details class="deeper"><summary>In che verso va una riduzione NP-hard?</summary><div>
+<p>Dal problema che sai già essere difficile <i>verso</i> il tuo. Il ragionamento: "se sapessi risolvere in fretta il mio, risolverei in fretta anche quello difficile".</p>
+<p><b>L'errore tipico:</b> partire dal proprio problema. Così dimostri solo che non è più difficile dell'altro.</p>
+</div></details>
+
+<h3>Progetti</h3>
+<details class="deeper"><summary>PoC e MVP sono la stessa cosa?</summary><div>
+<p>No. Il <i>proof of concept</i> risponde a "si può fare, con queste tecnologie?": è esplorativo e si può buttare. L'MVP risponde a "serve a qualcuno?": è una prima versione del prodotto, piccola ma usabile.</p>
+<p><b>L'errore tipico:</b> rifinire il PoC come se fosse già il prodotto.</p>
+<p><a href="./notes/triennale/3/Ingegneria del Software/Ingegneria del software semplice (per davvero).pdf">Appunti di Ingegneria del software</a></p>
+</div></details>
+
+<h2 id="materiale">Tutto il materiale</h2>
+<ul>
+<li><a href="./notes.html">Gli appunti universitari</a>: 90 PDF, gratuiti, anche in versione testo.</li>
+<li><a href="https://github.com/gabrielrovesti/sistemi-e-reti-2024-2025">Sistemi e Reti, superiori</a></li>
+<li><a href="https://github.com/gabrielrovesti/FAQ-Tutorato-UniPD">Come si diventa tutor a UniPD</a></li>
+</ul>
+<p>Manca la tua domanda? <a href="mailto:rovestigabriel@gmail.com">Scrivimi</a>: se torna spesso, la aggiungo.</p>
+<p class="muted">Gli argomenti vengono dalle mie lezioni. Un modello di AI, Claude, ha scritto la bozza.</p>
+</div>
