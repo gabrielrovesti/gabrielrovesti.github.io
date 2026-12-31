@@ -24,3 +24,21 @@ document.addEventListener('keydown', e => {
 });
 
 document.getElementById('year').textContent = new Date().getFullYear();
+
+// "On this page": marks the section you are reading and keeps its link in view.
+const here = [...document.querySelectorAll('.here a')];
+if (here.length) {
+  const parts = here.map(a => document.querySelector(a.hash));
+  const list = here[0].closest('ul');
+  let last = -1;
+  const mark = () => {
+    const end = innerHeight + scrollY >= document.documentElement.scrollHeight - 4;
+    const now = end ? parts.length - 1 : parts.findLastIndex(part => part.getBoundingClientRect().top < 160);
+    if (now === last) return;
+    last = now;
+    here.forEach((a, i) => (i === now ? a.setAttribute('aria-current', 'true') : a.removeAttribute('aria-current')));
+    list.scrollTo({ left: now < 0 ? 0 : here[now].offsetLeft - 40 });
+  };
+  addEventListener('scroll', mark, { passive: true });
+  mark();
+}

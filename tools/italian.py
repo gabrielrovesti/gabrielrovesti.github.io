@@ -463,6 +463,8 @@ Notes
 Appunti
 Teaching
 Lezioni
+On this page
+In questa pagina
 All my teaching
 Tutte le mie lezioni
 7,310 pages, 90 PDFs, two degrees
@@ -546,6 +548,7 @@ SWAP = [
     ('_English.pdf">CV (PDF)</a> <a href="./docs/CV Gabriel Rovesti.pdf" hreflang="it">CV in Italian', '.pdf">CV (PDF)</a> <a href="./docs/CV Gabriel Rovesti_English.pdf" hreflang="en">CV in inglese'),
     ('_English.pdf">CV in English', '_English.pdf" hreflang="en">CV in inglese'),
     ('<li><a href="./index.html">Home</a></li>', ''),
+    ('<li><a href="./index.html" aria-current="page">Home<', '<li><a href="./it.html" aria-current="page">Inizio<'),
     ('<i>Hello!</i>', '<i lang="en">Hello!</i>'),
     ('en.wikipedia.org/wiki/Rice%27s_theorem', 'it.wikipedia.org/wiki/Teorema_di_Rice'),
 ]
