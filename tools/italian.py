@@ -255,10 +255,10 @@ Università di Padova, 2024/25
 2023, con
 , a comic shop
 , una fumetteria
-Trusted Tester, Section 508
-Trusted Tester, Section 508
-US Department of Homeland Security. Certificate due in January
-Sicurezza Interna USA. Certificato in arrivo a gennaio
+DHS Certified Trusted Tester
+DHS Certified Trusted Tester
+Section 508, web. US Department of Homeland Security, 2026
+Section 508, web. Dipartimento della Sicurezza Interna USA, 2026
 AI
 IA
 Claude, MCP and the Claude Code Partner Badge (Anthropic), LangChain, LangGraph, deep agents, LangSmith, agent observability and evaluation (LangChain Academy), Building with AI (Saylor University), Artificial Intelligence A-Z and GitHub Copilot (Udemy)
