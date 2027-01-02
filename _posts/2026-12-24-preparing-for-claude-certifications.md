@@ -1,13 +1,13 @@
 ---
-title: "Two Claude Professional exams: one passed, one failed"
-description: Developer went better than I expected, Architect much worse. How I used my time, what I would change, and how to prepare for either.
+title: My experience with the Claude Professional exams
+description: What Developer and Architect were like for me, and how I would prepare for either.
 ai_draft: true
 date: 2027-01-02
 ---
 
-On 28 December 2026 I passed **Claude Certified Developer, Professional**, with 766 points where 720 is a pass. A few days later I sat **Claude Certified Architect, Professional**, and failed.
+Over the Christmas holidays I sat two exams by Anthropic: **Claude Certified Developer, Professional** on 28 December 2026 and **Claude Certified Architect, Professional** on 2 January 2027.
 
-I had prepared more for the one I failed. Here is what I learned from both.
+They were two very different experiences. I'm sharing both because people deserve some objective context before they decide.
 
 *Everyone who sits these exams agrees not to reveal the questions, answers or scenarios. I describe my experience and what the public guides say, nothing else.*
 
@@ -25,11 +25,11 @@ If you can register, the two exams share a format:
 | **Price** | $175 per attempt, before any partner discount |
 | **Valid for** | 12 months, with a free renewal test if you're on time |
 
-## Developer: better than I expected
+## My experience with Developer
 
 Developer is about keeping a system alive: retries, tracing, incidents, evaluation, cost. Much of that is familiar from supporting software at work.
 
-I used the full two hours, and the plan held:
+It went better than I expected: I scored 766, and 720 is the pass mark. I used the full two hours, like this:
 
 | Minutes | What I did |
 | :--- | :--- |
@@ -39,20 +39,24 @@ I used the full two hours, and the plan held:
 
 I got back to about 55 of the 70. My practice tests had pointed to the real risk: across five of them I left 78 questions out of 350 blank, and got only 5 wrong. I didn't need to know more. I needed to answer everything.
 
-## Architect: much harder
+## My experience with Architect
 
-Architect is about choosing the right system: which pattern, which platform, which risks. I had prepared well. What beat me was the density.
+Architect is about choosing the right system: which pattern, which platform, which risks. I had prepared more for this one, and I still found it considerably harder. I didn't get the certification this time.
 
-The text packed in so much that even reading it eight or nine times wasn't enough. My mock exams had trained my pace, but not that.
+The text was so dense that even reading it eight or nine times wasn't enough. But that isn't the whole story, because I also had gaps. I did best in the topics that overlap most with Developer: evaluation, integration and developer productivity. I was weakest in prompting and context, in governance and risk, and in working with stakeholders.
 
-It wasn't badly explained. It was simply much harder than I was ready for.
+My mock exams hadn't warned me: two days earlier I had scored 58 out of 60 on a full one, against the clock. They are good practice, not proof that you're ready.
 
-I don't plan to retake it for now. I had time to study over the Christmas holidays, and I won't have it again soon. If you're thinking about either exam, here is my advice:
+This is one person's experience, not a verdict on the exam.
+
+## What I would tell a colleague
 
 - **Start with the exam closest to your job.** Developer is for the people called when a system breaks, Architect for the people called before it's built.
 - **Consider Foundations first.** It's recommended, not required. I went straight to Professional.
-- **Leave time between the two.** I sat both within a week.
-- **Practise on long, crowded scenarios.** Short, tidy questions give you confidence you may not deserve.
+- **Study for each one separately.** Doing well in the first didn't carry over to the second.
+- **Practise with questions from several sources.** Choose ones you haven't seen, and always work against the clock.
+
+I don't plan to sit Architect again for now. The holidays gave me time to study, and I won't have that again soon.
 
 ## Learn to spot the tempting wrong answer
 
@@ -93,7 +97,7 @@ Check the date on anything you study from. The Architect guide changed on 7 Dece
 
 - **Your name** must match your ID exactly. You can correct it yourself only once.
 - **Accommodations** must be approved *before* you schedule, so ask early if you need them.
-- **Failing** means waiting 14 days, then 30, then 90, and paying again each time.
+- **If you don't pass,** you wait 14 days, then 30, then 90, and pay again each time.
 - **Real exam questions are confidential.** Avoid anyone who claims to sell them.
 
 ## My study material
