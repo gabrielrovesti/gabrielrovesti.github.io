@@ -148,10 +148,6 @@ dl .row{padding:.75rem 0;border-top:1px solid var(--rule)}
 .shiny .face{background:linear-gradient(115deg,#ffd8f0,#ffe9a3,#b8f3d8,#a9dcff,#d6c6ff,#ffd8f0,#ffe9a3,#b8f3d8);background-size:300% 100%;transition:background-position 1.2s}
 .shiny:hover .face{background-position:100% 0}
 .shiny .face::before{background:#fff}
-.album .miss{background:none;border:2px dashed var(--muted);box-shadow:none;color:inherit}
-.album .miss>span:last-child{color:inherit}
-.miss .face{background:none;color:var(--muted);font-size:3.5rem;font-weight:700}
-.miss .face::before{display:none}
 .go.album li{animation:stick .4s calc(var(--n,0)*50ms) cubic-bezier(.2,1.7,.4,1) backwards}
 @keyframes stick{from{transform:rotate(9deg) scale(1.12) translateY(-14px)}}
 

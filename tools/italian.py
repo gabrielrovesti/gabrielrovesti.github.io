@@ -15,7 +15,7 @@ from html.parser import HTMLParser
 SAME = """Groovy|OAuth|Writing|Michael A.|Stefano I.|Angela G.|CV (PDF)|Menu|Wikipedia|YouTube|DEV|light dark|width=device-width, initial-scale=1|Gabriel Rovesti|EN|IT|EN, English|IT, Italiano|Email|GitHub|LinkedIn|Play|g|a|b|r|i|e|l|Technology Reply|10|2.7|3|4|2023|350+
 fixpoint|AccessibleHub|ctrl-verify|spring-boot-migration-guide|web-sentinel|TinyML-Interpreter|mltt-padova|mini-compiler|weepingcan|modpwn|mini_astarte|spotify-to-ytmusic-transfer
 javax|jakarta|VerifiedMovies|Pop Tech|Accattivante Accessibile|104/110|98/110|100/100|Neo4j Certified Professional|Neo4j|MongoDB Java Developer Path|MongoDB
-Introduction to Kubernetes|Linux Foundation|Reactive Architecture|Lightbend|Accessible Technology Design|AccessibleEU|Claude Code Partner Badge|Anthropic|Claude Developer|Claude Architect|?
+Introduction to Kubernetes|Linux Foundation|Reactive Architecture|Lightbend|Accessible Technology Design|AccessibleEU|Claude Code Partner Badge|Anthropic|Claude Developer|?
 Java|Spring Boot|Angular|Oracle SQL|Docker|Kubernetes|Jenkins|AWS|Grafana|Splunk|Instana|Python|TypeScript|React Native|Flutter|F#|Elixir|Agda|C|Redis
 Programmazione semplice (per davvero)|Ciao!|Hello!|Salut !|¡Hola!|Hallo!|C1, IELTS 7.5|B1|StarUML|CPLEX|React Native APK|Scegli con Noi, on the TV news|Blog|Karate|2026|rovestigabriel@gmail.com
 Super Metroid|EarthBound|Chrono Trigger|Donkey Kong Country|Banjo-Kazooie|A Link to the Past|Ocarina of Time|Castlevania: Symphony of the Night|Final Fantasy VIII|Spyro the Dragon|Crash Bandicoot|Crash Team Racing|Ratchet & Clank|GTA III|Vice City|San Andreas|IV|Red Dead Redemption|Half-Life|Super Mario Odyssey|misto mare, ibrido Toyota"""
@@ -229,8 +229,6 @@ Thesis sources
 Sorgenti della tesi
 The full React Native and Flutter comparison.
 Il confronto completo tra React Native e Flutter, in inglese.
-Degrees, certificates and awards. The shiny ones are awards, and I'm studying for the last one.
-Titoli, certificazioni e premi. Quelli lucidi sono premi, e per l'ultima sto studiando.
 M.Sc. in Computer Science
 Laurea magistrale in Informatica
 B.Sc. in Computer Science
@@ -261,8 +259,8 @@ Section 508, web. US Department of Homeland Security, 2026
 Section 508, web. Dipartimento della Sicurezza Interna USA, 2026
 AI
 IA
-Claude, MCP and the Claude Code Partner Badge (Anthropic), LangChain, LangGraph, deep agents, LangSmith, agent observability and evaluation (LangChain Academy), Building with AI (Saylor University), Artificial Intelligence A-Z and GitHub Copilot (Udemy)
-Claude, MCP e il Claude Code Partner Badge (Anthropic), LangChain, LangGraph, deep agents, LangSmith, osservabilità e valutazione degli agenti (LangChain Academy), Building with AI (Saylor University), Artificial Intelligence A-Z e GitHub Copilot (Udemy)
+Claude and MCP (Anthropic Academy), LangChain, LangGraph, deep agents, LangSmith, agent observability and evaluation (LangChain Academy), Building with AI (Saylor University), Artificial Intelligence A-Z and GitHub Copilot (Udemy)
+Claude e MCP (Anthropic Academy), LangChain, LangGraph, deep agents, LangSmith, osservabilità e valutazione degli agenti (LangChain Academy), Building with AI (Saylor University), Artificial Intelligence A-Z e GitHub Copilot (Udemy)
 Programming
 Programmazione
 Reactive Architecture (Lightbend), FastAPI (Udemy), Bitcoin for Developers (Saylor University)
@@ -287,10 +285,6 @@ Design, maths and marketing
 Design, matematica e marketing
 User Experience Design Fundamentals (IBM SkillsBuild), MATLAB Onramp (MathWorks, summer 2023), digital marketing and Google Ads (Google) and HubSpot Academy, all in summer 2020
 User Experience Design Fundamentals (IBM SkillsBuild), MATLAB Onramp (MathWorks, estate 2023), marketing digitale e Google Ads (Google) e HubSpot Academy, tutti nell'estate 2020
-Next exam.
-Prossimo esame.
-Studying for it
-Sto studiando
 Claude Certified Developer, Professional
 Claude Certified Developer, Professional
 Anthropic.
@@ -301,8 +295,6 @@ See the badge: Claude Certified Developer, Professional
 Vedi il badge: Claude Certified Developer, Professional
 See my badges on Credly
 Vedi i miei badge su Credly
-Studying for Claude Architect
-Sto studiando per Claude Architect
 Employee management
 Gestione del personale
 I handle all of it on my own, from back end to front end, tickets included.
@@ -351,6 +343,10 @@ Pipelines and containers
 Pipeline e container
 Jenkins pipelines in Groovy, Docker, proxies and networks.
 Pipeline Jenkins in Groovy, Docker, proxy e reti.
+Degrees, certificates and awards. The shiny ones are awards.
+Titoli, certificazioni e premi. Quelli lucidi sono premi.
+See the badge: Claude Code Partner Badge
+Vedi il badge: Claude Code Partner Badge
 Languages I speak
 Lingue che parlo
 Italian

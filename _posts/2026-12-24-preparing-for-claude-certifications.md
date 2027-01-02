@@ -1,18 +1,18 @@
 ---
-title: How to prepare for the Claude Professional exams
-description: The Developer and Architect exams test judgement more than memory. Here is what they cover and how to study for them.
+title: How to prepare for the Claude Developer Professional exam
+description: The exam tests judgement more than memory. Here is what it covers and how to study for it.
 ai_draft: true
 ---
 
-Anthropic has two Professional certifications: **Developer (CCDV-P)**, which I've done, and **Architect (CCAR-P)**, which I'm preparing for. This is the short guide I would give a colleague starting today.
+I passed Anthropic's **Claude Certified Developer, Professional (CCDV-P)** in December 2026. This is the short guide I would give a colleague starting today.
 
 ## First, check that you can register
 
 Certification is open to [organisations in the Claude Partner Network](https://www.pearsonvue.com/us/en/anthropic.html). If your company isn't a member, you can't sit the exam for now, though the topics are still worth learning.
 
-If you can register, the two exams share a format:
+If you can register, this is the format:
 
-| Detail | Both exams |
+| Detail | The exam |
 | :--- | :--- |
 | **Questions** | 70 scenarios, of which 60 count |
 | **Time** | 120 minutes, so about 1 minute 40 each |
@@ -20,19 +20,17 @@ If you can register, the two exams share a format:
 | **Price** | $175 per attempt, before any partner discount |
 | **Valid for** | 12 months, with a free renewal test if you're on time |
 
-The Foundations exams are recommended, not required. Their content is assumed, though, so start there if tool use or prompt caching are new to you.
+The Foundations exam is recommended, not required. Its content is assumed, though, so start there if tool use or prompt caching are new to you.
 
-## Pick the exam that matches your job
+## Know what it is about
 
-**Developer** is about keeping a system alive: retries, tracing, incidents, evaluation, cost. Its heaviest topic is production integration and reliability, at 20%.
+The exam is about keeping a system alive: retries, tracing, incidents, evaluation, cost. Its heaviest topic is production integration and reliability, at 20%.
 
-**Architect** is about choosing the right system: which pattern, which platform, which risks. Its heaviest topic is integration, at 21%, followed by solution design at 18%.
-
-If people call you when it breaks, take Developer. If they call you before it's built, take Architect.
+If you're the one people call when it breaks, it will feel familiar.
 
 ## Learn to spot the tempting wrong answer
 
-The official guides include sample questions, and they are the closest thing to the real exam. In the Developer ones, the wrong answers sound reasonable: retry more, use a bigger model, write a stricter prompt. The right answer fixes the actual cause.
+The official guide includes sample questions, and they are the closest thing to the real exam. The wrong answers sound reasonable: retry more, use a bigger model, write a stricter prompt. The right answer fixes the actual cause.
 
 One example is a service that retries every failure in the same way. That is a mistake, because the failures are different:
 
@@ -63,7 +61,7 @@ Three questions help with most scenarios:
 3. **Study by weight.** Begin with the heaviest topics you marked as new.
 4. **Practise against the clock.** For every mistake, write down why your answer was tempting. That list is your revision.
 
-Check the date on anything you study from. The Architect guide changed on 7 December 2026, and older material still describes the previous version.
+Check the date on anything you study from: the guides change, and older material still describes the previous version.
 
 ## Before you book
 
@@ -74,6 +72,6 @@ Check the date on anything you study from. The Architect guide changed on 7 Dece
 
 ## My study material
 
-I keep everything in [one public repository](https://github.com/gabrielrovesti/ccar-p-ccdv-p-exam-prep): the official guides, notes by topic, practice exams, and guides written by other people. It's unofficial, so when it disagrees with Anthropic's guide, trust the guide.
+I keep everything in [one public repository](https://github.com/gabrielrovesti/ccar-p-ccdv-p-exam-prep): the official guide, notes by topic, practice exams, and guides written by other people. It's unofficial, so when it disagrees with Anthropic's guide, trust the guide.
 
-*Exam details checked on 24 December 2026 against the Developer guide 1.0 and the Architect guide 1.1.*
+*Exam details checked on 24 December 2026 against the official guide, version 1.0.*
