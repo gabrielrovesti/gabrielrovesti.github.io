@@ -2,6 +2,7 @@
 title: "Two Claude Professional exams: one passed, one failed"
 description: Developer went better than I expected, Architect much worse. How I used my time, what I would change, and how to prepare for either.
 ai_draft: true
+date: 2027-01-02
 ---
 
 On 28 December 2026 I passed **Claude Certified Developer, Professional**, with 766 points where 720 is a pass. A few days later I sat **Claude Certified Architect, Professional**, and failed.
